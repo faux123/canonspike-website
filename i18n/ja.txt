@@ -52,9 +52,9 @@ DroidDeckはAndroid上でLinux版のSteamクライアントを動かすアプリ
 <a class="btn" href="https://github.com/faux123/turnip-faux123-droiddeck/releases" rel="noopener">DroidDeck用をダウンロード</a><span class="ver" hidden>最新の公開版
 PanVK · Mali
 Mali向けPanVK
-Arm Mali搭載デバイス向け。私が持っている6台のデバイスで作っています：Google Pixel 7（Mali-G710）、GameForce Ace（Mali-G610）、Retroid Pocket 4 Pro（Mali-G77）、Anbernic RG556（Mali-G57）、Anbernic RG557（Mali-G615）、Anbernic RG DS（Mali-G52）。
+Arm Mali搭載デバイス向け。私が持っている7台のデバイスで作っています：Google Pixel 7（Mali-G710）、GameForce Ace（Mali-G610）、Retroid Pocket 4 Pro（Mali-G77）、Anbernic RG556（Mali-G57）、Anbernic RG557（Mali-G615）、Anbernic RG DS（Mali-G52）、POCO X7 Pro（Mali-G720）。
 <a class="btn" href="https://github.com/faux123/panvk-faux123-driver-ace/releases" rel="noopener">ダウンロード</a><span class="ver" hidden>最新の公開版
-認識できるすべてのMaliチップに1つのファイルで対応します。動作中のチップを判別してそのチップに必要な修正だけを有効にし、リリースのたびに私の6台すべてでテストしています。プレイヤーの皆さんは、Pixel 8aとPixel 9のMali-G715や、POCO X7 ProのMali-G720など、私が持っていないチップでも動かしています。チップが同じなのは良い兆しですが、動作の保証ではありません。以下のプレイヤーの結果は、v1.0.0より前のチップ別ダウンロードによるものです。
+認識できるすべてのMaliチップに1つのファイルで対応します。動作中のチップを判別してそのチップに必要な修正だけを有効にし、リリースのたびに私の7台すべてでテストしています。プレイヤーの皆さんは、Pixel 8aとPixel 9のMali-G715など、私が持っていないチップでも動かしています。チップが同じなのは良い兆しですが、動作の保証ではありません。以下のプレイヤーの結果は、v1.0.0より前のチップ別ダウンロードによるものです。
 <span class="badge b-home">開発機</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1060">テスト結果</a></span>
 <span class="badge b-home">開発機</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1059">テスト結果</a></span>
 <span class="badge b-home">開発機</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1061">テスト結果</a></span>

@@ -52,9 +52,9 @@ DroidDeck ejecuta el cliente de Steam para Linux en Android y necesita dos drive
 <a class="btn" href="https://github.com/faux123/turnip-faux123-droiddeck/releases" rel="noopener">Descargar para DroidDeck</a><span class="ver" hidden>Última versión pública
 PanVK · Mali
 PanVK para Mali
-Para dispositivos con Arm Mali. Hecho en seis dispositivos que tengo: el Google Pixel 7 (Mali-G710), la GameForce Ace (Mali-G610), la Retroid Pocket 4 Pro (Mali-G77), la Anbernic RG556 (Mali-G57), la Anbernic RG557 (Mali-G615) y la Anbernic RG DS (Mali-G52).
+Para dispositivos con Arm Mali. Hecho en siete dispositivos que tengo: el Google Pixel 7 (Mali-G710), la GameForce Ace (Mali-G610), la Retroid Pocket 4 Pro (Mali-G77), la Anbernic RG556 (Mali-G57), la Anbernic RG557 (Mali-G615), la Anbernic RG DS (Mali-G52) y el POCO X7 Pro (Mali-G720).
 <a class="btn" href="https://github.com/faux123/panvk-faux123-driver-ace/releases" rel="noopener">Descargar</a><span class="ver" hidden>Última versión pública
-Un solo archivo para cada chip Mali que conoce. Detecta el chip en el que funciona y activa solo las correcciones que ese chip necesita, y pruebo cada versión en mis seis dispositivos. Los jugadores también lo han usado en chips que no tengo, como el Mali-G715 del Pixel 8a y el Pixel 9 y el Mali-G720 del POCO X7 Pro. Que el chip coincida es una buena señal, no una promesa. Los resultados de jugadores de abajo vienen de las descargas por chip anteriores a la v1.0.0.
+Un solo archivo para cada chip Mali que conoce. Detecta el chip en el que funciona y activa solo las correcciones que ese chip necesita, y pruebo cada versión en mis siete dispositivos. Los jugadores también lo han usado en chips que no tengo, como el Mali-G715 del Pixel 8a y el Pixel 9. Que el chip coincida es una buena señal, no una promesa. Los resultados de jugadores de abajo vienen de las descargas por chip anteriores a la v1.0.0.
 <span class="badge b-home">Desarrollado en</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1060">Resultado de la prueba</a></span>
 <span class="badge b-home">Desarrollado en</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1059">Resultado de la prueba</a></span>
 <span class="badge b-home">Desarrollado en</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1061">Resultado de la prueba</a></span>
