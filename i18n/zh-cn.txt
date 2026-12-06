@@ -52,9 +52,9 @@ DroidDeck 在 Android 上运行 Linux 版 Steam 客户端，需要两个驱动�
 <a class="btn" href="https://github.com/faux123/turnip-faux123-droiddeck/releases" rel="noopener">下载 DroidDeck 版</a><span class="ver" hidden>最新公开版本
 PanVK · Mali
 面向 Mali 的 PanVK
-适用于 Arm Mali 设备。在我拥有的六台设备上打造：Google Pixel 7（Mali-G710）、GameForce Ace（Mali-G610）、Retroid Pocket 4 Pro（Mali-G77）、Anbernic RG556（Mali-G57）、Anbernic RG557（Mali-G615）和 Anbernic RG DS（Mali-G52）。
+适用于 Arm Mali 设备。在我拥有的七台设备上打造：Google Pixel 7（Mali-G710）、GameForce Ace（Mali-G610）、Retroid Pocket 4 Pro（Mali-G77）、Anbernic RG556（Mali-G57）、Anbernic RG557（Mali-G615）、Anbernic RG DS（Mali-G52）和 POCO X7 Pro（Mali-G720）。
 <a class="btn" href="https://github.com/faux123/panvk-faux123-driver-ace/releases" rel="noopener">下载</a><span class="ver" hidden>最新公开版本
-一个文件对应它认识的每一款 Mali 芯片。它会识别所运行的芯片，只开启该芯片需要的修复，每次发布我都会在自己的六台设备上测试。玩家也在我没有的芯片上运行过它，例如 Pixel 8a 和 Pixel 9 的 Mali-G715，以及 POCO X7 Pro 的 Mali-G720。芯片相同是好兆头，但不是保证。下方的玩家结果来自 v1.0.0 之前按芯片区分的下载。
+一个文件对应它认识的每一款 Mali 芯片。它会识别所运行的芯片，只开启该芯片需要的修复，每次发布我都会在自己的七台设备上测试。玩家也在我没有的芯片上运行过它，例如 Pixel 8a 和 Pixel 9 的 Mali-G715。芯片相同是好兆头，但不是保证。下方的玩家结果来自 v1.0.0 之前按芯片区分的下载。
 <span class="badge b-home">开发机</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1060">测试结果</a></span>
 <span class="badge b-home">开发机</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1059">测试结果</a></span>
 <span class="badge b-home">开发机</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1061">测试结果</a></span>

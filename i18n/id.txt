@@ -52,9 +52,9 @@ DroidDeck menjalankan klien Steam untuk Linux di Android dan butuh dua driver: s
 <a class="btn" href="https://github.com/faux123/turnip-faux123-droiddeck/releases" rel="noopener">Unduh untuk DroidDeck</a><span class="ver" hidden>Rilis publik terbaru
 PanVK · Mali
 PanVK untuk Mali
-Untuk perangkat Arm Mali. Dibuat di enam perangkat yang saya miliki: Google Pixel 7 (Mali-G710), GameForce Ace (Mali-G610), Retroid Pocket 4 Pro (Mali-G77), Anbernic RG556 (Mali-G57), Anbernic RG557 (Mali-G615), dan Anbernic RG DS (Mali-G52).
+Untuk perangkat Arm Mali. Dibuat di tujuh perangkat yang saya miliki: Google Pixel 7 (Mali-G710), GameForce Ace (Mali-G610), Retroid Pocket 4 Pro (Mali-G77), Anbernic RG556 (Mali-G57), Anbernic RG557 (Mali-G615), Anbernic RG DS (Mali-G52), dan POCO X7 Pro (Mali-G720).
 <a class="btn" href="https://github.com/faux123/panvk-faux123-driver-ace/releases" rel="noopener">Unduh</a><span class="ver" hidden>Rilis publik terbaru
-Satu file untuk setiap chip Mali yang dikenalnya. Driver ini mengenali chip tempatnya berjalan dan hanya menyalakan perbaikan yang dibutuhkan chip itu, dan saya menguji setiap rilis di keenam perangkat saya. Pemain juga sudah menjalankannya di chip yang tidak saya miliki, seperti Mali-G715 di Pixel 8a dan Pixel 9 serta Mali-G720 di POCO X7 Pro. Chip yang sama adalah pertanda baik, bukan janji. Hasil pemain di bawah berasal dari unduhan per chip sebelum v1.0.0.
+Satu file untuk setiap chip Mali yang dikenalnya. Driver ini mengenali chip tempatnya berjalan dan hanya menyalakan perbaikan yang dibutuhkan chip itu, dan saya menguji setiap rilis di ketujuh perangkat saya. Pemain juga sudah menjalankannya di chip yang tidak saya miliki, seperti Mali-G715 di Pixel 8a dan Pixel 9. Chip yang sama adalah pertanda baik, bukan janji. Hasil pemain di bawah berasal dari unduhan per chip sebelum v1.0.0.
 <span class="badge b-home">Dikembangkan di</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1060">Hasil tes</a></span>
 <span class="badge b-home">Dikembangkan di</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1059">Hasil tes</a></span>
 <span class="badge b-home">Dikembangkan di</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1061">Hasil tes</a></span>

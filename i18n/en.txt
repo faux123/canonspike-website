@@ -52,9 +52,9 @@ DroidDeck runs the Linux Steam client on Android and needs two drivers: one for 
 <a class="btn" href="https://github.com/faux123/turnip-faux123-droiddeck/releases" rel="noopener">Download for DroidDeck</a><span class="ver" hidden>Latest public release
 PanVK · Mali
 PanVK for Mali
-For Arm Mali devices. Built on six devices I own: the Google Pixel 7 (Mali-G710), the GameForce Ace (Mali-G610), the Retroid Pocket 4 Pro (Mali-G77), the Anbernic RG556 (Mali-G57), the Anbernic RG557 (Mali-G615), and the Anbernic RG DS (Mali-G52).
+For Arm Mali devices. Built on seven devices I own: the Google Pixel 7 (Mali-G710), the GameForce Ace (Mali-G610), the Retroid Pocket 4 Pro (Mali-G77), the Anbernic RG556 (Mali-G57), the Anbernic RG557 (Mali-G615), the Anbernic RG DS (Mali-G52), and the POCO X7 Pro (Mali-G720).
 <a class="btn" href="https://github.com/faux123/panvk-faux123-driver-ace/releases" rel="noopener">Download</a><span class="ver" hidden>Latest public release
-One file for every Mali chip it knows. It detects the chip it runs on and turns on only the fixes that chip needs, and I test every release on all six of my devices. Players have also run it on chips I do not own, such as the Mali-G715 in the Pixel 8a and Pixel 9 and the Mali-G720 in the POCO X7 Pro. A matching chip is a good sign, not a promise. The player results below come from the per-chip downloads from before v1.0.0.
+One file for every Mali chip it knows. It detects the chip it runs on and turns on only the fixes that chip needs, and I test every release on all seven of my devices. Players have also run it on chips I do not own, such as the Mali-G715 in the Pixel 8a and Pixel 9. A matching chip is a good sign, not a promise. The player results below come from the per-chip downloads from before v1.0.0.
 <span class="badge b-home">Built on</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1060">Test result</a></span>
 <span class="badge b-home">Built on</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1059">Test result</a></span>
 <span class="badge b-home">Built on</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1061">Test result</a></span>
