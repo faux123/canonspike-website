@@ -295,13 +295,18 @@ code{direction:ltr;unicode-bidi:isolate}
 .nw{white-space:nowrap}
 /* Names and versions keep their own order in a right-to-left page: "G720+", not "+G720". */
 [dir=rtl] :is(.emu,.picks) [translate=no],[dir=rtl] .tests li{unicode-bidi:plaintext;text-align:right}
-:root:lang(ar) .hero h1{max-width:none;font-size:clamp(2.5rem,1.5rem + 5vw,5rem)}
-/* The settings page: the colored half of the title stays together, and long titles take two lines, not three. */
-main:has(.chipbox) .hero h1{max-width:none}
-/* The padding keeps the lower parts of g and p inside the box that clips the color. */
-@media (min-width:721px){main:has(.chipbox) .hero .grad{display:inline-block;padding-bottom:.16em;margin-bottom:-.16em}}
-:root:lang(ja) main:has(.chipbox) .hero h1{word-break:keep-all}:root:lang(ja) main:has(.chipbox) .hero .grad{display:inline-block;padding-bottom:.16em;margin-bottom:-.16em}
-:root:is(:lang(de),:lang(id)) main:has(.chipbox) .hero h1{font-size:clamp(2.2rem,1.2rem + 4vw,6rem)}
+/* Titles: the colored half stays together on a wide screen, and a long title gets smaller before it takes a third line.
+   The padding keeps the lower parts of g and p inside the box that clips the color. */
+.hero h1{max-width:none}
+@media (min-width:721px){.hero .grad{display:inline-block;padding-bottom:.16em;margin-bottom:-.16em}
+:root:is(:lang(es),:lang(it),:lang(fr),:lang(de),:lang(ja),:lang(pt)) main:not(:has(.chipbox)) .hero h1{font-size:clamp(3rem,1rem + 4.6vw,4.7rem)}}
+:root:lang(id) .hero h1,:root:lang(de) main:has(.chipbox) .hero h1{font-size:clamp(2.2rem,1.2rem + 4vw,6rem)}
+:root:lang(ar) .hero h1{font-size:clamp(2.3rem,1.1rem + 5vw,5rem)}
+:root:lang(ja) :is(h1,h2,h3,legend){word-break:auto-phrase}
+:root:lang(ja) main:has(.chipbox) .hero h1{word-break:keep-all}
+:root:lang(zh) .hero .grad,:root:lang(ja) main:has(.chipbox) .hero .grad{display:inline-block;padding-bottom:.16em;margin-bottom:-.16em}
+@media (max-width:720px){:root:lang(zh-Hant) .hero h1{font-size:2.35rem}:root:lang(ja) main:not(:has(.chipbox)) .hero h1{font-size:1.85rem}}
+[dir=rtl] code{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
 .nochip{display:none}
 html[data-gpu] .emu .on{display:none}
 html[data-gpu="mali-v7"] .emu [data-gpu]:not([data-gpu~="mali-v7"]),html[data-gpu="mali-v7"] .emu:not([data-gpu~="mali-v7"])>:not(h3,.nochip){display:none}html[data-gpu="mali-v7"] .emu:not([data-gpu~="mali-v7"])>.nochip{display:block}html[data-gpu="mali-v7"] .emu:not([data-gpu~="mali-v7"]){order:1}html[data-gpu="mali-v7"] .jump a:not([data-gpu~="mali-v7"]){border-style:dashed;color:var(--muted);font-weight:400}
