@@ -172,8 +172,13 @@ An, als Test
 Nur für MediaTek-Smartphones und den Mali-G57. Es kann langsame Spiele schneller machen. Wenn Texturen schwarz werden oder fehlen, schalte es wieder aus.
 Auto hat auf dem GameForce Ace (Mali-G610) mit ARMSX2 2.9.1 am 2026-11-03 OpenGL gewählt.
 PlayStation-3-Spiele.
+Mit High stimmen auch sehr dunkle Bildteile. In einem Spiel hatte der Grafikchip damit bis zu ein Fünftel mehr Arbeit, und das Spiel lief weiter mit 30 FPS.
+<b>Wenn du es änderst:</b> Mit Low zeigte dieses Spiel blaue und grüne Flecken in sehr dunklen Bildteilen.
 3072 oder 4096
 Nur wenn ein Spiel nach dem Start schwarz bleibt. Bei God of War Collection hat es auf einem Gerät mit Adreno-Grafik geholfen. Mit PanVK hat es noch niemand ausprobiert.
+Wenn ein Spiel zu langsam ist:
+Bei 0.5x hatte der Grafikchip in einem Spiel etwa halb so viel Arbeit. Das Bild ist weicher.
+Mit einem Spiel geprüft. Andere Spiele können sich anders verhalten.
 Xbox-360-Spiele.
 An
 Es ist von Anfang an eingeschaltet. Lass es an, denn der andere Weg macht einem Mali-Chip mehr Arbeit.
@@ -191,13 +196,11 @@ Wenn Effekte fehlen:
 Laut App reicht Fast für die meisten Spiele.
 <b>Wenn du es änderst:</b> Accurate kostete in einem Spiel etwa ein Viertel der Geschwindigkeit.
 Die App speichert fertige Shader, dadurch ruckeln Spiele weniger.
-Wenn ein Spiel zu langsam ist:
 Das Spiel zeichnet weniger Pixel, das Bild ist deshalb weicher.
 Wenn ein Spiel Grafikfehler hat:
 Laut App kann Balanced manche Spiele reparieren.
 Aus. An, wenn ein Spiel stark ruckelt
 Es kann Ruckeln verringern, aber die App warnt vor Bildfehlern.
-Mit einem Spiel geprüft. Andere Spiele können sich anders verhalten.
 Switch-Spiele. Gelesen in Version 0.2.3.
 Füge die ZIP-Datei des Treibers hinzu, tippe auf Install und wähle ihn dann aus
 Mit dem eigenen Treiber meines Pixel 7 meldete die App, dass nichts gezeichnet wird.

@@ -172,8 +172,13 @@ On, as a test
 Only for MediaTek phones and the Mali-G57. It can make slow games faster. If textures turn black or go missing, turn it off again.
 Auto chose OpenGL on the GameForce Ace (Mali-G610) with ARMSX2 2.9.1 on 2026-11-03.
 PlayStation 3 games.
+High keeps very dark parts of the picture right. In one game it gave the graphics chip up to a fifth more work, and the game still ran at 30 FPS.
+<b>If you change it:</b> With Low, that game showed blue and green patches in very dark parts.
 3072 or 4096
 Only if a game stays black after it starts. It helped in God of War Collection on a device with Adreno graphics. Nobody has tried it with PanVK.
+If a game is too slow:
+At 0.5x, the graphics chip had about half the work in one game. The picture is softer.
+Checked with one game. Other games can behave differently.
 Xbox 360 games.
 On
 It is on from the start. Leave it on, because the other way costs a Mali chip more work.
@@ -191,13 +196,11 @@ If effects are missing:
 The app says that Fast is fine for most games.
 <b>If you change it:</b> Accurate cost about a quarter of the speed in one game.
 The app saves finished shaders, so games stutter less.
-If a game is too slow:
 The game draws fewer pixels, so the picture is softer.
 If a game has graphics problems:
 The app says that Balanced may fix some games.
 Off. On if a game stutters a lot
 It can cut stutter, but the app warns of picture errors.
-Checked with one game. Other games can behave differently.
 Switch games. Read in version 0.2.3.
 Add the driver ZIP file, tap Install, then choose it
 With my Pixel 7's own driver, the app said that nothing is drawn.

@@ -172,8 +172,13 @@ Activado, como prueba
 Solo para móviles MediaTek y el Mali-G57. Puede acelerar los juegos lentos. Si las texturas se ven negras o desaparecen, vuelve a desactivarlo.
 Auto eligió OpenGL en la GameForce Ace (Mali-G610) con ARMSX2 2.9.1 el 2026-11-03.
 Juegos de PlayStation 3.
+High mantiene correctas las partes muy oscuras de la imagen. En un juego dio al chip gráfico hasta una quinta parte más de trabajo, y el juego siguió a 30 FPS.
+<b>Si lo cambias:</b> Con Low, ese juego mostró manchas azules y verdes en las partes muy oscuras.
 3072 o 4096
 Solo si un juego se queda en negro después de arrancar. Ayudó en God of War Collection en un dispositivo con gráficos Adreno. Nadie lo ha probado con PanVK.
+Si un juego va demasiado lento:
+Con 0.5x, el chip gráfico tuvo más o menos la mitad de trabajo en un juego. La imagen es menos nítida.
+Comprobado con un solo juego. Otros juegos pueden comportarse de otra forma.
 Juegos de Xbox 360.
 Activado
 Viene activado desde el principio. Déjalo así, porque la otra forma da más trabajo a un chip Mali.
@@ -191,13 +196,11 @@ Si faltan efectos:
 Según la app, Fast basta para la mayoría de los juegos.
 <b>Si lo cambias:</b> Accurate redujo la velocidad de un juego en torno a una cuarta parte.
 La app guarda los shaders ya preparados, así los juegos dan menos tirones.
-Si un juego va demasiado lento:
 El juego dibuja menos píxeles, así que la imagen se ve menos nítida.
 Si un juego tiene problemas gráficos:
 Según la app, Balanced puede arreglar algunos juegos.
 Desactivado. Activado si un juego da muchos tirones
 Puede reducir los tirones, pero la app avisa de errores en la imagen.
-Comprobado con un solo juego. Otros juegos pueden comportarse de otra forma.
 Juegos de Switch. Leído en la versión 0.2.3.
 Añade el archivo ZIP del driver, toca Install y luego elígelo
 Con el driver propio de mi Pixel 7, la app avisó de que no se dibuja nada.

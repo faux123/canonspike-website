@@ -172,8 +172,13 @@ Activé, pour essayer
 Seulement pour les téléphones MediaTek et le Mali-G57. Cela peut accélérer les jeux lents. Si des textures deviennent noires ou disparaissent, désactivez-le.
 Auto a choisi OpenGL sur la GameForce Ace (Mali-G610) avec ARMSX2 2.9.1 le 2026-11-03.
 Jeux PlayStation 3.
+High garde un rendu correct dans les parties très sombres de l'image. Dans un jeu, la puce graphique a eu jusqu'à un cinquième de travail en plus, et le jeu est resté à 30 FPS.
+<b>Si vous le changez :</b> Avec Low, ce jeu affichait des taches bleues et vertes dans les parties très sombres.
 3072 ou 4096
 Seulement si un jeu reste noir après son lancement. Cela a aidé dans God of War Collection sur un appareil à graphismes Adreno. Personne ne l'a essayé avec PanVK.
+Si un jeu est trop lent :
+À 0.5x, la puce graphique a eu environ moitié moins de travail dans un jeu. L'image est moins nette.
+Vérifié avec un seul jeu. D'autres jeux peuvent se comporter différemment.
 Jeux Xbox 360.
 Activé
 Il est activé dès le départ. Laissez-le ainsi, car l'autre méthode donne plus de travail à une puce Mali.
@@ -191,13 +196,11 @@ S'il manque des effets :
 Selon l'application, Fast suffit pour la plupart des jeux.
 <b>Si vous le changez :</b> Accurate a réduit d'environ un quart la vitesse d'un jeu.
 L'application garde les shaders déjà préparés, les jeux saccadent donc moins.
-Si un jeu est trop lent :
 Le jeu dessine moins de pixels, l'image est donc moins nette.
 Si un jeu a des problèmes graphiques :
 Selon l'application, Balanced peut corriger certains jeux.
 Désactivé. Activé si un jeu saccade beaucoup
 Cela peut réduire les saccades, mais l'application prévient d'erreurs d'image.
-Vérifié avec un seul jeu. D'autres jeux peuvent se comporter différemment.
 Jeux Switch. Lu dans la version 0.2.3.
 Ajoutez le fichier ZIP du pilote, touchez Install, puis choisissez-le
 Avec le pilote d'origine de mon Pixel 7, l'application indiquait que rien n'est affiché.

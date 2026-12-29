@@ -1,37 +1,132 @@
 {
-  "id": "armsx3",
-  "order": 50,
-  "name": "ARMSX3",
-  "intro": "PlayStation 3 games.",
-  "tiers": [
-    "mali-v7",
-    "mali-v9",
-    "mali-v10"
-  ],
-  "tests": [],
-  "settings": [
+ "id": "armsx3",
+ "order": 50,
+ "name": "ARMSX3",
+ "intro": "PlayStation 3 games.",
+ "tiers": [
+  "mali-v7",
+  "mali-v9",
+  "mali-v10"
+ ],
+ "tests": [
+  {
+   "id": "p7a",
+   "tier": "mali-v10",
+   "device": "Google Pixel 7",
+   "gpu": "Mali-G710",
+   "app": "1.8.2",
+   "driver": "PanVK test build",
+   "driver_sha256": "045dd49c3176",
+   "date": "2026-12-29",
+   "what": "a rhythm game, main menu and one song, 3 starts per value"
+  }
+ ],
+ "settings": [
+  {
+   "group": "renderer",
+   "name": "Shader Precision",
+   "path": "Menu, All Core Settings, Video",
+   "default": "Low",
+   "main": true,
+   "values": [
     {
-      "group": "",
-      "name": "VRAM Allocation Limit",
-      "path": "",
-      "default": "",
-      "main": true,
-      "values": [
-        {
-          "do": "3072 or 4096",
-          "tiers": [
-            "mali-v7",
-            "mali-v9",
-            "mali-v10"
-          ],
-          "tests": []
-        }
-      ],
-      "why": "Only if a game stays black after it starts. It helped in God of War Collection on a device with Adreno graphics. Nobody has tried it with PanVK.",
-      "breaks": "",
-      "measured": [],
-      "reports": []
+     "value": "High",
+     "tiers": [
+      "mali-v10"
+     ],
+     "tests": [
+      "p7a"
+     ]
     }
-  ],
-  "notes": []
+   ],
+   "why": "High keeps very dark parts of the picture right. In one game it gave the graphics chip up to a fifth more work, and the game still ran at 30 FPS.",
+   "breaks": "With Low, that game showed blue and green patches in very dark parts.",
+   "measured": [
+    {
+     "test": "p7a",
+     "metric": "gpu_mcycles_per_frame",
+     "before": [
+      17.3,
+      17.19,
+      17.82
+     ],
+     "after": [
+      19.47,
+      19.55,
+      19.85
+     ]
+    }
+   ],
+   "reports": []
+  },
+  {
+   "group": "",
+   "name": "VRAM Allocation Limit",
+   "path": "",
+   "default": "",
+   "main": true,
+   "values": [
+    {
+     "do": "3072 or 4096",
+     "tiers": [
+      "mali-v7",
+      "mali-v9",
+      "mali-v10"
+     ],
+     "tests": []
+    }
+   ],
+   "why": "Only if a game stays black after it starts. It helped in God of War Collection on a device with Adreno graphics. Nobody has tried it with PanVK.",
+   "breaks": "",
+   "measured": [],
+   "reports": []
+  },
+  {
+   "group": "renderer",
+   "name": "Internal Resolution",
+   "path": "App Settings, Renderer",
+   "default": "Native",
+   "main": false,
+   "values": [
+    {
+     "value": "0.5x",
+     "when": "If a game is too slow",
+     "tiers": [
+      "mali-v10"
+     ],
+     "tests": [
+      "p7a"
+     ]
+    }
+   ],
+   "why": "At 0.5x, the graphics chip had about half the work in one game. The picture is softer.",
+   "breaks": "",
+   "measured": [
+    {
+     "test": "p7a",
+     "metric": "gpu_mcycles_per_frame",
+     "before": [
+      19.47,
+      19.55,
+      19.85
+     ],
+     "after": [
+      9.16,
+      9.63,
+      9.4
+     ]
+    }
+   ],
+   "reports": []
+  }
+ ],
+ "notes": [
+  {
+   "kind": "proof",
+   "html": "Checked with one game. Other games can behave differently.",
+   "tiers": [
+    "mali-v10"
+   ]
+  }
+ ]
 }

@@ -139,7 +139,12 @@
 <article class="card emu" id="armsx3" data-gpu="mali-v7 mali-v9 mali-v10">
 <h3><span translate="no">ARMSX3</span></h3>
 <p class="for">PlayStation 3のゲーム用。</p>
-<ul class="sets" data-gpu="mali-v7 mali-v9 mali-v10"><li data-gpu="mali-v7 mali-v9 mali-v10"><span class="set" translate="no">VRAM Allocation Limit</span><div class="v" data-gpu="mali-v7 mali-v9 mali-v10"><div class="val">3072または4096</div><div class="st" data-gpu="mali-v7 mali-v9 mali-v10"><div class="badge b-try">未テスト</div></div></div><p>起動後もゲームの画面が黒いままのときだけ変えてください。Adrenoグラフィックのデバイスでは、God of War Collectionで効果がありました。PanVKではまだ誰も試していません。</p></li></ul>
+<ul class="sets" data-gpu="mali-v7 mali-v9 mali-v10"><li data-gpu="mali-v10"><span class="set" translate="no">Shader Precision</span><div class="v" data-gpu="mali-v10"><div class="val" translate="no">High</div><div class="st" data-gpu="mali-v10"><div class="badge b-ok">私が確認済み</div><div class="by" translate="no">Google Pixel 7 (Mali-G710)</div></div></div><p>Highにすると、画面のとても暗い部分も正しく表示されます。あるゲームではグラフィックチップの負荷が最大で約2割増えましたが、30 FPSのままでした。</p><p class="brk"><b>変更した場合：</b>Lowでは、そのゲームのとても暗い部分に青や緑のまだら模様が出ました。</p></li><li data-gpu="mali-v7 mali-v9 mali-v10"><span class="set" translate="no">VRAM Allocation Limit</span><div class="v" data-gpu="mali-v7 mali-v9 mali-v10"><div class="val">3072または4096</div><div class="st" data-gpu="mali-v7 mali-v9 mali-v10"><div class="badge b-try">未テスト</div></div></div><p>起動後もゲームの画面が黒いままのときだけ変えてください。Adrenoグラフィックのデバイスでは、God of War Collectionで効果がありました。PanVKではまだ誰も試していません。</p></li></ul>
+<details class="more" data-gpu="mali-v10"><summary>その他の設定</summary><ul class="sets" data-gpu="mali-v10"><li data-gpu="mali-v10"><span class="set" translate="no">Internal Resolution</span><div class="v" data-gpu="mali-v10"><div class="when">ゲームが遅すぎる場合：</div><div class="val" translate="no">0.5x</div><div class="st" data-gpu="mali-v10"><div class="badge b-ok">私が確認済み</div><div class="by" translate="no">Google Pixel 7 (Mali-G710)</div></div></div><p>0.5xでは、あるゲームでグラフィックチップの負荷が約半分になりました。画面は少しぼやけます。</p></li></ul></details>
+<p class="proof" data-gpu="mali-v10">1本のゲームで確認しました。ほかのゲームでは結果が異なることがあります。</p>
+<ul class="tests" translate="no" data-gpu="mali-v10">
+<li data-gpu="mali-v10">Google Pixel 7 (Mali-G710) · ARMSX3 1.8.2 · PanVK test build · <span class="nw">2026-12-29</span></li>
+</ul>
 <p class="nochip">このチップ向けの設定はまだありません。</p>
 </article>
 
