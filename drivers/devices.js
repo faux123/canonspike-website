@@ -90,6 +90,10 @@
     const count = document.querySelector(`.glance a[href="#${line}"] .count`);
     if (count && chips.length && count.firstChild && count.firstChild.nodeType === Node.TEXT_NODE) {
       count.firstChild.textContent = String(chips.length);
+      // Arabic carries data-few, data-many, data-other; other languages carry none and keep their word.
+      const small = count.querySelector("small");
+      const form = small?.dataset[new Intl.PluralRules(document.documentElement.lang).select(chips.length)];
+      if (form) small.textContent = form;
     }
     // The card's range ("Adreno 660 to 840") keeps its words; only its two numbers follow the chip list.
     const word = document.querySelector(`.glance a[href="#${line}"] .word`);
