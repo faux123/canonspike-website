@@ -24,7 +24,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.55;overflow-wrap:break-word;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
 main{flex:1;padding:28px 0 56px}
 a{color:var(--link)}
-:focus-visible{outline:3px solid var(--g2);outline-offset:2px;border-radius:6px}
+:focus-visible{outline:3px solid var(--link);outline-offset:2px;border-radius:6px}
 .wrap{max-width:1120px;margin:0 auto;padding:0 16px}
 
 header.site{position:sticky;top:0;z-index:10;background:color-mix(in oklab,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
@@ -252,7 +252,7 @@ code{direction:ltr;unicode-bidi:isolate}
 
 /* Settings page (2026-12-28): one card per emulator, one row per setting. */
 .jump{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px}
-.jump a{border:1px solid var(--line);background:var(--card);font-weight:700}
+.jump a{scroll-margin-block:100px 24px;border:1px solid var(--line);background:var(--card);font-weight:700}
 .emu{margin-top:18px;padding:22px;overflow:hidden}
 .emu::before{content:"";position:absolute;inset-inline:0;top:0;height:5px;background:linear-gradient(var(--fwd),var(--a1),var(--a2))}
 .emu h3{font-size:1.5rem;margin:0}
