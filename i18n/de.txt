@@ -173,7 +173,7 @@ Spiele für die erste Xbox.
 Es gilt ab dem nächsten Start eines Spiels. Lass den Rest, wie er ist.
 Switch-Spiele. Namen aus dem öffentlichen Quellcode der App.
 <span class="val">Installiere die PanVK-ZIP-Datei und wähle sie dann aus</span><span class="badge b-part">Von Spielern gemeldet</span>
-Ein Spieler hat es mit PanVK 2.1.0 Beta 1 auf einem Mali-G615 benutzt. Zwei weitere nutzen es auf anderen Mali-Smartphones und haben noch Probleme.
+Zwei Spieler nutzen es, auf einem Mali-G615 und auf einem Immortalis-G925. Beide haben in manchen Spielen noch Probleme.
 <span class="val">Fast. Accurate, wenn Effekte fehlen</span><span class="badge b-try">Noch nicht getestet</span>
 Laut App reicht Fast für die meisten Spiele.
 <span class="val">Default. Balanced, wenn Objekte flackern</span><span class="badge b-try">Noch nicht getestet</span>
@@ -181,7 +181,7 @@ Laut App kann Balanced manche Spiele reparieren.
 Die App speichert fertige Shader, dadurch ruckeln Spiele weniger.
 <span class="val">Aus. An, wenn ein Spiel stark ruckelt</span><span class="badge b-try">Noch nicht getestet</span>
 Es kann Ruckeln verringern, aber die App warnt vor Bildfehlern.
-Neuere Versionen von PanVK sind hier noch nicht getestet.
+Ich habe Eden mit PanVK nicht selbst getestet.
 Switch-Spiele. Gelesen in Version 0.2.3.
 <span class="val">Füge die PanVK-ZIP-Datei hinzu, tippe auf Install und wähle sie dann aus</span><span class="badge b-ok">Von mir geprüft</span>
 Du brauchst ihn. Mit dem eigenen Treiber meines Pixel 7 meldete die App, dass nichts gezeichnet wird.

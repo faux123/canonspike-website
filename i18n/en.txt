@@ -173,7 +173,7 @@ Games for the first Xbox.
 It takes effect the next time you start a game. Leave the rest as it is.
 Switch games. Names read in the app's public source.
 <span class="val">Install the PanVK ZIP file, then choose it</span><span class="badge b-part">Players report it</span>
-One player ran it with PanVK 2.1.0 beta 1 on a Mali-G615. Two more use it on other Mali phones and still have problems.
+Two players use it, on a Mali-G615 and on an Immortalis-G925. Both still have problems in some games.
 <span class="val">Fast. Accurate if effects are missing</span><span class="badge b-try">Not tested yet</span>
 The app says that Fast is fine for most games.
 <span class="val">Default. Balanced if objects flicker</span><span class="badge b-try">Not tested yet</span>
@@ -181,7 +181,7 @@ The app says that Balanced may fix some games.
 The app saves finished shaders, so games stutter less.
 <span class="val">Off. On if a game stutters a lot</span><span class="badge b-try">Not tested yet</span>
 It can cut stutter, but the app warns of picture errors.
-Newer versions of PanVK are not tested here yet.
+I have not tested Eden with PanVK myself.
 Switch games. Read in version 0.2.3.
 <span class="val">Add the PanVK ZIP file, tap Install, then choose it</span><span class="badge b-ok">Checked by me</span>
 You need it. With my Pixel 7's own driver, the app said that nothing is drawn.

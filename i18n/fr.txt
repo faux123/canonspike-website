@@ -173,7 +173,7 @@ Jeux de la première Xbox.
 Le changement s'applique au prochain lancement d'un jeu. Laissez le reste tel quel.
 Jeux Switch. Noms lus dans le code source public de l'application.
 <span class="val">Installez le fichier ZIP de PanVK, puis choisissez-le</span><span class="badge b-part">Signalé par des joueurs</span>
-Un joueur l'a utilisé avec PanVK 2.1.0 bêta 1 sur un Mali-G615. Deux autres l'utilisent sur d'autres téléphones Mali et ont encore des problèmes.
+Deux joueurs l'utilisent, sur un Mali-G615 et sur un Immortalis-G925. Tous deux ont encore des problèmes dans certains jeux.
 <span class="val">Fast. Accurate s'il manque des effets</span><span class="badge b-try">Pas encore testé</span>
 Selon l'application, Fast suffit pour la plupart des jeux.
 <span class="val">Default. Balanced si des objets clignotent</span><span class="badge b-try">Pas encore testé</span>
@@ -181,7 +181,7 @@ Selon l'application, Balanced peut corriger certains jeux.
 L'application garde les shaders déjà préparés, les jeux saccadent donc moins.
 <span class="val">Désactivé. Activé si un jeu saccade beaucoup</span><span class="badge b-try">Pas encore testé</span>
 Cela peut réduire les saccades, mais l'application prévient d'erreurs d'image.
-Les versions plus récentes de PanVK ne sont pas encore testées ici.
+Je n'ai pas testé Eden avec PanVK moi-même.
 Jeux Switch. Lu dans la version 0.2.3.
 <span class="val">Ajoutez le fichier ZIP de PanVK, touchez Install, puis choisissez-le</span><span class="badge b-ok">Vérifié par moi</span>
 Il vous le faut. Avec le pilote d'origine de mon Pixel 7, l'application indiquait que rien n'est affiché.

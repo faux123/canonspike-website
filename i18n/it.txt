@@ -173,7 +173,7 @@ Giochi per la prima Xbox.
 Ha effetto dal prossimo avvio di un gioco. Lascia il resto com'è.
 Giochi per Switch. Nomi letti nel codice pubblico dell'app.
 <span class="val">Installa il file ZIP di PanVK, poi sceglilo</span><span class="badge b-part">Lo dicono i giocatori</span>
-Un giocatore l'ha usato con PanVK 2.1.0 beta 1 su un Mali-G615. Altri due lo usano su altri telefoni Mali e hanno ancora problemi.
+Due giocatori lo usano, su un Mali-G615 e su un Immortalis-G925. Entrambi hanno ancora problemi in alcuni giochi.
 <span class="val">Fast. Accurate se mancano degli effetti</span><span class="badge b-try">Non ancora testato</span>
 Secondo l'app, Fast va bene per la maggior parte dei giochi.
 <span class="val">Default. Balanced se degli oggetti sfarfallano</span><span class="badge b-try">Non ancora testato</span>
@@ -181,7 +181,7 @@ Secondo l'app, Balanced può sistemare alcuni giochi.
 L'app salva gli shader già pronti, così i giochi scattano meno.
 <span class="val">Disattivato. Attivo se un gioco scatta molto</span><span class="badge b-try">Non ancora testato</span>
 Può ridurre gli scatti, ma l'app avverte di possibili errori nell'immagine.
-Le versioni più recenti di PanVK non sono ancora state testate qui.
+Io non ho testato Eden con PanVK.
 Giochi per Switch. Letto nella versione 0.2.3.
 <span class="val">Aggiungi il file ZIP di PanVK, tocca Install, poi sceglilo</span><span class="badge b-ok">Verificato da me</span>
 Ti serve. Con il driver originale del mio Pixel 7, l'app diceva che non viene disegnato nulla.

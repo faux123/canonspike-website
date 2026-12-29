@@ -173,7 +173,7 @@ Xbox 360 游戏。
 下次启动游戏时生效。其他保持原样。
 Switch 游戏。设置名称取自应用的公开源代码。
 <span class="val">安装 PanVK 的 ZIP 文件，然后选择它</span><span class="badge b-part">玩家反馈</span>
-一位玩家在 Mali-G615 上用 PanVK 2.1.0 beta 1 运行过。另外两位玩家在其他 Mali 手机上使用，仍有问题。
+有两位玩家在使用，设备分别是 Mali-G615 和 Immortalis-G925。两人在部分游戏中仍有问题。
 <span class="val">Fast。缺少特效时选 Accurate</span><span class="badge b-try">尚未测试</span>
 应用说明称，大多数游戏用 Fast 就可以。
 <span class="val">Default。物体闪烁时选 Balanced</span><span class="badge b-try">尚未测试</span>
@@ -181,7 +181,7 @@ Switch 游戏。设置名称取自应用的公开源代码。
 应用会保存已生成的着色器，游戏卡顿会减少。
 <span class="val">关闭。游戏卡顿严重时开启</span><span class="badge b-try">尚未测试</span>
 它可以减少卡顿，但应用提醒可能出现画面错误。
-更新版本的 PanVK 尚未在这里测试。
+我自己没有用 PanVK 测试过 Eden。
 Switch 游戏。设置取自版本 0.2.3。
 <span class="val">添加 PanVK 的 ZIP 文件，点按 Install，然后选择它</span><span class="badge b-ok">我已验证</span>
 这一项是必需的。使用我的 Pixel 7 自带的驱动时，应用提示不会绘制任何画面。

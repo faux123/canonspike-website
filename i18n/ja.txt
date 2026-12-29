@@ -173,7 +173,7 @@ Mali-G77のスマートフォンで、標準のドライバーではクラッシ
 次にゲームを起動したときから有効になります。ほかはそのままにしておきます。
 Switchゲーム用。設定名はアプリの公開ソースで確認しました。
 <span class="val">PanVKのZIPファイルをインストールして選ぶ</span><span class="badge b-part">プレイヤーの報告</span>
-1人のプレイヤーがMali-G615とPanVK 2.1.0 beta 1で動かしました。ほかの2人は別のMaliスマートフォンで使っていますが、まだ問題が残っています。
+2人のプレイヤーが、Mali-G615とImmortalis-G925で使っています。どちらも、一部のゲームでまだ問題が残っています。
 <span class="val">Fast。エフェクトが欠けるならAccurate</span><span class="badge b-try">未テスト</span>
 アプリの説明では、ほとんどのゲームはFastで問題ありません。
 <span class="val">Default。物がちらつくならBalanced</span><span class="badge b-try">未テスト</span>
@@ -181,7 +181,7 @@ Switchゲーム用。設定名はアプリの公開ソースで確認しまし�
 できあがったシェーダーをアプリが保存するので、カクつきが減ります。
 <span class="val">オフ。カクつきがひどいゲームではオン</span><span class="badge b-try">未テスト</span>
 カクつきが減ることがありますが、アプリは画面の乱れについて注意しています。
-これより新しいPanVKは、ここではまだテストしていません。
+私自身は、EdenをPanVKでテストしていません。
 Switchゲーム用。バージョン0.2.3で確認した項目です。
 <span class="val">PanVKのZIPファイルを追加し、Installをタップして選ぶ</span><span class="badge b-ok">私が確認済み</span>
 これは必須です。私のPixel 7の標準ドライバーでは、何も描画されないとアプリに表示されました。

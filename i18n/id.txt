@@ -173,7 +173,7 @@ Game untuk Xbox pertama.
 Berlaku saat Anda memulai game berikutnya. Biarkan yang lain apa adanya.
 Game Switch. Nama dibaca di kode sumber publik aplikasinya.
 <span class="val">Pasang file ZIP PanVK, lalu pilih file itu</span><span class="badge b-part">Laporan pemain</span>
-Satu pemain memakainya dengan PanVK 2.1.0 beta 1 di Mali-G615. Dua pemain lain memakainya di ponsel Mali lain dan masih punya masalah.
+Dua pemain memakainya, di Mali-G615 dan di Immortalis-G925. Keduanya masih punya masalah di beberapa game.
 <span class="val">Fast. Accurate jika ada efek yang hilang</span><span class="badge b-try">Belum diuji</span>
 Menurut aplikasinya, Fast cukup untuk sebagian besar game.
 <span class="val">Default. Balanced jika ada objek yang berkedip</span><span class="badge b-try">Belum diuji</span>
@@ -181,7 +181,7 @@ Menurut aplikasinya, Balanced bisa memperbaiki beberapa game.
 Aplikasi menyimpan shader yang sudah jadi, sehingga game lebih jarang tersendat.
 <span class="val">Mati. Nyala jika game sering tersendat</span><span class="badge b-try">Belum diuji</span>
 Ini bisa mengurangi sendatan, tetapi aplikasinya memperingatkan soal kesalahan gambar.
-Versi PanVK yang lebih baru belum diuji di sini.
+Saya sendiri belum menguji Eden dengan PanVK.
 Game Switch. Dibaca di versi 0.2.3.
 <span class="val">Tambahkan file ZIP PanVK, ketuk Install, lalu pilih file itu</span><span class="badge b-ok">Sudah saya periksa</span>
 Anda membutuhkannya. Dengan driver bawaan Pixel 7 saya, aplikasi memberi tahu bahwa tidak ada yang digambar.
