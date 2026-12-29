@@ -53,7 +53,7 @@ DroidDeck runs the Linux Steam client on Android and needs two drivers: one for 
 PanVK · Mali
 PanVK for Mali
 For Arm Mali devices. Built on seven devices I own: the POCO X7 Pro (Mali-G720), the Google Pixel 7 (Mali-G710), the GameForce Ace (Mali-G610), the Retroid Pocket 4 Pro (Mali-G77), the Anbernic RG556 (Mali-G57), the Anbernic RG557 (Mali-G615), and the Anbernic RG DS (Mali-G52).
-<a class="btn" href="https://github.com/faux123/panvk-faux123-driver-ace/releases" rel="noopener">Download</a><span class="ver" hidden>Latest public release
+<a class="btn" href="https://github.com/faux123/panvk-faux123-driver-ace/releases" rel="noopener">Download</a><a class="btn alt" href="/drivers/settings/">Settings for your emulator</a><span class="ver" hidden>Latest public release
 One file for every Mali chip it knows. It detects the chip it runs on and turns on only the fixes that chip needs, and I test every release on all seven of my devices. Players have also run it on chips I do not own, such as the Mali-G715 in the Pixel 8a and Pixel 9. A matching chip is a good sign, not a promise. The player results below come from the per-chip downloads from before v1.0.0.
 <span class="badge b-home">Built on</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1060">Test result</a></span>
 <span class="badge b-home">Built on</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1059">Test result</a></span>
@@ -79,7 +79,7 @@ Other Unisoc T820 devices
 An RG556 on its stock software (mine runs a custom kernel)
 How to use one
 Download the driver. It is one ZIP file. Do not unpack it.
-Open an emulator or game launcher that can load custom drivers (for example Winlator, GameNative, or Eden), find its graphics driver setting, and choose the ZIP file. In DroidDeck, use the DroidDeck download: open Components, tap Import .zip, and choose the file.
+Open an emulator or game launcher that can load custom drivers (for example Winlator, GameNative, or Eden), find its graphics driver setting, and choose the ZIP file. In DroidDeck, use the DroidDeck download: open Components, tap Import .zip, and choose the file. For PanVK, see <a href="/drivers/settings/">which settings to choose</a>.
 Want to check it first, or add your device to this page? Run a driver check in <a href="https://play.google.com/store/apps/details?id=com.faux.vktest" rel="noopener">FauxVkTest</a> and upload the result to <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>.
 These drivers come with no support. A driver can do better than your device's own driver in one game and worse in another. Your device's own driver stays installed, and every other app keeps using it.
 Apps from the same developer
@@ -121,3 +121,60 @@ For Android and iPhone
 <span class="soonbadge"><img src="/drivers/img/google-play.webp" width="161" height="48" alt="Coming soon to Google Play: Face Trend" loading="lazy"><span>Coming soon</span></span><span class="soonbadge"><img src="/drivers/img/app-store.svg" width="144" height="48" alt="Coming soon to the App Store: Face Trend" loading="lazy"><span>Coming soon</span></span>
 Drivers by faux123 (Paul Reioux). Device results come from <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>, as of 2026-10-15.
 <a href="/">canonspike.com</a>
+PanVK settings: what to choose in each emulator
+Which settings to choose in GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, the XenDroid family, and hakuX when you use the PanVK driver for Mali. Each one says who has checked it.
+Emulators
+Trouble
+PanVK, <span class="grad">set up right</span>
+The few settings that matter when you use the PanVK driver for Mali in an emulator. Every line says who has checked it.
+Start here
+<b>Add the driver.</b> Get the ZIP file from the <a href="/drivers/#panvk">PanVK download</a> and choose it in your emulator. Do not unpack it.
+<b>Set only what your emulator's list says.</b> Leave everything else as it is.
+<b>Try your game.</b> If something looks wrong, change one thing at a time, so you know what helped.
+Choose your emulator
+<span class="badge b-ok">Checked by me</span>
+I ran it on a device I own. The line names the device and the versions.
+It should help, going by how the app works. Nobody has confirmed it.
+Windows games. Use version 1.4.3 or newer.
+<span class="val">Import the PanVK ZIP file, then choose it in the game's settings</span><span class="badge b-ok">Checked by me</span>
+For DirectX 8 to 11 games.
+For DirectX 12 games.
+PanVK reads these compressed textures by itself, so nothing has to be converted.
+Checked on the Anbernic RG557 (Mali-G615) with test programs, GameNative 1.4.3 prerelease, and a PanVK test build from 2026-12-26. Real games and other Mali chips are not tested yet.
+Did you set up a game with an older GameNative? It keeps its old versions. Open its settings and choose the two versions above.
+Windows games. For version 11.
+<span class="val">2.7.1 or newer</span><span class="badge b-try">Not tested yet</span>
+Winlator can choose the old 1.10.3 because it looks at your phone's own driver, not at PanVK.
+<span class="val">3.0 or newer</span><span class="badge b-try">Not tested yet</span>
+Only for DirectX 12 games.
+Windows games. Read in version 3.5.0.
+<span class="val">Off</span><span class="badge b-try">Not tested yet</span>
+This mode is made for another developer's PanVK driver. With mine it can cause flicker or tearing.
+Check this right after you turn the mode off, because the app may switch it back. Bannerlator warns that converting textures can freeze the phone.
+PlayStation 2 games.
+Do not leave it on Auto. Auto can choose OpenGL, and then PanVK is not used at all.
+<span class="val">On, as a test</span><span class="badge b-try">Not tested yet</span>
+Only for MediaTek phones and the Mali-G57. It can make slow games faster. If textures turn black or go missing, turn it off again.
+Auto chose OpenGL on the GameForce Ace (Mali-G610) with ARMSX2 2.9.1 on 2026-11-03.
+PlayStation 3 games.
+<span class="val">3072 or 4096</span><span class="badge b-try">Not tested yet</span>
+Only if a game stays black after it starts. It helped in God of War Collection on a device with Adreno graphics. Nobody has tried it with PanVK.
+Xbox 360 games.
+<span class="val">On</span><span class="badge b-try">Not tested yet</span>
+It is on from the start. Leave it on, because the other way costs a Mali chip more work.
+Only in Xendroid Plus. PanVK does not have this feature.
+A player got Far Cry Classic running with PanVK 1.1.8 on a Mali-G77, where the phone's own driver crashed: <a href="https://github.com/phforner0/Xendroid-Plus/issues/143" rel="noopener">player report</a>. Known problem: a player sees missing menus and text with PanVK 1.1.9 on the same chip: <a href="https://github.com/phforner0/Xendroid-Plus/issues/168" rel="noopener">player report</a>.
+Add the driver and leave the rest as it is. I know of no setting that helps PanVK here.
+Games for the first Xbox.
+<span class="val">Add a driver, then choose the PanVK ZIP file</span><span class="badge b-try">Not tested yet</span>
+It takes effect the next time you start a game. Leave the rest as it is.
+If something looks wrong
+Black screen
+Close the game, start it again, and wait a minute. Still black? Go back to your device's own driver and try the game once more. If it is black there too, the driver is not the cause.
+Black boxes or missing textures
+Look at the texture setting of your emulator above. PanVK does not need converted textures.
+The game closes
+Choose your device's own driver in the emulator. PanVK never replaces it, so you can always go back.
+Did a setting help on your phone? Tell me in the <a href="https://discord.gg/2gEkPPxzh3" rel="noopener">FauxApps Discord</a>, with your phone, the emulator, and the driver version.
+Settings read in the apps on 2026-12-28. Apps change, so a name can differ in your version.
+<a href="/drivers/">All drivers by faux123 (Paul Reioux)</a>

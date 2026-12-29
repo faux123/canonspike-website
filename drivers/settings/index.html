@@ -14,6 +14,20 @@
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 <link rel="stylesheet" href="/drivers/drivers.css">
 <script type="module" src="/topbar.js"></script>
+<!-- i18n:alternates -->
+<link rel="alternate" hreflang="en" href="https://canonspike.com/drivers/settings/">
+<link rel="alternate" hreflang="es" href="https://canonspike.com/drivers/es/settings/">
+<link rel="alternate" hreflang="it" href="https://canonspike.com/drivers/it/settings/">
+<link rel="alternate" hreflang="fr" href="https://canonspike.com/drivers/fr/settings/">
+<link rel="alternate" hreflang="de" href="https://canonspike.com/drivers/de/settings/">
+<link rel="alternate" hreflang="ja" href="https://canonspike.com/drivers/ja/settings/">
+<link rel="alternate" hreflang="pt-BR" href="https://canonspike.com/drivers/pt/settings/">
+<link rel="alternate" hreflang="zh-Hans" href="https://canonspike.com/drivers/zh-cn/settings/">
+<link rel="alternate" hreflang="zh-Hant" href="https://canonspike.com/drivers/zh-tw/settings/">
+<link rel="alternate" hreflang="id" href="https://canonspike.com/drivers/id/settings/">
+<link rel="alternate" hreflang="ar" href="https://canonspike.com/drivers/ar/settings/">
+<link rel="alternate" hreflang="x-default" href="https://canonspike.com/drivers/settings/">
+<!-- /i18n:alternates -->
 </head>
 <body>
 <header class="site topbar"><div class="wrap">
@@ -23,7 +37,7 @@
 <a href="#apps">Emulators</a>
 <a href="#trouble">Trouble</a>
 </nav>
-</div></header>
+<!-- i18n:menu --><details class="langmenu" translate="no"><summary aria-label="Language: English"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.5 3.9 5.5 3.9 9s-1.3 6.5-3.9 9c-2.6-2.5-3.9-5.5-3.9-9s1.3-6.5 3.9-9z"/></svg><span lang="en">English</span></summary><ul><li><a href="/drivers/settings/" hreflang="en" lang="en" aria-current="true">English</a></li><li><a href="/drivers/es/settings/" hreflang="es" lang="es">Español</a></li><li><a href="/drivers/it/settings/" hreflang="it" lang="it">Italiano</a></li><li><a href="/drivers/fr/settings/" hreflang="fr" lang="fr">Français</a></li><li><a href="/drivers/de/settings/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/drivers/ja/settings/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/drivers/pt/settings/" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="/drivers/zh-cn/settings/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/drivers/zh-tw/settings/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/drivers/id/settings/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/drivers/ar/settings/" hreflang="ar" lang="ar">العربية</a></li></ul></details><!-- /i18n:menu --></div></header>
 
 <main class="fam-mali"><div class="wrap">
 
@@ -52,7 +66,6 @@
 </nav>
 <ul class="legend card">
 <li><span class="badge b-ok">Checked by me</span><p>I ran it on a device I own. The line names the device and the versions.</p></li>
-<li><span class="badge b-part">Players report it</span><p>A player wrote that it works. The line links to the report.</p></li>
 <li><span class="badge b-try">Not tested yet</span><p>It should help, going by how the app works. Nobody has confirmed it.</p></li>
 </ul>
 
@@ -122,14 +135,12 @@
 <h3><span translate="no">XenDroid, Xendroid Plus</span></h3>
 <p class="for">Xbox 360 games.</p>
 <ul class="sets">
-<li><span class="set" translate="no">Far Cry Classic</span><span class="val">Runs with PanVK 1.1.8</span><span class="badge b-part">Players report it</span>
-<p>On a Mali-G77, where the phone's own driver crashed: <a href="https://github.com/phforner0/Xendroid-Plus/issues/143" rel="noopener">player report</a>.</p></li>
 <li><span class="set" translate="no">Avoid geometry shaders</span><span class="val">On</span><span class="badge b-try">Not tested yet</span>
 <p>It is on from the start. Leave it on, because the other way costs a Mali chip more work.</p></li>
 <li><span class="set" translate="no">Vulkan shader objects (EXT)</span><span class="val">Off</span><span class="badge b-try">Not tested yet</span>
 <p>Only in Xendroid Plus. PanVK does not have this feature.</p></li>
 </ul>
-<p class="proof">Known problem: a player sees missing menus and text with PanVK 1.1.9 on a Mali-G77: <a href="https://github.com/phforner0/Xendroid-Plus/issues/168" rel="noopener">player report</a>. Newer versions of the driver are not tested there yet.</p>
+<p class="proof">A player got Far Cry Classic running with PanVK 1.1.8 on a Mali-G77, where the phone's own driver crashed: <a href="https://github.com/phforner0/Xendroid-Plus/issues/143" rel="noopener">player report</a>. Known problem: a player sees missing menus and text with PanVK 1.1.9 on the same chip: <a href="https://github.com/phforner0/Xendroid-Plus/issues/168" rel="noopener">player report</a>.</p>
 </article>
 
 <article class="card emu" id="kiwi360">
@@ -160,6 +171,6 @@
 <footer class="site"><div class="wrap">
 <p>Settings read in the apps on 2026-12-28. Apps change, so a name can differ in your version.</p>
 <p><a href="/drivers/">All drivers by faux123 (Paul Reioux)</a></p>
-</div></footer>
+<!-- i18n:languages --><nav class="langs" translate="no" aria-label="Languages"><a href="/drivers/settings/" lang="en" aria-current="true">English</a><a href="/drivers/es/settings/" lang="es">Español</a><a href="/drivers/it/settings/" lang="it">Italiano</a><a href="/drivers/fr/settings/" lang="fr">Français</a><a href="/drivers/de/settings/" lang="de">Deutsch</a><a href="/drivers/ja/settings/" lang="ja">日本語</a><a href="/drivers/pt/settings/" lang="pt-BR">Português</a><a href="/drivers/zh-cn/settings/" lang="zh-Hans">简体中文</a><a href="/drivers/zh-tw/settings/" lang="zh-Hant">繁體中文</a><a href="/drivers/id/settings/" lang="id">Bahasa Indonesia</a><a href="/drivers/ar/settings/" lang="ar">العربية</a></nav><!-- /i18n:languages --></div></footer>
 </body>
 </html>

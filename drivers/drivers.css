@@ -269,4 +269,4 @@ code{direction:ltr;unicode-bidi:isolate}
 .try h3{margin:0 0 4px}.try p{margin:0;color:var(--muted)}
 .after{margin-top:20px}
 @media (max-width:720px){.emu{padding:20px 16px 16px}.sets li{grid-template-columns:minmax(0,1fr) auto;padding:12px 14px}.set{grid-column:1/-1}}
-.btn.alt{background:var(--card2);color:var(--text);border:1px solid var(--line)}
+.btn.alt{background:var(--card2);color:var(--text);border:1px solid var(--line);white-space:normal;text-align:center;max-width:100%}

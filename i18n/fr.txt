@@ -53,8 +53,8 @@ DroidDeck fait tourner le client Steam pour Linux sur Android et a besoin de deu
 PanVK · Mali
 PanVK pour Mali
 Pour les appareils Arm Mali. Conçu sur sept appareils que je possède : le POCO X7 Pro (Mali-G720), le Google Pixel 7 (Mali-G710), la GameForce Ace (Mali-G610), la Retroid Pocket 4 Pro (Mali-G77), l'Anbernic RG556 (Mali-G57), l'Anbernic RG557 (Mali-G615) et l'Anbernic RG DS (Mali-G52).
-<a class="btn" href="https://github.com/faux123/panvk-faux123-driver-ace/releases" rel="noopener">Télécharger</a><span class="ver" hidden>Dernière version publique
-Un seul fichier pour chaque puce Mali qu'il connaît. Il détecte la puce sur laquelle il tourne et n'active que les correctifs dont elle a besoin, et je teste chaque version sur mes sept appareils. Des joueurs l'ont aussi fait tourner sur des puces que je ne possède pas, comme la Mali-G715 des Pixel 8a et Pixel 9 Une puce identique est un bon signe, pas une promesse. Les résultats de joueurs ci-dessous viennent des téléchargements par puce d'avant la v1.0.0.
+<a class="btn" href="https://github.com/faux123/panvk-faux123-driver-ace/releases" rel="noopener">Télécharger</a><a class="btn alt" href="/drivers/settings/">Réglages pour votre émulateur</a><span class="ver" hidden>Dernière version publique
+Un seul fichier pour chaque puce Mali qu'il connaît. Il détecte la puce sur laquelle il tourne et n'active que les correctifs dont elle a besoin, et je teste chaque version sur mes sept appareils. Des joueurs l'ont aussi fait tourner sur des puces que je ne possède pas, comme la Mali-G715 des Pixel 8a et Pixel 9. Une puce identique est un bon signe, pas une promesse. Les résultats de joueurs ci-dessous viennent des téléchargements par puce d'avant la v1.0.0.
 <span class="badge b-home">Développé sur</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1060">Résultat du test</a></span>
 <span class="badge b-home">Développé sur</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1059">Résultat du test</a></span>
 <span class="badge b-home">Développé sur</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1061">Résultat du test</a></span>
@@ -79,7 +79,7 @@ Autres appareils Unisoc T820
 Une RG556 avec son logiciel d'origine (la mienne tourne sous un kernel custom)
 Comment en utiliser un
 Téléchargez le pilote. C'est un simple fichier ZIP. Ne le décompressez pas.
-Ouvrez un émulateur ou un lanceur de jeux capable de charger des pilotes personnalisés (par exemple Winlator, GameNative ou Eden), trouvez son réglage de pilote graphique et choisissez le fichier ZIP. Dans DroidDeck, utilisez le téléchargement pour DroidDeck : ouvrez Components, touchez Import .zip et choisissez le fichier.
+Ouvrez un émulateur ou un lanceur de jeux capable de charger des pilotes personnalisés (par exemple Winlator, GameNative ou Eden), trouvez son réglage de pilote graphique et choisissez le fichier ZIP. Dans DroidDeck, utilisez le téléchargement pour DroidDeck : ouvrez Components, touchez Import .zip et choisissez le fichier. Pour PanVK, voyez <a href="/drivers/settings/">quels réglages choisir</a>.
 Envie de vérifier d'abord, ou d'ajouter votre appareil à cette page ? Lancez une vérification du pilote dans <a href="https://play.google.com/store/apps/details?id=com.faux.vktest" rel="noopener">FauxVkTest</a> et envoyez le résultat à <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>.
 Ces pilotes sont fournis sans support. Un pilote peut faire mieux que celui de votre appareil dans un jeu et moins bien dans un autre. Le pilote de votre appareil reste installé et toutes les autres applications continuent de l'utiliser.
 Applications du même développeur
@@ -121,3 +121,60 @@ Pour Android et iPhone
 <span class="soonbadge"><img src="/drivers/img/google-play.webp" width="161" height="48" alt="Bientôt sur Google Play : Face Trend" loading="lazy"><span>Bientôt disponible</span></span><span class="soonbadge"><img src="/drivers/img/app-store.svg" width="144" height="48" alt="Bientôt sur l&#x27;App Store : Face Trend" loading="lazy"><span>Bientôt disponible</span></span>
 Pilotes de faux123 (Paul Reioux). Les résultats par appareil proviennent de <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>, état au 2026-10-15.
 <a href="/">canonspike.com</a>
+Réglages PanVK : que choisir dans chaque émulateur
+Quels réglages choisir dans GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, la famille XenDroid et hakuX avec le pilote PanVK pour Mali. Pour chacun, vous voyez qui l'a vérifié.
+Émulateurs
+Problèmes
+PanVK, <span class="grad">bien réglé</span>
+Les quelques réglages qui comptent quand vous utilisez le pilote PanVK pour Mali dans un émulateur. Chaque ligne indique qui l'a vérifié.
+Commencez ici
+<b>Ajoutez le pilote.</b> Récupérez le fichier ZIP depuis le <a href="/drivers/#panvk">téléchargement de PanVK</a> et choisissez-le dans votre émulateur. Ne le décompressez pas.
+<b>Ne réglez que ce qui figure dans la liste de votre émulateur.</b> Laissez tout le reste tel quel.
+<b>Essayez votre jeu.</b> Si l'image a un problème, changez une seule chose à la fois : vous saurez ce qui a aidé.
+Choisissez votre émulateur
+<span class="badge b-ok">Vérifié par moi</span>
+Je l'ai fait tourner sur un appareil que je possède. L'appareil et les versions sont indiqués.
+Cela devrait aider, vu le fonctionnement de l'application. Personne ne l'a confirmé.
+Jeux Windows. Utilisez la version 1.4.3 ou une plus récente.
+<span class="val">Importez le fichier ZIP de PanVK, puis choisissez-le dans les réglages du jeu</span><span class="badge b-ok">Vérifié par moi</span>
+Pour les jeux DirectX 8 à 11.
+Pour les jeux DirectX 12.
+PanVK lit lui-même ces textures compressées, il n'y a donc rien à convertir.
+Vérifié sur l'Anbernic RG557 (Mali-G615) avec des programmes de test, la préversion de GameNative 1.4.3 et une version de test de PanVK du 2026-12-26. Les vrais jeux et les autres puces Mali ne sont pas encore testés.
+Vous avez configuré un jeu avec un GameNative plus ancien ? Il garde ses anciennes versions. Ouvrez ses réglages et choisissez les deux versions ci-dessus.
+Jeux Windows. Pour la version 11.
+<span class="val">2.7.1 ou plus récent</span><span class="badge b-try">Pas encore testé</span>
+Winlator peut choisir l'ancienne version 1.10.3, car il regarde le pilote d'origine de votre téléphone, pas PanVK.
+<span class="val">3.0 ou plus récent</span><span class="badge b-try">Pas encore testé</span>
+Seulement pour les jeux DirectX 12.
+Jeux Windows. Lu dans la version 3.5.0.
+<span class="val">Désactivé</span><span class="badge b-try">Pas encore testé</span>
+Ce mode est fait pour le pilote PanVK d'un autre développeur. Avec le mien, il peut provoquer des scintillements ou des déchirures de l'image.
+Vérifiez ce réglage juste après avoir désactivé le mode, car l'application peut le changer de nouveau. Bannerlator avertit que la conversion des textures peut bloquer le téléphone.
+Jeux PlayStation 2.
+Ne laissez pas Auto. Auto peut choisir OpenGL, et PanVK n'est alors pas utilisé du tout.
+<span class="val">Activé, pour essayer</span><span class="badge b-try">Pas encore testé</span>
+Seulement pour les téléphones MediaTek et le Mali-G57. Cela peut accélérer les jeux lents. Si des textures deviennent noires ou disparaissent, désactivez-le.
+Auto a choisi OpenGL sur la GameForce Ace (Mali-G610) avec ARMSX2 2.9.1 le 2026-11-03.
+Jeux PlayStation 3.
+<span class="val">3072 ou 4096</span><span class="badge b-try">Pas encore testé</span>
+Seulement si un jeu reste noir après son lancement. Cela a aidé dans God of War Collection sur un appareil à graphismes Adreno. Personne ne l'a essayé avec PanVK.
+Jeux Xbox 360.
+<span class="val">Activé</span><span class="badge b-try">Pas encore testé</span>
+Il est activé dès le départ. Laissez-le ainsi, car l'autre méthode donne plus de travail à une puce Mali.
+Seulement dans Xendroid Plus. PanVK n'a pas cette fonction.
+Un joueur a fait tourner Far Cry Classic avec PanVK 1.1.8 sur un Mali-G77, là où le pilote d'origine du téléphone plantait : <a href="https://github.com/phforner0/Xendroid-Plus/issues/143" rel="noopener">retour du joueur</a>. Problème connu : sur la même puce, il manque des menus et du texte à un joueur avec PanVK 1.1.9 : <a href="https://github.com/phforner0/Xendroid-Plus/issues/168" rel="noopener">retour du joueur</a>.
+Ajoutez le pilote et laissez le reste tel quel. Je ne connais aucun réglage qui aide PanVK ici.
+Jeux de la première Xbox.
+<span class="val">Ajoutez un pilote, puis choisissez le fichier ZIP de PanVK</span><span class="badge b-try">Pas encore testé</span>
+Le changement s'applique au prochain lancement d'un jeu. Laissez le reste tel quel.
+Si l'image a un problème
+Écran noir
+Fermez le jeu, relancez-le et attendez une minute. Toujours noir ? Revenez au pilote d'origine de votre appareil et réessayez le jeu. S'il reste noir là aussi, le pilote n'est pas en cause.
+Carrés noirs ou textures manquantes
+Regardez plus haut le réglage des textures de votre émulateur. PanVK n'a pas besoin de textures converties.
+Le jeu se ferme
+Choisissez le pilote d'origine de votre appareil dans l'émulateur. PanVK ne le remplace jamais, vous pouvez donc toujours revenir en arrière.
+Un réglage a aidé sur votre téléphone ? Dites-le-moi sur le <a href="https://discord.gg/2gEkPPxzh3" rel="noopener">Discord FauxApps</a>, avec votre téléphone, l'émulateur et la version du pilote.
+Réglages lus dans les applications le 2026-12-28. Les applications changent, un nom peut donc être différent dans votre version.
+<a href="/drivers/">Tous les pilotes de faux123 (Paul Reioux)</a>

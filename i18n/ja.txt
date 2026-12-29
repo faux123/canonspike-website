@@ -53,7 +53,7 @@ DroidDeckはAndroid上でLinux版のSteamクライアントを動かすアプリ
 PanVK · Mali
 Mali向けPanVK
 Arm Mali搭載デバイス向け。私が持っている7台のデバイスで作っています：POCO X7 Pro（Mali-G720）、Google Pixel 7（Mali-G710）、GameForce Ace（Mali-G610）、Retroid Pocket 4 Pro（Mali-G77）、Anbernic RG556（Mali-G57）、Anbernic RG557（Mali-G615）、Anbernic RG DS（Mali-G52）。
-<a class="btn" href="https://github.com/faux123/panvk-faux123-driver-ace/releases" rel="noopener">ダウンロード</a><span class="ver" hidden>最新の公開版
+<a class="btn" href="https://github.com/faux123/panvk-faux123-driver-ace/releases" rel="noopener">ダウンロード</a><a class="btn alt" href="/drivers/settings/">エミュレーター別の設定</a><span class="ver" hidden>最新の公開版
 認識できるすべてのMaliチップに1つのファイルで対応します。動作中のチップを判別してそのチップに必要な修正だけを有効にし、リリースのたびに私の7台すべてでテストしています。プレイヤーの皆さんは、Pixel 8aとPixel 9のMali-G715など、私が持っていないチップでも動かしています。チップが同じなのは良い兆しですが、動作の保証ではありません。以下のプレイヤーの結果は、v1.0.0より前のチップ別ダウンロードによるものです。
 <span class="badge b-home">開発機</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1060">テスト結果</a></span>
 <span class="badge b-home">開発機</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1059">テスト結果</a></span>
@@ -79,7 +79,7 @@ Mali-G77グラフィックを搭載したその他のデバイス（MediaTek Dim
 標準ソフトウェアのままのRG556（私のものはカスタムカーネルで動かしています）
 使い方
 ドライバーをダウンロードします。ZIPファイル1つで、解凍は不要です。
-カスタムドライバーを読み込めるエミュレーターやゲームランチャー（Winlator、GameNative、Edenなど）を開き、グラフィックドライバーの設定を探して、ZIPファイルを選びます。DroidDeckでは、DroidDeck用のダウンロードを使います。Componentsを開き、Import .zipをタップして、ファイルを選びます。
+カスタムドライバーを読み込めるエミュレーターやゲームランチャー（Winlator、GameNative、Edenなど）を開き、グラフィックドライバーの設定を探して、ZIPファイルを選びます。DroidDeckでは、DroidDeck用のダウンロードを使います。Componentsを開き、Import .zipをタップして、ファイルを選びます。PanVKについては、<a href="/drivers/settings/">選ぶべき設定</a>をご覧ください。
 先に確認したい場合や、お使いのデバイスをこのページに載せたい場合は、<a href="https://play.google.com/store/apps/details?id=com.faux.vktest" rel="noopener">FauxVkTest</a>でドライバーチェックを実行し、結果を<a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>にアップロードしてください。
 これらのドライバーにサポートはありません。ゲームによっては、デバイス標準のドライバーより良くなることも、悪くなることもあります。デバイス標準のドライバーはそのまま残り、ほかのアプリは引き続きそれを使います。
 同じ開発者のアプリ
@@ -121,3 +121,60 @@ AndroidとiPhone向け
 <span class="soonbadge"><img src="/drivers/img/google-play.webp" width="161" height="48" alt="Google Playで近日公開：Face Trend" loading="lazy"><span>近日公開</span></span><span class="soonbadge"><img src="/drivers/img/app-store.svg" width="144" height="48" alt="App Storeで近日公開：Face Trend" loading="lazy"><span>近日公開</span></span>
 faux123（Paul Reioux）によるドライバーです。デバイスの結果は<a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>から取得したもので、2026-10-15時点の情報です。
 <a href="/">canonspike.com</a>
+PanVKの設定：エミュレーターごとに選ぶもの
+Mali向けPanVKドライバーを使うときに、GameNative、Winlator、Bannerlator、ARMSX2、ARMSX3、XenDroid系、hakuXで選ぶ設定です。それぞれ、誰が確認したかを示しています。
+エミュレーター
+困ったとき
+PanVKを<span class="grad">正しく設定</span>
+Mali向けPanVKドライバーをエミュレーターで使うときに、大事な設定だけをまとめました。どの行にも、誰が確認したかを書いています。
+はじめに
+<b>ドライバーを追加します。</b><a href="/drivers/#panvk">PanVKのダウンロード</a>からZIPファイルを入手し、エミュレーターで選びます。展開はしないでください。
+<b>お使いのエミュレーターの一覧にある項目だけを設定します。</b>ほかはそのままにしておきます。
+<b>ゲームを試します。</b>表示がおかしいときは、1つずつ変えてください。何が効いたのかがわかります。
+エミュレーターを選ぶ
+<span class="badge b-ok">私が確認済み</span>
+私が持っているデバイスで動かしました。デバイス名とバージョンも書いてあります。
+アプリの仕組みから見て、効果があるはずです。まだ誰も確認していません。
+Windowsゲーム用。バージョン1.4.3以降を使ってください。
+<span class="val">PanVKのZIPファイルをインポートし、ゲームの設定で選ぶ</span><span class="badge b-ok">私が確認済み</span>
+DirectX 8から11のゲーム用です。
+DirectX 12のゲーム用です。
+PanVKはこの圧縮テクスチャをそのまま読めるので、変換は必要ありません。
+Anbernic RG557（Mali-G615）で、テスト用プログラム、GameNative 1.4.3のプレリリース版、2026-12-26のPanVKテストビルドを使って確認しました。実際のゲームとほかのMaliチップは、まだテストしていません。
+以前のGameNativeでゲームを設定しましたか？そのゲームには古いバージョンが残っています。ゲームの設定を開き、上の2つのバージョンを選んでください。
+Windowsゲーム用。バージョン11向けです。
+<span class="val">2.7.1以降</span><span class="badge b-try">未テスト</span>
+WinlatorはPanVKではなくスマートフォン標準のドライバーを見て判断するため、古い1.10.3を選ぶことがあります。
+<span class="val">3.0以降</span><span class="badge b-try">未テスト</span>
+DirectX 12のゲームだけに必要です。
+Windowsゲーム用。バージョン3.5.0で確認した項目です。
+<span class="val">オフ</span><span class="badge b-try">未テスト</span>
+このモードは、別の開発者のPanVKドライバー向けに作られています。私のドライバーでは、ちらつきや画面の乱れが起きることがあります。
+モードをオフにした直後に確認してください。アプリが元に戻すことがあります。Bannerlatorは、テクスチャの変換でスマートフォンが固まることがあると警告しています。
+PlayStation 2のゲーム用。
+Autoのままにしないでください。AutoはOpenGLを選ぶことがあり、その場合PanVKはまったく使われません。
+<span class="val">オン（お試し）</span><span class="badge b-try">未テスト</span>
+MediaTekのスマートフォンとMali-G57だけが対象です。遅いゲームが速くなることがあります。テクスチャが黒くなったり消えたりしたら、オフに戻してください。
+2026-11-03に、GameForce Ace（Mali-G610）のARMSX2 2.9.1でAutoがOpenGLを選びました。
+PlayStation 3のゲーム用。
+<span class="val">3072または4096</span><span class="badge b-try">未テスト</span>
+起動後もゲームの画面が黒いままのときだけ変えてください。Adrenoグラフィックのデバイスでは、God of War Collectionで効果がありました。PanVKではまだ誰も試していません。
+Xbox 360のゲーム用。
+<span class="val">オン</span><span class="badge b-try">未テスト</span>
+最初からオンになっています。オンのままにしてください。オフにするとMaliチップの負担が増えます。
+Xendroid Plusだけの項目です。PanVKにこの機能はありません。
+Mali-G77のスマートフォンで、標準のドライバーではクラッシュするFar Cry Classicが、PanVK 1.1.8で動いたという報告があります：<a href="https://github.com/phforner0/Xendroid-Plus/issues/143" rel="noopener">プレイヤーの報告</a>。既知の問題：同じチップのPanVK 1.1.9で、メニューや文字が表示されないという報告があります：<a href="https://github.com/phforner0/Xendroid-Plus/issues/168" rel="noopener">プレイヤーの報告</a>。
+ドライバーを追加し、ほかはそのままにしておきます。ここでPanVKに役立つ設定は、私の知るかぎりありません。
+初代Xboxのゲーム用。
+<span class="val">ドライバーを追加し、PanVKのZIPファイルを選ぶ</span><span class="badge b-try">未テスト</span>
+次にゲームを起動したときから有効になります。ほかはそのままにしておきます。
+表示がおかしいとき
+画面が黒い
+ゲームを閉じ、もう一度起動して1分待ちます。まだ黒いときは、デバイス標準のドライバーに戻して、もう一度試してください。それでも黒いなら、原因はドライバーではありません。
+黒い四角が出る、テクスチャが消える
+上の一覧で、お使いのエミュレーターのテクスチャ設定を確認してください。PanVKにテクスチャの変換は必要ありません。
+ゲームが落ちる
+エミュレーターでデバイス標準のドライバーを選んでください。PanVKが標準のドライバーを置き換えることはないので、いつでも元に戻せます。
+お使いのスマートフォンで効果のあった設定はありますか？<a href="https://discord.gg/2gEkPPxzh3" rel="noopener">FauxAppsのDiscord</a>で、機種名、エミュレーター、ドライバーのバージョンと一緒に教えてください。
+設定は2026-12-28に各アプリで確認しました。アプリは変わるため、お使いのバージョンでは名前が違うことがあります。
+<a href="/drivers/">faux123（Paul Reioux）のすべてのドライバー</a>
