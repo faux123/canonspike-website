@@ -91,7 +91,7 @@ FauxVkTest على Google Play
 تنزيل من Google Play: FauxVkTest
 FauxCooling على GitHub
 <a class="cardlink" href="https://fauxcooling.canonspike.com/" rel="noopener">FauxCooling</a>
-يحافظ على برودة جهازك أثناء اللعب. يعمل على أجهزة AYN وRetroid Pocket المحمولة، وعلى أي هاتف أو جهاز لوحي أو جهاز ألعاب محمول من علامات أخرى بصلاحيات الروت.
+يحافظ على برودة جهازك أثناء اللعب. يعمل على أجهزة AYN وRetroid Pocket المحمولة، وعلى أي هاتف أو جهاز لوحي أو جهاز ألعاب محمول من شركات أخرى بصلاحيات الروت.
 لأجهزة الألعاب المحمولة والهواتف والأجهزة اللوحية بنظام Android
 تنزيل من GitHub: FauxCooling
 FauxClockNG على GitHub
@@ -109,7 +109,7 @@ FauxClockNG على GitHub
 تنزيل من App Store: Shellvana
 Net SD card على Google Play
 <a class="cardlink" href="https://netsd.canonspike.com/" rel="noopener">Net SD card</a>
-مكتبة الألعاب على حاسوبك، تظهر لمحاكيات Android كأنها على بطاقة SD. من دون روت.
+مكتبة ألعابك على الكمبيوتر، تظهر لمحاكيات Android كأنها على بطاقة SD. من دون روت.
 تنزيل من Google Play: Net SD card
 FauxWall على Google Play
 <a class="cardlink" href="https://fauxwall.canonspike.com/" rel="noopener">FauxWall</a>
