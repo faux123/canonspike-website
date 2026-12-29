@@ -34,5 +34,9 @@
   "id": {
     "legal_note": "Ini adalah terjemahan. Versi bahasa Inggris yang berlaku:",
     "language": "Bahasa"
+  },
+  "ar": {
+    "legal_note": "هذه ترجمة، والنسخة الإنجليزية هي المعتمدة:",
+    "language": "اللغة"
   }
 }

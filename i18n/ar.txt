@@ -1,0 +1,123 @@
+تعريفات الرسومات من faux123: معالجات الرسومات التي يعمل عليها كل تعريف
+تعريفان مخصّصان للرسومات على Android من faux123: تعريف Turnip لمعالجات Adreno، وتعريف PanVK لمعالجات Mali. اعرف معالجات الرسومات التي صُمّم لها كل تعريف، وكل معالج ثبت أنه يعمل عليه.
+<a class="brand" href="/drivers/">تعريفات <b>faux123</b></a>
+التعريفات
+التطبيقات
+FauxVkDB
+تعريف واحد <span class="grad">لعائلة كاملة من المعالجات</span>
+تعريف الرسومات هو البرنامج الذي تستخدمه الألعاب لترسم على معالج الرسومات (GPU) في جهازك. أبني كل تعريف من تعريفاتي وأختبره على أجهزة أملكها، ثم يجرّبه اللاعبون على هواتفهم وأجهزتهم المحمولة، ويعمل على بعضها أيضًا.
+تعرض هذه الصفحة عائلة معالجات الرسومات التي صُمّم لها كل تعريف، وكل معالج ثبت أنه يعمل عليه، مع رابط يثبت ذلك.
+<a class="news" href="#droiddeck"><span class="news-tag">جديد</span> <span class="news-text"><b>أصبح Turnip يعمل في DroidDeck.</b> تنزيل واحد يجهّز التعريفين اللذين يحتاج إليهما DroidDeck: واحد لشاشته، وواحد لجانب Linux حيث يعمل Steam وألعابك.</span> <span class="news-go" aria-hidden="true">&larr;</span></a>
+نظرة سريعة
+كل تعريف مصمّم لعائلة واحدة من معالجات الرسومات. يوضّح الرقم عدد المعالجات المختلفة، من هذه العائلة وخارجها، التي ثبت حتى الآن أن التعريف يعمل عليها. اضغط على أي تعريف لترى المعالجات والنتائج التي تثبت ذلك.
+<span class="name">Turnip لمعالجات Adreno 600 و700 و800</span><span class="home">رسومات Qualcomm Snapdragon</span> <span class="count">5<small data-few="معالجات" data-many="معالجًا" data-other="معالج">معالجات</small></span><span class="reach" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><span class="word">من Adreno 660 إلى 840</span>
+<span class="name">PanVK لمعالجات Mali</span><span class="home">رسومات Arm Mali</span> <span class="count">9<small data-few="معالجات" data-many="معالجًا" data-other="معالج">معالجات</small></span><span class="reach" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><span class="word">من Mali-G52 إلى G720</span>
+معاني العلامات
+<span class="badge b-home">جهاز المطوّر</span>
+جهاز أملكه وأختبر عليه كل إصدار.
+<span class="badge b-ok">يعمل</span>
+اجتاز فحص التعريف في FauxVkTest أو أكمل اختبار السرعة فيه، أو أبلغ لاعب أنه يلعب به.
+<span class="badge b-part">يعمل جزئيًا</span>
+يبدأ التعريف بالعمل، لكن بعض الاختبارات فشلت أو لم تكتمل.
+<span class="badge b-no">لا يعمل</span>
+جرّبه أحد اللاعبين على هذا الجهاز ولم ينجح.
+<span class="badge b-try">غير مختبَر</span>
+معالج الرسومات من النوع نفسه، لذا قد يعمل. لم يُبلغنا أحد بنتيجة بعد.
+التعريفات
+تعريف Turnip موجّه إلى الهواتف وأجهزة الألعاب المحمولة ذات شريحة Qualcomm Snapdragon (رسومات Adreno). أما PanVK فهو للشرائح ذات رسومات Arm Mali، ومنها شرائح MediaTek وGoogle Tensor وRockchip وSamsung Exynos وUnisoc.
+منذ الإصدار v1.0.0، صار PanVK تعريفًا واحدًا باسم واحد: ملف واحد لكل أجهزة Mali، يتعرّف على المعالج الذي يعمل عليه ويشغّل الإصلاحات التي يحتاج إليها هذا المعالج فقط.
+Turnip · Adreno
+Turnip لسلاسل Adreno 600 و700 و800
+لأجهزة Qualcomm Snapdragon. طوّرته على سبعة أجهزة أملكها: جهاز AYN Odin 3 (Adreno 830)، وجهاز Retroid Pocket Duo (Adreno 722)، وخمسة هواتف Samsung Galaxy هي: S23 (Adreno 740)، وS22 (Adreno 730)، وS21+ (Adreno 660)، وS20+ (Adreno 650)، وS10 (Adreno 640).
+<a class="btn" href="https://github.com/faux123/turnip-faux123-driver/releases" rel="noopener">تنزيل</a><span class="ver" hidden>أحدث إصدار منشور
+يعمل هذا التعريف على أوسع مجموعة من الأجهزة. يخاطب Turnip كل معالجات Adreno الحديثة باللغة نفسها، لذلك عمل الملف نفسه على خمسة أجيال من رسومات Snapdragon، من هواتف Galaxy لعام 2021 إلى أحدث أجهزة الألعاب المحمولة.
+معالجات الرسومات التي عمل عليها
+الأجهزة
+<span class="badge b-home">جهاز المطوّر</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/4" data-word="check">نتيجة الفحص</a></span>
+<span class="badge b-home">جهاز المطوّر</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/32">نتيجة الفحص</a></span>
+<span class="badge b-home">جهاز المطوّر</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/47">نتيجة الفحص</a></span>
+<span class="badge b-home">جهاز المطوّر</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/30">نتيجة الفحص</a></span>
+<span class="badge b-home">جهاز المطوّر</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1628">نتيجة الفحص</a></span>
+<span class="badge b-home">جهاز المطوّر</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1629">نتيجة الفحص</a></span>
+<span class="badge b-home">جهاز المطوّر</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1633">نتيجة الفحص</a></span>
+<span class="badge b-ok">يعمل</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/604">نتيجة الفحص</a></span>
+<span class="badge b-ok">يعمل</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/641" data-word="speed">اختبار السرعة</a></span>
+<span class="badge b-ok">يعمل</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/235">نتيجة الفحص</a></span>
+<span class="badge b-ok">يعمل</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/102">اختبار السرعة</a></span>
+<span class="badge b-ok">يعمل</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/459">اختبار السرعة</a></span>
+أي جهاز آخر برسومات من سلسلة Adreno 600 أو 700 أو 800
+ومنها Retroid Pocket 5 وRetroid Pocket Mini وAYN Odin 2
+هل تستخدم DroidDeck؟
+يشغّل DroidDeck نسخة Linux من Steam على Android، ويحتاج إلى تعريفين: واحد لشاشته، وواحد لجانب Linux حيث يعمل Steam وألعابك. يضم تنزيل DroidDeck الاثنين في ملف ZIP واحد: اختر من صفحته الملف الذي ينتهي اسمه هكذا: <code>-droiddeck-bundle.zip</code>. لم يُختبر حتى الآن إلا على AYN Odin 3.
+<a class="btn" href="https://github.com/faux123/turnip-faux123-droiddeck/releases" rel="noopener">تنزيل نسخة DroidDeck</a><span class="ver" hidden>أحدث إصدار منشور
+PanVK · Mali
+PanVK لمعالجات Mali
+لأجهزة Arm Mali. طوّرته على سبعة أجهزة أملكها: POCO X7 Pro (Mali-G720)، وGoogle Pixel 7 (Mali-G710)، وGameForce Ace (Mali-G610)، وRetroid Pocket 4 Pro (Mali-G77)، وAnbernic RG556 (Mali-G57)، وAnbernic RG557 (Mali-G615)، وAnbernic RG DS (Mali-G52).
+<a class="btn" href="https://github.com/faux123/panvk-faux123-driver-ace/releases" rel="noopener">تنزيل</a><span class="ver" hidden>أحدث إصدار منشور
+ملف واحد لكل معالجات Mali التي يعرفها. يتعرّف على المعالج الذي يعمل عليه ويشغّل الإصلاحات التي يحتاج إليها هذا المعالج فقط، وأختبر كل إصدار على أجهزتي السبعة كلها. شغّله اللاعبون أيضًا على معالجات لا أملكها، مثل Mali-G715 في Pixel 8a وPixel 9. تطابق المعالج علامة جيدة، لكنه ليس ضمانًا. نتائج اللاعبين أدناه تعود إلى ما قبل الإصدار v1.0.0، حين كان لكل معالج ملف تنزيل خاص به.
+<span class="badge b-home">جهاز المطوّر</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1060">نتيجة الفحص</a></span>
+<span class="badge b-home">جهاز المطوّر</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1059">نتيجة الفحص</a></span>
+<span class="badge b-home">جهاز المطوّر</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1061">نتيجة الفحص</a></span>
+<span class="badge b-home">جهاز المطوّر</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1062">نتيجة الفحص</a></span>
+<span class="badge b-home">جهاز المطوّر</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/2425">نتيجة الفحص</a></span>
+<span class="badge b-home">جهاز المطوّر</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/2691">اختبار السرعة</a></span>
+<span class="badge b-home">جهاز المطوّر</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/4322">اختبار السرعة</a></span>
+<span class="badge b-ok">يعمل</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/744">نتيجة الفحص</a></span>
+<span class="badge b-ok">يعمل</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/560">نتيجة الفحص</a></span>
+<span class="badge b-ok">يعمل</span><span class="src"><a href="https://github.com/faux123/panvk-faux123-driver-rg556/issues/1" rel="noopener">تقرير لاعب</a></span>
+لعب Friday Night Funkin'‎ ومودًا ثقيلًا عبر Winlator، من دون روت.
+<span class="badge b-part">يعمل جزئيًا</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/542">نتيجة الفحص</a></span>
+اجتاز معظم فحص التعريف (فشلت 3 بنود). لم يكتمل اختبار السرعة.
+<span class="badge b-no">لا يعمل</span><span class="src"><a href="https://www.reddit.com/r/EmulationOnAndroid/comments/1wznv0c/mali_custom_drivers_for_rp4_pro_rg556_and/pefm2ov/" rel="noopener">تقرير لاعب</a></span>
+معالج الرسومات من العائلة نفسها، لكن التعريف لم يعمل عليه. تطابق المعالج علامة جيدة، لكنه ليس ضمانًا.
+هاتفا Pixel 7 Pro وPixel 7a (المعالج نفسه في Pixel 7)
+هواتف Pixel 8 وPixel 8 Pro وPixel 9 Pro (من عائلة المعالج الموجود في Pixel 8a وPixel 9)
+أجهزة أخرى بشريحة Rockchip RK3588 أو RK3588S
+أجهزة أخرى برسومات Mali-G77 (من MediaTek Dimensity 1000 إلى 1200)
+جهاز Retroid Pocket 4 العادي (شريحة Dimensity 900 ورسومات Mali-G68)
+أجهزة أخرى بشريحة Unisoc T820
+جهاز RG556 بنظامه الأصلي (جهازي يعمل بكيرنل مخصّص)
+طريقة الاستخدام
+نزّل التعريف. هو ملف ZIP واحد، فلا تفكّ ضغطه.
+افتح محاكيًا أو مشغّل ألعاب يدعم التعريفات المخصّصة (مثل Winlator أو GameNative أو Eden)، وابحث في إعداداته عن خيار تعريف الرسومات، ثم اختر ملف ZIP. في DroidDeck، استخدم تنزيل DroidDeck: افتح "Components" (المكوّنات)، واضغط على "Import .zip" (استيراد ملف ZIP)، ثم اختر الملف.
+هل تريد فحص التعريف أولًا، أو إضافة جهازك إلى هذه الصفحة؟ شغّل فحص التعريف في <a href="https://play.google.com/store/apps/details?id=com.faux.vktest" rel="noopener">FauxVkTest</a> وارفع النتيجة إلى <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>.
+تأتي هذه التعريفات من دون دعم. قد يكون أداء التعريف أفضل من التعريف الأصلي لجهازك في لعبة، وأسوأ منه في أخرى. يبقى التعريف الأصلي مثبّتًا، وتستمر كل التطبيقات الأخرى في استخدامه.
+تطبيقات أخرى من المطوّر نفسه
+اضغط على أي شارة لتفتح صفحة المتجر. الشارة الرمادية التي كُتب تحتها "قريبًا" تعني أن التطبيق ليس في المتجر بعد.
+FauxVkTest على Google Play
+<a class="cardlink" href="https://fauxvkdb.canonspike.com/" rel="noopener">FauxVkTest</a>
+افحص ما يقدّمه تعريف الرسومات (Vulkan) في جهازك فعلًا، وقِس سرعته. كل نتائج الفحص والسرعة في هذه الصفحة مصدرها هذا التطبيق.
+لنظام Android
+تنزيل من Google Play: FauxVkTest
+FauxCooling على GitHub
+<a class="cardlink" href="https://fauxcooling.canonspike.com/" rel="noopener">FauxCooling</a>
+يحافظ على برودة جهازك أثناء اللعب. يعمل على أجهزة AYN وRetroid Pocket المحمولة، وعلى أي هاتف أو جهاز لوحي أو جهاز ألعاب محمول من علامات أخرى بصلاحيات الروت.
+لأجهزة الألعاب المحمولة والهواتف والأجهزة اللوحية بنظام Android
+تنزيل من GitHub: FauxCooling
+FauxClockNG على GitHub
+<a class="cardlink" href="https://fauxclockng.canonspike.com/" rel="noopener">FauxClockNG</a>
+يحتاج إلى الروت. اضبط يدويًا منظّم تردد المعالج (Governor)، وخيارات معالج الرسومات (GPU) والذاكرة والإدخال والإخراج (I/O) والشبكة.
+لأجهزة Android بصلاحيات الروت
+تنزيل من GitHub: FauxClockNG
+<a class="cardlink" href="https://romroster.canonspike.com/" rel="noopener">RomRoster</a>
+قائمة واحدة بكل ألعابك على كل أجهزتك المحمولة. اعرف أي لعبة موجودة على أي جهاز.
+لأجهزة Android وiPhone وiPad
+<a href="https://play.google.com/store/apps/details?id=com.faux123.romroster" rel="noopener"><img src="/drivers/img/google-play.webp" width="161" height="48" alt="تنزيل من Google Play: RomRoster" loading="lazy"></a><span class="soonbadge"><img src="/drivers/img/app-store.svg" width="144" height="48" alt="قريبًا على App Store: RomRoster" loading="lazy"><span>قريبًا</span></span>
+<a class="cardlink" href="https://shellvana.com/" rel="noopener">Shellvana</a>
+عميل SSH يعرض مخرجات الطرفية نصًا سهل القراءة، بدلًا من شبكة أحرف صغيرة.
+تنزيل من Google Play: Shellvana
+تنزيل من App Store: Shellvana
+Net SD card على Google Play
+<a class="cardlink" href="https://netsd.canonspike.com/" rel="noopener">Net SD card</a>
+مكتبة الألعاب على حاسوبك، تظهر لمحاكيات Android كأنها على بطاقة SD. من دون روت.
+تنزيل من Google Play: Net SD card
+FauxWall على Google Play
+<a class="cardlink" href="https://fauxwall.canonspike.com/" rel="noopener">FauxWall</a>
+خلفيات متحركة وثيمات لنظام Android، مع شاشة رئيسية بسيطة ومرتّبة.
+تنزيل من Google Play: FauxWall
+Face Trend
+تابع تغيّر وجهك مع مرور الوقت، بخصوصية وعلى هاتفك.
+لأجهزة Android وiPhone
+<span class="soonbadge"><img src="/drivers/img/google-play.webp" width="161" height="48" alt="قريبًا على Google Play: Face Trend" loading="lazy"><span>قريبًا</span></span><span class="soonbadge"><img src="/drivers/img/app-store.svg" width="144" height="48" alt="قريبًا على App Store: Face Trend" loading="lazy"><span>قريبًا</span></span>
+التعريفات من تطوير faux123 (Paul Reioux). نتائج الأجهزة من <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>، حتى تاريخ ⁦2026-10-15⁩.
+<a href="/">canonspike.com</a>

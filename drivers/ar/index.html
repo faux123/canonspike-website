@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<meta name="text-scale" content="scale">
+<title>تعريفات الرسومات من faux123: معالجات الرسومات التي يعمل عليها كل تعريف</title>
+<meta name="description" content="تعريفان مخصّصان للرسومات على Android من faux123: تعريف Turnip لمعالجات Adreno، وتعريف PanVK لمعالجات Mali. اعرف معالجات الرسومات التي صُمّم لها كل تعريف، وكل معالج ثبت أنه يعمل عليه.">
+<meta name="theme-color" content="#0B1620">
+<link rel="canonical" href="https://canonspike.com/drivers/ar/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="stylesheet" href="/drivers/drivers.css">
+<script type="module" src="/topbar.js"></script>
+<!-- i18n:alternates -->
+<link rel="alternate" hreflang="en" href="https://canonspike.com/drivers/">
+<link rel="alternate" hreflang="es" href="https://canonspike.com/drivers/es/">
+<link rel="alternate" hreflang="it" href="https://canonspike.com/drivers/it/">
+<link rel="alternate" hreflang="fr" href="https://canonspike.com/drivers/fr/">
+<link rel="alternate" hreflang="de" href="https://canonspike.com/drivers/de/">
+<link rel="alternate" hreflang="ja" href="https://canonspike.com/drivers/ja/">
+<link rel="alternate" hreflang="pt-BR" href="https://canonspike.com/drivers/pt/">
+<link rel="alternate" hreflang="zh-Hans" href="https://canonspike.com/drivers/zh-cn/">
+<link rel="alternate" hreflang="zh-Hant" href="https://canonspike.com/drivers/zh-tw/">
+<link rel="alternate" hreflang="id" href="https://canonspike.com/drivers/id/">
+<link rel="alternate" hreflang="ar" href="https://canonspike.com/drivers/ar/">
+<link rel="alternate" hreflang="x-default" href="https://canonspike.com/drivers/">
+<!-- /i18n:alternates -->
+</head>
+<body>
+<header class="site topbar"><div class="wrap">
+<a class="brand" href="/drivers/ar/">تعريفات <b>faux123</b></a>
+<nav aria-label="Main">
+<a href="#drivers">التعريفات</a>
+<a href="#apps">التطبيقات</a>
+<a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>
+</nav>
+<!-- i18n:menu --><details class="langmenu" translate="no"><summary aria-label="اللغة: العربية"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.5 3.9 5.5 3.9 9s-1.3 6.5-3.9 9c-2.6-2.5-3.9-5.5-3.9-9s1.3-6.5 3.9-9z"/></svg><span lang="ar">العربية</span></summary><ul><li><a href="/drivers/" hreflang="en" lang="en">English</a></li><li><a href="/drivers/es/" hreflang="es" lang="es">Español</a></li><li><a href="/drivers/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/drivers/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/drivers/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/drivers/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/drivers/pt/" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="/drivers/zh-cn/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/drivers/zh-tw/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/drivers/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/drivers/ar/" hreflang="ar" lang="ar" aria-current="true">العربية</a></li></ul></details><!-- /i18n:menu --></div></header>
+
+<main><div class="wrap">
+
+<section class="hero"><div class="aurora" aria-hidden="true"></div>
+<h1>تعريف واحد <span class="grad">لعائلة كاملة من المعالجات</span></h1>
+<p class="sub">تعريف الرسومات هو البرنامج الذي تستخدمه الألعاب لترسم على معالج الرسومات (GPU) في جهازك. أبني كل تعريف من تعريفاتي وأختبره على أجهزة أملكها، ثم يجرّبه اللاعبون على هواتفهم وأجهزتهم المحمولة، ويعمل على بعضها أيضًا.</p>
+<p class="sub">تعرض هذه الصفحة عائلة معالجات الرسومات التي صُمّم لها كل تعريف، وكل معالج ثبت أنه يعمل عليه، مع رابط يثبت ذلك.</p>
+</section>
+
+<a class="news" href="#droiddeck"><span class="news-tag">جديد</span> <span class="news-text"><b>أصبح Turnip يعمل في DroidDeck.</b> تنزيل واحد يجهّز التعريفين اللذين يحتاج إليهما DroidDeck: واحد لشاشته، وواحد لجانب Linux حيث يعمل Steam وألعابك.</span> <span class="news-go" aria-hidden="true">&larr;</span></a>
+
+<h2 id="glance">نظرة سريعة</h2>
+<p class="sub">كل تعريف مصمّم لعائلة واحدة من معالجات الرسومات. يوضّح الرقم عدد المعالجات المختلفة، من هذه العائلة وخارجها، التي ثبت حتى الآن أن التعريف يعمل عليها. اضغط على أي تعريف لترى المعالجات والنتائج التي تثبت ذلك.</p>
+<div class="glance">
+<a class="card fam-adreno" href="#turnip"><span class="name">Turnip لمعالجات Adreno 600 و700 و800</span><span class="home">رسومات Qualcomm Snapdragon</span> <span class="count">5<small data-few="معالجات" data-many="معالجًا" data-other="معالج">معالجات</small></span><span class="reach" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><span class="word">من Adreno 660 إلى 840</span></a>
+<a class="card fam-mali" href="#panvk"><span class="name">PanVK لمعالجات Mali</span><span class="home">رسومات Arm Mali</span> <span class="count">9<small data-few="معالجات" data-many="معالجًا" data-other="معالج">معالجات</small></span><span class="reach" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><span class="word">من Mali-G52 إلى G720</span></a>
+</div>
+
+<h2 id="badges">معاني العلامات</h2>
+<ul class="legend card">
+<li><span class="badge b-home">جهاز المطوّر</span><p>جهاز أملكه وأختبر عليه كل إصدار.</p></li>
+<li><span class="badge b-ok">يعمل</span><p>اجتاز فحص التعريف في FauxVkTest أو أكمل اختبار السرعة فيه، أو أبلغ لاعب أنه يلعب به.</p></li>
+<li><span class="badge b-part">يعمل جزئيًا</span><p>يبدأ التعريف بالعمل، لكن بعض الاختبارات فشلت أو لم تكتمل.</p></li>
+<li><span class="badge b-no">لا يعمل</span><p>جرّبه أحد اللاعبين على هذا الجهاز ولم ينجح.</p></li>
+<li><span class="badge b-try">غير مختبَر</span><p>معالج الرسومات من النوع نفسه، لذا قد يعمل. لم يُبلغنا أحد بنتيجة بعد.</p></li>
+</ul>
+
+<h2 id="drivers">التعريفات</h2>
+<p class="sub">تعريف Turnip موجّه إلى الهواتف وأجهزة الألعاب المحمولة ذات شريحة Qualcomm Snapdragon (رسومات Adreno). أما PanVK فهو للشرائح ذات رسومات Arm Mali، ومنها شرائح MediaTek وGoogle Tensor وRockchip وSamsung Exynos وUnisoc.</p>
+<p class="sub">منذ الإصدار v1.0.0، صار PanVK تعريفًا واحدًا باسم واحد: ملف واحد لكل أجهزة Mali، يتعرّف على المعالج الذي يعمل عليه ويشغّل الإصلاحات التي يحتاج إليها هذا المعالج فقط.</p>
+
+<!-- TURNIP -->
+<article class="card driver fam-adreno" id="turnip">
+<div class="dhead"><div class="who"><p class="kicker">Turnip · Adreno</p><h2>Turnip لسلاسل Adreno 600 و700 و800</h2>
+<p>لأجهزة Qualcomm Snapdragon. طوّرته على سبعة أجهزة أملكها: جهاز AYN Odin 3 (Adreno 830)، وجهاز Retroid Pocket Duo (Adreno 722)، وخمسة هواتف Samsung Galaxy هي: S23 (Adreno 740)، وS22 (Adreno 730)، وS21+ (Adreno 660)، وS20+ (Adreno 650)، وS10 (Adreno 640).</p></div>
+<div class="get"><a class="btn" href="https://github.com/faux123/turnip-faux123-driver/releases" rel="noopener">تنزيل</a><span class="ver" hidden>أحدث إصدار منشور <span class="tag" translate="no"></span></span></div></div>
+<div class="dbody">
+<p class="say">يعمل هذا التعريف على أوسع مجموعة من الأجهزة. يخاطب Turnip كل معالجات Adreno الحديثة باللغة نفسها، لذلك عمل الملف نفسه على خمسة أجيال من رسومات Snapdragon، من هواتف Galaxy لعام 2021 إلى أحدث أجهزة الألعاب المحمولة.</p>
+<div><p class="label">معالجات الرسومات التي عمل عليها</p>
+<div class="chips" translate="no"><span class="gpu home">Adreno 640</span><span class="gpu home">Adreno 650</span><span class="gpu home">Adreno 660</span><span class="gpu home">Adreno 722</span><span class="gpu home">Adreno 730</span><span class="gpu home">Adreno 740</span><span class="gpu home">Adreno 830</span><span class="gpu">Adreno 840</span></div></div>
+<div><p class="label">الأجهزة</p><ul class="devs">
+<li class="is-home"><span class="dev" translate="no">AYN Odin 3</span><span class="chip-name" translate="no">Adreno 830</span><span class="badge b-home">جهاز المطوّر</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/4" data-word="check">نتيجة الفحص</a></span></li>
+<li class="is-home"><span class="dev" translate="no">Samsung Galaxy S23</span><span class="chip-name" translate="no">Adreno 740</span><span class="badge b-home">جهاز المطوّر</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/32">نتيجة الفحص</a></span></li>
+<li class="is-home"><span class="dev" translate="no">Samsung Galaxy S22</span><span class="chip-name" translate="no">Adreno 730</span><span class="badge b-home">جهاز المطوّر</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/47">نتيجة الفحص</a></span></li>
+<li class="is-home"><span class="dev" translate="no">Samsung Galaxy S21+ 5G</span><span class="chip-name" translate="no">Adreno 660</span><span class="badge b-home">جهاز المطوّر</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/30">نتيجة الفحص</a></span></li>
+<li class="is-home"><span class="dev" translate="no">Samsung Galaxy S20+ 5G</span><span class="chip-name" translate="no">Adreno 650</span><span class="badge b-home">جهاز المطوّر</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1628">نتيجة الفحص</a></span></li>
+<li class="is-home"><span class="dev" translate="no">Samsung Galaxy S10</span><span class="chip-name" translate="no">Adreno 640</span><span class="badge b-home">جهاز المطوّر</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1629">نتيجة الفحص</a></span></li>
+<li class="is-home"><span class="dev" translate="no">Retroid Pocket Duo</span><span class="chip-name" translate="no">Adreno 722</span><span class="badge b-home">جهاز المطوّر</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1633">نتيجة الفحص</a></span></li>
+<li><span class="dev" translate="no">Samsung Galaxy S26 Ultra</span><span class="chip-name" translate="no">Adreno 840</span><span class="badge b-ok">يعمل</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/604">نتيجة الفحص</a></span></li>
+<li><span class="dev" translate="no">POCO F8 Pro</span><span class="chip-name" translate="no">Adreno 830</span><span class="badge b-ok">يعمل</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/641" data-word="speed">اختبار السرعة</a></span></li>
+<li><span class="dev" translate="no">AYN Odin 2 Portal</span><span class="chip-name" translate="no">Adreno 740</span><span class="badge b-ok">يعمل</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/235">نتيجة الفحص</a></span></li>
+<li><span class="dev" translate="no">AYN Thor</span><span class="chip-name" translate="no">Adreno 740</span><span class="badge b-ok">يعمل</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/102">اختبار السرعة</a></span></li>
+<li><span class="dev" translate="no">Samsung Galaxy S22 Ultra</span><span class="chip-name" translate="no">Adreno 730</span><span class="badge b-ok">يعمل</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/459">اختبار السرعة</a></span></li>
+</ul></div>
+<div class="try"><div><span class="badge b-try">غير مختبَر</span><ul><li>أي جهاز آخر برسومات من سلسلة Adreno 600 أو 700 أو 800</li><li>ومنها Retroid Pocket 5 وRetroid Pocket Mini وAYN Odin 2</li></ul></div></div>
+<div class="altpkg" id="droiddeck"><p class="label">هل تستخدم DroidDeck؟</p>
+<p>يشغّل DroidDeck نسخة Linux من Steam على Android، ويحتاج إلى تعريفين: واحد لشاشته، وواحد لجانب Linux حيث يعمل Steam وألعابك. يضم تنزيل DroidDeck الاثنين في ملف ZIP واحد: اختر من صفحته الملف الذي ينتهي اسمه هكذا: <code>-droiddeck-bundle.zip</code>. لم يُختبر حتى الآن إلا على AYN Odin 3.</p>
+<div class="get"><a class="btn" href="https://github.com/faux123/turnip-faux123-droiddeck/releases" rel="noopener">تنزيل نسخة DroidDeck</a><span class="ver" hidden>أحدث إصدار منشور <span class="tag" translate="no"></span></span></div></div>
+</div></article>
+
+<!-- PANVK -->
+<article class="card driver fam-mali" id="panvk"><span id="pixel7"></span><span id="ace"></span><span id="rp4pro"></span><span id="rg556"></span><span id="rg557"></span><span id="rgds"></span><span id="pocox7pro"></span>
+<div class="dhead"><div class="who"><p class="kicker">PanVK · Mali</p><h2>PanVK لمعالجات Mali</h2>
+<p>لأجهزة Arm Mali. طوّرته على سبعة أجهزة أملكها: POCO X7 Pro (Mali-G720)، وGoogle Pixel 7 (Mali-G710)، وGameForce Ace (Mali-G610)، وRetroid Pocket 4 Pro (Mali-G77)، وAnbernic RG556 (Mali-G57)، وAnbernic RG557 (Mali-G615)، وAnbernic RG DS (Mali-G52).</p></div>
+<div class="get"><a class="btn" href="https://github.com/faux123/panvk-faux123-driver-ace/releases" rel="noopener">تنزيل</a><span class="ver" hidden>أحدث إصدار منشور <span class="tag" translate="no"></span></span></div></div>
+<div class="dbody">
+<p class="say">ملف واحد لكل معالجات Mali التي يعرفها. يتعرّف على المعالج الذي يعمل عليه ويشغّل الإصلاحات التي يحتاج إليها هذا المعالج فقط، وأختبر كل إصدار على أجهزتي السبعة كلها. شغّله اللاعبون أيضًا على معالجات لا أملكها، مثل Mali-G715 في Pixel 8a وPixel 9. تطابق المعالج علامة جيدة، لكنه ليس ضمانًا. نتائج اللاعبين أدناه تعود إلى ما قبل الإصدار v1.0.0، حين كان لكل معالج ملف تنزيل خاص به.</p>
+<div><p class="label">معالجات الرسومات التي عمل عليها</p>
+<div class="chips" translate="no"><span class="gpu home">Mali-G52</span><span class="gpu home">Mali-G57</span><span class="gpu">Mali-G68</span><span class="gpu home">Mali-G77</span><span class="gpu home">Mali-G610</span><span class="gpu home">Mali-G615</span><span class="gpu home">Mali-G710</span><span class="gpu">Mali-G715</span><span class="gpu home">Mali-G720</span></div></div>
+<div><p class="label">الأجهزة</p><ul class="devs">
+<li class="is-home"><span class="dev" translate="no">Google Pixel 7</span><span class="chip-name" translate="no">Mali-G710</span><span class="badge b-home">جهاز المطوّر</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1060">نتيجة الفحص</a></span></li>
+<li class="is-home"><span class="dev" translate="no">GameForce Ace</span><span class="chip-name" translate="no">Mali-G610</span><span class="badge b-home">جهاز المطوّر</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1059">نتيجة الفحص</a></span></li>
+<li class="is-home"><span class="dev" translate="no">Retroid Pocket 4 Pro</span><span class="chip-name" translate="no">Mali-G77</span><span class="badge b-home">جهاز المطوّر</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1061">نتيجة الفحص</a></span></li>
+<li class="is-home"><span class="dev" translate="no">Anbernic RG556</span><span class="chip-name" translate="no">Mali-G57</span><span class="badge b-home">جهاز المطوّر</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1062">نتيجة الفحص</a></span></li>
+<li class="is-home"><span class="dev" translate="no">Anbernic RG557</span><span class="chip-name" translate="no">Mali-G615</span><span class="badge b-home">جهاز المطوّر</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/2425">نتيجة الفحص</a></span></li>
+<li class="is-home"><span class="dev" translate="no">Anbernic RG DS</span><span class="chip-name" translate="no">Mali-G52</span><span class="badge b-home">جهاز المطوّر</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/2691">اختبار السرعة</a></span></li>
+<li class="is-home"><span class="dev" translate="no">POCO X7 Pro</span><span class="chip-name" translate="no">Mali-G720</span><span class="badge b-home">جهاز المطوّر</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/4322">اختبار السرعة</a></span></li>
+<li><span class="dev" translate="no">Google Pixel 9</span><span class="chip-name" translate="no">Mali-G715</span><span class="badge b-ok">يعمل</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/744">نتيجة الفحص</a></span></li>
+<li><span class="dev" translate="no">Google Pixel 8a</span><span class="chip-name" translate="no">Mali-G715</span><span class="badge b-ok">يعمل</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/560">نتيجة الفحص</a></span></li>
+<li><span class="dev" translate="no">Samsung Galaxy A16 5G</span><span class="chip-name" translate="no">Mali-G68</span><span class="badge b-ok">يعمل</span><span class="src"><a href="https://github.com/faux123/panvk-faux123-driver-rg556/issues/1" rel="noopener">تقرير لاعب</a></span>
+<p class="note">لعب Friday Night Funkin'‎ ومودًا ثقيلًا عبر Winlator، من دون روت.</p></li>
+<li><span class="dev" translate="no">Oppo A6 5G</span><span class="chip-name" translate="no">Mali-G57</span><span class="badge b-part">يعمل جزئيًا</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/542">نتيجة الفحص</a></span>
+<p class="note">اجتاز معظم فحص التعريف (فشلت 3 بنود). لم يكتمل اختبار السرعة.</p></li>
+<li><span class="dev" translate="no">Samsung Galaxy Note20 Ultra (Exynos)</span><span class="chip-name" translate="no">Mali-G77</span><span class="badge b-no">لا يعمل</span><span class="src"><a href="https://www.reddit.com/r/EmulationOnAndroid/comments/1wznv0c/mali_custom_drivers_for_rp4_pro_rg556_and/pefm2ov/" rel="noopener">تقرير لاعب</a></span>
+<p class="note">معالج الرسومات من العائلة نفسها، لكن التعريف لم يعمل عليه. تطابق المعالج علامة جيدة، لكنه ليس ضمانًا.</p></li>
+</ul></div>
+<div class="try"><div><span class="badge b-try">غير مختبَر</span><ul><li>هاتفا Pixel 7 Pro وPixel 7a (المعالج نفسه في Pixel 7)</li><li>هواتف Pixel 8 وPixel 8 Pro وPixel 9 Pro (من عائلة المعالج الموجود في Pixel 8a وPixel 9)</li><li>أجهزة أخرى بشريحة Rockchip RK3588 أو RK3588S</li><li>أجهزة أخرى برسومات Mali-G77 (من MediaTek Dimensity 1000 إلى 1200)</li><li>جهاز Retroid Pocket 4 العادي (شريحة Dimensity 900 ورسومات Mali-G68)</li><li>أجهزة أخرى بشريحة Unisoc T820</li><li>جهاز RG556 بنظامه الأصلي (جهازي يعمل بكيرنل مخصّص)</li></ul></div></div>
+</div></article>
+
+<h2 id="how">طريقة الاستخدام</h2>
+<ol class="steps">
+<li class="card"><p>نزّل التعريف. هو ملف ZIP واحد، فلا تفكّ ضغطه.</p></li>
+<li class="card"><p>افتح محاكيًا أو مشغّل ألعاب يدعم التعريفات المخصّصة (مثل Winlator أو GameNative أو Eden)، وابحث في إعداداته عن خيار تعريف الرسومات، ثم اختر ملف ZIP. في DroidDeck، استخدم تنزيل DroidDeck: افتح "Components" (المكوّنات)، واضغط على "Import .zip" (استيراد ملف ZIP)، ثم اختر الملف.</p></li>
+<li class="card"><p>هل تريد فحص التعريف أولًا، أو إضافة جهازك إلى هذه الصفحة؟ شغّل فحص التعريف في <a href="https://play.google.com/store/apps/details?id=com.faux.vktest" rel="noopener">FauxVkTest</a> وارفع النتيجة إلى <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>.</p></li>
+</ol>
+<p class="sub">تأتي هذه التعريفات من دون دعم. قد يكون أداء التعريف أفضل من التعريف الأصلي لجهازك في لعبة، وأسوأ منه في أخرى. يبقى التعريف الأصلي مثبّتًا، وتستمر كل التطبيقات الأخرى في استخدامه.</p>
+
+<section id="apps" class="fam-adreno">
+<h2>تطبيقات أخرى من المطوّر نفسه</h2>
+<p class="sub">اضغط على أي شارة لتفتح صفحة المتجر. الشارة الرمادية التي كُتب تحتها "قريبًا" تعني أن التطبيق ليس في المتجر بعد.</p>
+<div class="grid appgrid">
+<div class="card appcard acc-vktest">
+<a class="appicon" href="https://play.google.com/store/apps/details?id=com.faux.vktest" rel="noopener"><img src="/drivers/img/fauxvktest.webp" width="76" height="76" alt="FauxVkTest على Google Play" loading="lazy"></a>
+<div class="appbody"><h3><a class="cardlink" href="https://fauxvkdb.canonspike.com/" rel="noopener">FauxVkTest</a></h3><p>افحص ما يقدّمه تعريف الرسومات (Vulkan) في جهازك فعلًا، وقِس سرعته. كل نتائج الفحص والسرعة في هذه الصفحة مصدرها هذا التطبيق.</p><p class="meta">لنظام Android</p></div>
+<p class="appstores"><a href="https://play.google.com/store/apps/details?id=com.faux.vktest" rel="noopener"><img src="/drivers/img/google-play.webp" width="161" height="48" alt="تنزيل من Google Play: FauxVkTest" loading="lazy"></a></p>
+</div>
+<div class="card appcard acc-cooling">
+<a class="appicon" href="https://github.com/faux123/fauxcooling-public/releases/latest" rel="noopener"><img src="/drivers/img/fauxcooling.webp" width="76" height="76" alt="FauxCooling على GitHub" loading="lazy"></a>
+<div class="appbody"><h3><a class="cardlink" href="https://fauxcooling.canonspike.com/" rel="noopener">FauxCooling</a></h3><p>يحافظ على برودة جهازك أثناء اللعب. يعمل على أجهزة AYN وRetroid Pocket المحمولة، وعلى أي هاتف أو جهاز لوحي أو جهاز ألعاب محمول من علامات أخرى بصلاحيات الروت.</p><p class="meta">لأجهزة الألعاب المحمولة والهواتف والأجهزة اللوحية بنظام Android</p></div>
+<p class="appstores"><a href="https://github.com/faux123/fauxcooling-public/releases/latest" rel="noopener"><img src="/drivers/img/github.svg" width="161" height="48" alt="تنزيل من GitHub: FauxCooling" loading="lazy"></a></p>
+</div>
+<div class="card appcard acc-clock">
+<a class="appicon" href="https://github.com/faux123/fauxclock-public/releases/latest" rel="noopener"><img src="/drivers/img/fauxclockng.webp" width="76" height="76" alt="FauxClockNG على GitHub" loading="lazy"></a>
+<div class="appbody"><h3><a class="cardlink" href="https://fauxclockng.canonspike.com/" rel="noopener">FauxClockNG</a></h3><p>يحتاج إلى الروت. اضبط يدويًا منظّم تردد المعالج (Governor)، وخيارات معالج الرسومات (GPU) والذاكرة والإدخال والإخراج (I/O) والشبكة.</p><p class="meta">لأجهزة Android بصلاحيات الروت</p></div>
+<p class="appstores"><a href="https://github.com/faux123/fauxclock-public/releases/latest" rel="noopener"><img src="/drivers/img/github.svg" width="161" height="48" alt="تنزيل من GitHub: FauxClockNG" loading="lazy"></a></p>
+</div>
+<div class="card appcard acc-roster">
+<span class="appicon"><img src="/drivers/img/romroster.webp" width="76" height="76" alt="" loading="lazy"></span>
+<div class="appbody"><h3><a class="cardlink" href="https://romroster.canonspike.com/" rel="noopener">RomRoster</a></h3><p>قائمة واحدة بكل ألعابك على كل أجهزتك المحمولة. اعرف أي لعبة موجودة على أي جهاز.</p><p class="meta">لأجهزة Android وiPhone وiPad</p></div>
+<p class="appstores"><a href="https://play.google.com/store/apps/details?id=com.faux123.romroster" rel="noopener"><img src="/drivers/img/google-play.webp" width="161" height="48" alt="تنزيل من Google Play: RomRoster" loading="lazy"></a><span class="soonbadge"><img src="/drivers/img/app-store.svg" width="144" height="48" alt="قريبًا على App Store: RomRoster" loading="lazy"><span>قريبًا</span></span></p>
+</div>
+<div class="card appcard acc-shell">
+<span class="appicon"><img src="/drivers/img/shellvana.webp" width="76" height="76" alt="" loading="lazy"></span>
+<div class="appbody"><h3><a class="cardlink" href="https://shellvana.com/" rel="noopener">Shellvana</a></h3><p>عميل SSH يعرض مخرجات الطرفية نصًا سهل القراءة، بدلًا من شبكة أحرف صغيرة.</p><p class="meta">لأجهزة Android وiPhone وiPad</p></div>
+<p class="appstores"><a href="https://play.google.com/store/apps/details?id=com.faux123.shellvana" rel="noopener"><img src="/drivers/img/google-play.webp" width="161" height="48" alt="تنزيل من Google Play: Shellvana" loading="lazy"></a><a href="https://apps.apple.com/app/shellvana/id6803716803" rel="noopener"><img src="/drivers/img/app-store.svg" width="144" height="48" alt="تنزيل من App Store: Shellvana" loading="lazy"></a></p>
+</div>
+<div class="card appcard acc-netsd">
+<a class="appicon" href="https://play.google.com/store/apps/details?id=com.faux.netsd" rel="noopener"><img src="/drivers/img/netsd.png" width="76" height="76" alt="Net SD card على Google Play" loading="lazy"></a>
+<div class="appbody"><h3><a class="cardlink" href="https://netsd.canonspike.com/" rel="noopener">Net SD card</a></h3><p>مكتبة الألعاب على حاسوبك، تظهر لمحاكيات Android كأنها على بطاقة SD. من دون روت.</p><p class="meta">لنظام Android</p></div>
+<p class="appstores"><a href="https://play.google.com/store/apps/details?id=com.faux.netsd" rel="noopener"><img src="/drivers/img/google-play.webp" width="161" height="48" alt="تنزيل من Google Play: Net SD card" loading="lazy"></a></p>
+</div>
+<div class="card appcard acc-wall">
+<a class="appicon" href="https://play.google.com/store/apps/details?id=com.faux.fauxwall" rel="noopener"><img src="/drivers/img/fauxwall.png" width="76" height="76" alt="FauxWall على Google Play" loading="lazy"></a>
+<div class="appbody"><h3><a class="cardlink" href="https://fauxwall.canonspike.com/" rel="noopener">FauxWall</a></h3><p>خلفيات متحركة وثيمات لنظام Android، مع شاشة رئيسية بسيطة ومرتّبة.</p><p class="meta">لنظام Android</p></div>
+<p class="appstores"><a href="https://play.google.com/store/apps/details?id=com.faux.fauxwall" rel="noopener"><img src="/drivers/img/google-play.webp" width="161" height="48" alt="تنزيل من Google Play: FauxWall" loading="lazy"></a></p>
+</div>
+<div class="card appcard acc-face">
+<span class="appicon"><img src="/drivers/img/facetrend.png" width="76" height="76" alt="" loading="lazy"></span>
+<div class="appbody"><h3>Face Trend</h3><p>تابع تغيّر وجهك مع مرور الوقت، بخصوصية وعلى هاتفك.</p><p class="meta">لأجهزة Android وiPhone</p></div>
+<p class="appstores"><span class="soonbadge"><img src="/drivers/img/google-play.webp" width="161" height="48" alt="قريبًا على Google Play: Face Trend" loading="lazy"><span>قريبًا</span></span><span class="soonbadge"><img src="/drivers/img/app-store.svg" width="144" height="48" alt="قريبًا على App Store: Face Trend" loading="lazy"><span>قريبًا</span></span></p>
+</div></div>
+</section>
+
+</div></main>
+
+<footer class="site"><div class="wrap">
+<p>التعريفات من تطوير faux123 (Paul Reioux). نتائج الأجهزة من <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>، حتى تاريخ ⁦2026-10-15⁩.</p>
+<p><a href="/">canonspike.com</a></p>
+<!-- i18n:languages --><nav class="langs" translate="no" aria-label="Languages"><a href="/drivers/" lang="en">English</a><a href="/drivers/es/" lang="es">Español</a><a href="/drivers/it/" lang="it">Italiano</a><a href="/drivers/fr/" lang="fr">Français</a><a href="/drivers/de/" lang="de">Deutsch</a><a href="/drivers/ja/" lang="ja">日本語</a><a href="/drivers/pt/" lang="pt-BR">Português</a><a href="/drivers/zh-cn/" lang="zh-Hans">简体中文</a><a href="/drivers/zh-tw/" lang="zh-Hant">繁體中文</a><a href="/drivers/id/" lang="id">Bahasa Indonesia</a><a href="/drivers/ar/" lang="ar" aria-current="true">العربية</a></nav><!-- /i18n:languages --></div></footer>
+<script src="/drivers/releases.js" defer></script>
+<script src="/drivers/devices.js" defer></script>
+</body>
+</html>

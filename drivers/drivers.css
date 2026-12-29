@@ -3,7 +3,7 @@
    The site CSP has no 'unsafe-inline', so per-card accents are classes, never style attributes. */
 :root{color-scheme:dark;
 --bg:#0B1620;--bg2:#0F1E2B;--card:#13242F;--card2:#192E3C;--line:#26414f;--text:#EAF3F7;--muted:#A3B8C4;--link:#4FE3A6;
---g1:#3DDC97;--g2:#22D3EE;--g3:#8B5CF6;--grad:linear-gradient(100deg,#3DDC97,#22D3EE 55%,#8B5CF6);--on-grad:#04141c;
+--g1:#3DDC97;--g2:#22D3EE;--g3:#8B5CF6;--start:0%;--fwd:90deg;--tilt:100deg;--grad:linear-gradient(var(--tilt),#3DDC97,#22D3EE 55%,#8B5CF6);--on-grad:#04141c;
 --ok:#3DDC97;--part:#FFB938;--no:#FF6B6B;--none:#6F8796;--gold:#FFC93C;
 --shadow:0 8px 28px rgba(0,0,0,.35);
 --hero-a:rgba(61,220,151,.16);--hero-b:rgba(139,92,246,.20);
@@ -31,7 +31,7 @@ header.site{position:sticky;top:0;z-index:10;background:color-mix(in oklab,var(-
 header.site::after{content:"";display:block;height:2px;background:var(--grad)}
 header.site .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:0 8px;min-height:60px}
 header.site a{white-space:nowrap;overflow-wrap:normal}
-.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;color:var(--text);text-decoration:none;margin-right:auto;min-height:44px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;color:var(--text);text-decoration:none;margin-inline-end:auto;min-height:44px}
 .brand b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 nav{display:flex;gap:2px}
 nav a{color:var(--text);text-decoration:none;padding:0 12px;display:inline-flex;align-items:center;min-height:44px;border-radius:999px;font-weight:600}
@@ -72,22 +72,22 @@ background:radial-gradient(600px 260px at 10% 0%,var(--hero-a),transparent 70%),
 /* at a glance */
 .glance{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr))}
 .glance a{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--text);padding:16px 16px 14px;overflow:hidden;transition:transform .15s,border-color .15s}
-.glance a::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,var(--a1),var(--a2))}
+.glance a::before{content:"";position:absolute;inset-inline:0;top:0;height:4px;background:linear-gradient(var(--fwd),var(--a1),var(--a2))}
 .glance a:hover{border-color:var(--a1)}
 .glance .name{font-weight:800;font-size:1.05rem}
 .glance .home{color:var(--muted);font-size:.9rem}
 .glance .count{font-size:2rem;font-weight:800;line-height:1.1;margin-top:4px}
-.glance .count small{font-size:.9rem;font-weight:600;color:var(--muted);margin-left:6px}
+.glance .count small{font-size:.9rem;font-weight:600;color:var(--muted);margin-inline-start:6px}
 .reach{display:flex;gap:4px;margin-top:2px}
 .reach i{flex:1;height:8px;border-radius:4px;background:color-mix(in oklab,var(--none) 30%,transparent)}
-.reach i.on{background:linear-gradient(90deg,var(--a1),var(--a2))}
+.reach i.on{background:linear-gradient(var(--fwd),var(--a1),var(--a2))}
 .glance .word{font-size:.85rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
 
 /* one driver */
 .driver{margin-top:22px;padding:0;overflow:hidden}
-.driver::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,var(--a1),var(--a2))}
+.driver::before{content:"";position:absolute;inset-inline:0;top:0;height:5px;background:linear-gradient(var(--fwd),var(--a1),var(--a2))}
 .dhead{display:flex;flex-wrap:wrap;align-items:flex-start;gap:14px 20px;padding:24px 22px 18px;
-background:radial-gradient(420px 160px at 0 0,color-mix(in oklab,var(--a1) 16%,transparent),transparent 70%)}
+background:radial-gradient(420px 160px at var(--start) 0,color-mix(in oklab,var(--a1) 16%,transparent),transparent 70%)}
 .dhead .who{flex:1 1 320px;min-width:0}
 .dhead h2{margin:0 0 4px;font-size:1.55rem}
 .dhead h2::before{display:none}
@@ -95,7 +95,7 @@ background:radial-gradient(420px 160px at 0 0,color-mix(in oklab,var(--a1) 16%,t
 .dhead p{margin:0;color:var(--muted)}
 .dhead .get{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
 .altpkg{display:grid;gap:8px}.altpkg p{margin:0}.altpkg .get{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
-.btn{min-height:48px;padding:0 20px;border-radius:14px;border:0;background:linear-gradient(100deg,var(--a1),var(--a2));color:#04141c;font:700 1rem var(--sans);display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.25);transition:transform .15s,filter .15s;white-space:nowrap}
+.btn{min-height:48px;padding:0 20px;border-radius:14px;border:0;background:linear-gradient(var(--tilt),var(--a1),var(--a2));color:#04141c;font:700 1rem var(--sans);display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.25);transition:transform .15s,filter .15s;white-space:nowrap}
 .btn:hover{filter:brightness(1.08)}
 .ver{color:var(--muted);font-size:.85rem}
 /* The release line waits for releases.js; keep its space so the header does not move when it appears. */
@@ -115,7 +115,7 @@ background:radial-gradient(420px 160px at 0 0,color-mix(in oklab,var(--a1) 16%,t
 .devs li.is-home{background:color-mix(in oklab,var(--gold) 7%,var(--card))}
 .dev{font-weight:700}
 .chip-name{color:var(--muted);font-size:.92rem}
-.src{font-size:.92rem;justify-self:end;text-align:right}
+.src{font-size:.92rem;justify-self:end;text-align:end}
 .src a{display:inline-flex;align-items:center;min-height:32px}
 .src span{color:var(--muted)}
 .note{grid-column:1/-1;margin:0;color:var(--muted);font-size:.92rem}
@@ -130,20 +130,20 @@ background:radial-gradient(420px 160px at 0 0,color-mix(in oklab,var(--a1) 16%,t
 .empty{margin:0;padding:14px 16px;border:1px dashed var(--line);border-radius:14px;color:var(--muted)}
 .try{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
 .try>div{border-radius:14px;padding:14px 16px;background:var(--card2);border:1px solid var(--line)}
-.try ul{margin:6px 0 0;padding-left:20px}.try li{margin:2px 0}
+.try ul{margin:6px 0 0;padding-inline-start:20px}.try li{margin:2px 0}
 .try .warn{border-color:color-mix(in oklab,var(--no) 45%,var(--line));background:color-mix(in oklab,var(--no) 7%,var(--card2))}
 
 /* how to */
 .steps{counter-reset:s;list-style:none;margin:0;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
 .steps li{counter-increment:s;padding-top:52px}
-.steps li::before{content:counter(s);position:absolute;top:16px;left:18px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:800;background:var(--grad);color:var(--on-grad)}
+.steps li::before{content:counter(s);position:absolute;top:16px;inset-inline-start:18px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:800;background:var(--grad);color:var(--on-grad)}
 .steps p{margin:0}
 
 /* app cards: FauxVkDB's About page */
 .appgrid{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
 .appcard{display:grid;grid-template-columns:76px minmax(0,1fr);grid-template-rows:1fr auto;gap:14px 16px;align-items:start;padding-top:24px;overflow:hidden;transition:transform .15s,box-shadow .15s,border-color .15s;
-background:radial-gradient(340px 150px at 0 0,color-mix(in oklab,var(--a1) 15%,transparent),transparent 70%),var(--card)}
-.appcard::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,var(--a1),var(--a2))}
+background:radial-gradient(340px 150px at var(--start) 0,color-mix(in oklab,var(--a1) 15%,transparent),transparent 70%),var(--card)}
+.appcard::before{content:"";position:absolute;inset-inline:0;top:0;height:5px;background:linear-gradient(var(--fwd),var(--a1),var(--a2))}
 .appcard:hover{border-color:var(--a1);box-shadow:var(--shadow),0 12px 34px color-mix(in oklab,var(--a1) 26%,transparent)}
 .appicon{display:block;line-height:0}.appicon img{border-radius:22%;box-shadow:0 6px 18px rgba(0,0,0,.35)}
 .appbody h3{font-size:1.25rem;margin:0 0 4px}.appbody p{margin:0}
@@ -154,7 +154,7 @@ background:radial-gradient(340px 150px at 0 0,color-mix(in oklab,var(--a1) 15%,t
 .soonbadge{display:inline-flex;flex-direction:column;align-items:center;gap:4px}.soonbadge img{height:48px;width:auto;display:block;opacity:.45;filter:grayscale(1)}.soonbadge span{font-size:.78rem;font-weight:700;color:var(--muted);letter-spacing:.02em}
 .appcard{position:relative}.cardlink{color:inherit;text-decoration:none}.cardlink::after{content:"";position:absolute;inset:0;border-radius:inherit}
 .appstores{position:relative;z-index:1}.appcard:focus-within{border-color:var(--a1);box-shadow:var(--shadow),0 12px 34px color-mix(in oklab,var(--a1) 26%,transparent)}.cardlink:focus-visible{outline:2px solid var(--a1);outline-offset:-2px}
-@media (max-width:480px){nav{margin-left:-9px}nav a{padding:0 9px;font-size:.95rem}.brand{font-size:1.02rem}.hero{padding:30px 18px 24px}}
+@media (max-width:480px){nav{margin-inline-start:-9px}nav a{padding:0 9px;font-size:.95rem}.brand{font-size:1.02rem}.hero{padding:30px 18px 24px}}
 
 /* Language menu and footer list (2026-10-21), copied from FauxVkDB's .langmenu and .langs. The CSP blocks inline styles, so they live here. */
 .langmenu{position:relative;margin:0;flex:none}
@@ -162,17 +162,17 @@ background:radial-gradient(340px 150px at 0 0,color-mix(in oklab,var(--a1) 15%,t
 .langmenu>summary::-webkit-details-marker{display:none}
 .langmenu>summary:hover,.langmenu[open]>summary{background:var(--card2)}
 .langmenu svg{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7}
-.langmenu>summary::after{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);margin:-4px 2px 0 1px;opacity:.7}
-.langmenu ul{position:absolute;right:0;top:calc(100% + 6px);z-index:20;margin:0;padding:6px;list-style:none;min-width:11.5rem;max-height:calc(100dvh - 84px);overflow-y:auto;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
+.langmenu>summary::after{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);margin-block:-4px 0;margin-inline:1px 2px;opacity:.7}
+.langmenu ul{position:absolute;inset-inline-end:0;top:calc(100% + 6px);z-index:20;margin:0;padding:6px;list-style:none;min-width:11.5rem;max-height:calc(100dvh - 84px);overflow-y:auto;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
 .langmenu li{margin:0;padding:0}
 .langmenu a{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:9px;color:var(--text);text-decoration:none;white-space:nowrap}
 .langmenu a:hover{background:var(--card2)}
 .langmenu a[aria-current]{color:var(--link);font-weight:700}
-.langmenu a[aria-current]::after{content:"\2713";margin-left:auto;padding-left:16px}
+.langmenu a[aria-current]::after{content:"\2713";margin-inline-start:auto;padding-inline-start:16px}
 footer.site .langs{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:10px}
 footer.site .langs a{display:inline-flex;align-items:center;min-height:44px}
 footer.site .langs a[aria-current]{color:var(--text);font-weight:600;text-decoration:none}
-@media (max-width:780px){header.site .wrap:has(.langmenu) nav{order:2;flex:1 0 100%;margin-left:-12px}.langmenu>summary{padding-right:4px}}
+@media (max-width:780px){header.site .wrap:has(.langmenu) nav{order:2;flex:1 0 100%;margin-inline-start:-12px}.langmenu>summary{padding-inline-end:4px}}
 .news{display:flex;align-items:center;gap:14px;margin:14px 0 6px;padding:14px 18px;border-radius:16px;border:1px solid var(--g2);background:var(--card);color:var(--text);text-decoration:none;box-shadow:var(--shadow);transition:transform .15s,filter .15s}
 .news:hover{filter:brightness(1.08)}
 .news-tag{flex:none;padding:4px 10px;border-radius:999px;background:var(--grad);color:var(--on-grad);font-weight:800;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em}
@@ -200,14 +200,14 @@ radial-gradient(45% 40% at 50% 100%,color-mix(in oklab,var(--g2) 22%,transparent
 mask:linear-gradient(#000 55%,transparent 90%)}
 @media (prefers-color-scheme:light){.aurora{opacity:.5}}
 .hero h1{font-size:clamp(2.75rem,1.5rem + 6vw,6.5rem);line-height:.98;font-weight:900;letter-spacing:-.04em;max-width:14ch;margin-bottom:1.25rem}
-.hero .grad{background:linear-gradient(100deg in oklch,var(--g1),var(--g2) 45%,var(--g3) 85%,var(--g1)) 0 0/200% 100%;-webkit-background-clip:text;background-clip:text}
+.hero .grad{background:linear-gradient(var(--tilt) in oklch,var(--g1),var(--g2) 45%,var(--g3) 85%,var(--g1)) 0 0/200% 100%;-webkit-background-clip:text;background-clip:text}
 .hero .sub{font-size:clamp(1.05rem,.95rem + .45vw,1.3rem);max-width:60ch}
 
 /* Bigger section headings and glance numbers. */
 h2{font-size:clamp(1.6rem,1.2rem + 1.6vw,2.4rem);margin-top:clamp(2.5rem,6vw,4rem)}
 .glance{grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:1rem}
 .glance a{padding:1.4rem 1.4rem 1.2rem;border-radius:22px;
-background:radial-gradient(120% 90% at 0 0,color-mix(in oklab,var(--a1) 22%,transparent),transparent 60%),var(--card)}
+background:radial-gradient(120% 90% at var(--start) 0,color-mix(in oklab,var(--a1) 22%,transparent),transparent 60%),var(--card)}
 .glance .name{font-size:1.2rem}
 .glance .count{font-size:clamp(2.6rem,2rem + 2vw,3.6rem);font-weight:900;letter-spacing:-.03em}
 .driver{border-radius:24px}
@@ -239,3 +239,13 @@ background:radial-gradient(120% 90% at 0 0,color-mix(in oklab,var(--a1) 22%,tran
 /* The full-bleed hero is 100vw wide, which includes a classic (non-overlay) scrollbar on Windows and Linux;
    clip the few extra pixels so the page never scrolls sideways. clip, not hidden, keeps the sticky header working. */
 body{overflow-x:clip}
+/* Arabic (2026-12-28): mirrored gradients, Latin names kept left to right, and letters that join (no tracking, more line height). */
+[dir=rtl]{--start:100%;--fwd:270deg;--tilt:260deg}
+[translate=no]{unicode-bidi:isolate}
+code{direction:ltr;unicode-bidi:isolate}
+[dir=rtl] :is(.dev,.chip-name){direction:ltr;text-align:end}
+[dir=rtl] :is(.gpu,.tag){direction:ltr;unicode-bidi:isolate}
+:root:lang(ar){--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Arabic","Geeza Pro",Tahoma,sans-serif}
+:root:lang(ar) body{line-height:1.75}
+:root:lang(ar) :is(h1,h2,.count,.word,.kicker,.label,.news-tag,.soonbadge span){letter-spacing:0;text-transform:none}
+:root:lang(ar) :is(h1,h2,h3){line-height:1.35}

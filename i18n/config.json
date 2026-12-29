@@ -53,6 +53,12 @@
       "prefix": "id",
       "lang": "id",
       "name": "Bahasa Indonesia"
+    },
+    {
+      "prefix": "ar",
+      "lang": "ar",
+      "name": "العربية",
+      "dir": "rtl"
     }
   ],
   "base_path": "/drivers",
