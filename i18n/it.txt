@@ -122,7 +122,7 @@ Per Android e iPhone
 Driver di faux123 (Paul Reioux). I risultati sui dispositivi provengono da <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>, aggiornati al 2026-10-15.
 <a href="/">canonspike.com</a>
 Impostazioni di PanVK: cosa scegliere in ogni emulatore
-Quali impostazioni scegliere in GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, nella famiglia XenDroid e in hakuX quando usi il driver PanVK per Mali. Per ognuna è indicato chi l'ha verificata.
+Quali impostazioni scegliere in GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, Eden, Peanuts Native, Swap2-Native, nella famiglia XenDroid e in hakuX quando usi il driver PanVK per Mali. Per ognuna è indicato chi l'ha verificata.
 <a class="skip" href="#main">Vai al contenuto</a>
 Emulatori
 Problemi
@@ -135,6 +135,8 @@ Inizia da qui
 Scegli il tuo emulatore
 <span class="badge b-ok">Verificato da me</span>
 L'ho provato su un dispositivo che possiedo. Sono indicati il dispositivo e le versioni.
+<span class="badge b-part">Lo dicono i giocatori</span>
+Me l'ha detto un giocatore. Io non l'ho verificato.
 Dovrebbe aiutare, per come funziona l'app. Nessuno lo ha confermato.
 Giochi Windows. Usa la versione 1.4.3 o successiva.
 <span class="val">Importa il file ZIP di PanVK, poi sceglilo nelle impostazioni del gioco</span><span class="badge b-ok">Verificato da me</span>
@@ -169,6 +171,32 @@ Aggiungi il driver e lascia il resto com'è. Non conosco impostazioni che aiutin
 Giochi per la prima Xbox.
 <span class="val">Aggiungi un driver, poi scegli il file ZIP di PanVK</span><span class="badge b-try">Non ancora testato</span>
 Ha effetto dal prossimo avvio di un gioco. Lascia il resto com'è.
+Giochi per Switch. Nomi letti nel codice pubblico dell'app.
+<span class="val">Installa il file ZIP di PanVK, poi sceglilo</span><span class="badge b-part">Lo dicono i giocatori</span>
+Due giocatori lo usano, su un Mali-G615 e su un Immortalis-G925. Entrambi hanno ancora problemi in alcuni giochi.
+<span class="val">Fast. Accurate se mancano degli effetti</span><span class="badge b-try">Non ancora testato</span>
+Secondo l'app, Fast va bene per la maggior parte dei giochi.
+<span class="val">Default. Balanced se degli oggetti sfarfallano</span><span class="badge b-try">Non ancora testato</span>
+Secondo l'app, Balanced può sistemare alcuni giochi.
+L'app salva gli shader già pronti, così i giochi scattano meno.
+<span class="val">Disattivato. Attivo se un gioco scatta molto</span><span class="badge b-try">Non ancora testato</span>
+Può ridurre gli scatti, ma l'app avverte di possibili errori nell'immagine.
+Io non ho testato Eden con PanVK.
+Giochi per Switch. Letto nella versione 0.2.3.
+<span class="val">Aggiungi il file ZIP di PanVK, tocca Install, poi sceglilo</span><span class="badge b-ok">Verificato da me</span>
+Ti serve. Con il driver originale del mio Pixel 7, l'app diceva che non viene disegnato nulla.
+A 0.5x l'immagine di un gioco è diventata bianca e blu. A 1x era giusta.
+È attivo fin dall'inizio. Lascialo così: i giochi scatteranno meno al prossimo avvio.
+Il driver è stato verificato sul Google Pixel 7 (Mali-G710) con Peanuts Native 0.1.8 il 2026-12-03, la risoluzione sulla Retroid Pocket 4 Pro (Mali-G77) con PanVK 2.1.0 beta 11 il 2026-12-21. Le versioni più recenti di PanVK non sono ancora state testate qui.
+Giochi per Switch 2. Letto nella versione 0.2.7 beta.
+Con altri upscaler questo giocatore vedeva un'immagine sbagliata.
+A 720p a questo giocatore l'immagine restava nera.
+<span class="val">Attivo, se l'app si chiude da sola</span><span class="badge b-try">Non ancora testato</span>
+Richiede spazio libero e ci scrive molto.
+<span class="val">Softer, se l'app si chiude da sola</span><span class="badge b-try">Non ancora testato</span>
+Risparmia memoria. Le texture grandi sono un po' più morbide.
+<span class="val">L'altra scelta, se l'app si chiude mentre carica una scena</span><span class="badge b-try">Non ancora testato</span>
+Tutte e tre le segnalazioni vengono da un solo giocatore su Discord, con un solo gioco, su un POCO X7 Pro (Mali-G720) con Swap2-Native 0.2.7 e PanVK 2.1.0 beta 16. Le versioni più recenti di PanVK non sono ancora state testate qui.
 Se qualcosa non va
 Schermo nero
 Chiudi il gioco, riavvialo e aspetta un minuto. Ancora nero? Torna al driver originale del dispositivo e prova il gioco un'altra volta. Se resta nero anche lì, la causa non è il driver.

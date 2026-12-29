@@ -122,7 +122,7 @@ Face Trend
 faux123（Paul Reioux）製作的驅動程式。裝置結果來自 <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>，截至 2026-10-15。
 <a href="/">canonspike.com</a>
 PanVK 設定：每款模擬器該怎麼選
-使用 Mali 版 PanVK 驅動程式時，在 GameNative、Winlator、Bannerlator、ARMSX2、ARMSX3、XenDroid 系列和 hakuX 中該選哪些設定。每一項都註明由誰驗證過。
+使用 Mali 版 PanVK 驅動程式時，在 GameNative、Winlator、Bannerlator、ARMSX2、ARMSX3、Eden、Peanuts Native、Swap2-Native、XenDroid 系列和 hakuX 中該選哪些設定。每一項都註明由誰驗證過。
 <a class="skip" href="#main">跳到主要內容</a>
 模擬器
 遇到問題
@@ -135,6 +135,8 @@ PanVK，<span class="grad">這樣設定才對</span>
 選擇你的模擬器
 <span class="badge b-ok">我已驗證</span>
 我在自己的裝置上執行過，並註明了裝置和版本。
+<span class="badge b-part">玩家回報</span>
+這是一位玩家告訴我的，我自己沒有驗證過。
 從應用程式的運作方式來看應該有用，但還沒有人確認。
 Windows 遊戲。請使用 1.4.3 或更新版本。
 <span class="val">匯入 PanVK 的 ZIP 檔，然後在遊戲設定中選擇它</span><span class="badge b-ok">我已驗證</span>
@@ -169,6 +171,32 @@ Xbox 360 遊戲。
 初代 Xbox 遊戲。
 <span class="val">加入驅動程式，然後選擇 PanVK 的 ZIP 檔</span><span class="badge b-try">尚未測試</span>
 下次啟動遊戲時生效。其他維持原樣。
+Switch 遊戲。設定名稱取自應用程式的公開原始碼。
+<span class="val">安裝 PanVK 的 ZIP 檔，然後選擇它</span><span class="badge b-part">玩家回報</span>
+有兩位玩家在使用，裝置分別是 Mali-G615 和 Immortalis-G925。兩人在部分遊戲中仍有問題。
+<span class="val">Fast。缺少特效時選 Accurate</span><span class="badge b-try">尚未測試</span>
+應用程式的說明表示，大多數遊戲用 Fast 就可以。
+<span class="val">Default。物體閃爍時選 Balanced</span><span class="badge b-try">尚未測試</span>
+應用程式的說明表示，Balanced 可能會修正部分遊戲。
+應用程式會儲存已產生的著色器，遊戲卡頓會減少。
+<span class="val">關閉。遊戲卡頓嚴重時開啟</span><span class="badge b-try">尚未測試</span>
+它可以減少卡頓，但應用程式提醒可能出現畫面錯誤。
+我自己沒有用 PanVK 測試過 Eden。
+Switch 遊戲。設定取自版本 0.2.3。
+<span class="val">加入 PanVK 的 ZIP 檔，輕觸 Install，然後選擇它</span><span class="badge b-ok">我已驗證</span>
+這一項是必要的。使用我的 Pixel 7 內建的驅動程式時，應用程式提示不會繪製任何畫面。
+設為 0.5x 時，一款遊戲的畫面變成了白色和藍色；設為 1x 時正常。
+它預設就是開啟的。請維持開啟，下次啟動遊戲時卡頓會更少。
+驅動程式於 2026-12-03 在 Google Pixel 7（Mali-G710）上用 Peanuts Native 0.1.8 驗證，解析度於 2026-12-21 在 Retroid Pocket 4 Pro（Mali-G77）上用 PanVK 2.1.0 beta 11 驗證。更新版本的 PanVK 尚未在這裡測試。
+Switch 2 遊戲。設定取自版本 0.2.7 beta。
+用其他放大方式時，這位玩家的畫面不正確。
+設為 720p 時，這位玩家的畫面一直是黑的。
+<span class="val">開啟（如果應用程式自行關閉）</span><span class="badge b-try">尚未測試</span>
+它需要可用的儲存空間，並且會大量寫入。
+<span class="val">Softer（如果應用程式自行關閉）</span><span class="badge b-try">尚未測試</span>
+它能節省記憶體，大材質會稍微柔和一些。
+<span class="val">另一個選項（如果應用程式在載入場景時關閉）</span><span class="badge b-try">尚未測試</span>
+這三則回報都來自 Discord 上的同一位玩家，只涉及一款遊戲，裝置是 POCO X7 Pro（Mali-G720），使用 Swap2-Native 0.2.7 和 PanVK 2.1.0 beta 16。更新版本的 PanVK 尚未在這裡測試。
 如果畫面不對
 黑屏
 關閉遊戲，重新啟動，等一分鐘。還是黑屏？換回裝置內建的驅動程式，再試一次。如果那樣也黑屏，就不是驅動程式的問題。

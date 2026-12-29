@@ -122,7 +122,7 @@ AndroidとiPhone向け
 faux123（Paul Reioux）によるドライバーです。デバイスの結果は<a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>から取得したもので、2026-10-15時点の情報です。
 <a href="/">canonspike.com</a>
 PanVKの設定：エミュレーターごとに選ぶもの
-Mali向けPanVKドライバーを使うときに、GameNative、Winlator、Bannerlator、ARMSX2、ARMSX3、XenDroid系、hakuXで選ぶ設定です。それぞれ、誰が確認したかを示しています。
+Mali向けPanVKドライバーを使うときに、GameNative、Winlator、Bannerlator、ARMSX2、ARMSX3、Eden、Peanuts Native、Swap2-Native、XenDroid系、hakuXで選ぶ設定です。それぞれ、誰が確認したかを示しています。
 <a class="skip" href="#main">本文へ移動</a>
 エミュレーター
 困ったとき
@@ -135,6 +135,8 @@ Mali向けPanVKドライバーをエミュレーターで使うときに、大�
 エミュレーターを選ぶ
 <span class="badge b-ok">私が確認済み</span>
 私が持っているデバイスで動かしました。デバイス名とバージョンも書いてあります。
+<span class="badge b-part">プレイヤーの報告</span>
+プレイヤーから聞いた情報です。私自身は確認していません。
 アプリの仕組みから見て、効果があるはずです。まだ誰も確認していません。
 Windowsゲーム用。バージョン1.4.3以降を使ってください。
 <span class="val">PanVKのZIPファイルをインポートし、ゲームの設定で選ぶ</span><span class="badge b-ok">私が確認済み</span>
@@ -169,6 +171,32 @@ Mali-G77のスマートフォンで、標準のドライバーではクラッシ
 初代Xboxのゲーム用。
 <span class="val">ドライバーを追加し、PanVKのZIPファイルを選ぶ</span><span class="badge b-try">未テスト</span>
 次にゲームを起動したときから有効になります。ほかはそのままにしておきます。
+Switchゲーム用。設定名はアプリの公開ソースで確認しました。
+<span class="val">PanVKのZIPファイルをインストールして選ぶ</span><span class="badge b-part">プレイヤーの報告</span>
+2人のプレイヤーが、Mali-G615とImmortalis-G925で使っています。どちらも、一部のゲームでまだ問題が残っています。
+<span class="val">Fast。エフェクトが欠けるならAccurate</span><span class="badge b-try">未テスト</span>
+アプリの説明では、ほとんどのゲームはFastで問題ありません。
+<span class="val">Default。物がちらつくならBalanced</span><span class="badge b-try">未テスト</span>
+アプリの説明では、Balancedで直るゲームがあります。
+できあがったシェーダーをアプリが保存するので、カクつきが減ります。
+<span class="val">オフ。カクつきがひどいゲームではオン</span><span class="badge b-try">未テスト</span>
+カクつきが減ることがありますが、アプリは画面の乱れについて注意しています。
+私自身は、EdenをPanVKでテストしていません。
+Switchゲーム用。バージョン0.2.3で確認した項目です。
+<span class="val">PanVKのZIPファイルを追加し、Installをタップして選ぶ</span><span class="badge b-ok">私が確認済み</span>
+これは必須です。私のPixel 7の標準ドライバーでは、何も描画されないとアプリに表示されました。
+0.5xでは、あるゲームの画面が白と青になりました。1xでは正しく表示されました。
+最初からオンになっています。オンのままにすると、次に起動したときのカクつきが減ります。
+ドライバーは2026-12-03にGoogle Pixel 7（Mali-G710）とPeanuts Native 0.1.8で、解像度は2026-12-21にRetroid Pocket 4 Pro（Mali-G77）とPanVK 2.1.0 beta 11で確認しました。これより新しいPanVKは、ここではまだテストしていません。
+Switch 2ゲーム用。バージョン0.2.7 betaで確認した項目です。
+ほかのアップスケーラーでは、このプレイヤーの画面が乱れました。
+720pでは、このプレイヤーの画面は黒いままでした。
+<span class="val">オン（アプリが勝手に閉じるとき）</span><span class="badge b-try">未テスト</span>
+空き容量が必要で、ストレージに大量に書き込みます。
+<span class="val">Softer（アプリが勝手に閉じるとき）</span><span class="badge b-try">未テスト</span>
+メモリを節約します。大きなテクスチャが少しぼやけます。
+<span class="val">もう一方の選択肢（場面の読み込み中にアプリが閉じるとき）</span><span class="badge b-try">未テスト</span>
+3つの報告はすべて、Discordの1人のプレイヤーが1つのゲームで試したものです。環境はPOCO X7 Pro（Mali-G720）、Swap2-Native 0.2.7、PanVK 2.1.0 beta 16です。これより新しいPanVKは、ここではまだテストしていません。
 表示がおかしいとき
 画面が黒い
 ゲームを閉じ、もう一度起動して1分待ちます。まだ黒いときは、デバイス標準のドライバーに戻して、もう一度試してください。それでも黒いなら、原因はドライバーではありません。

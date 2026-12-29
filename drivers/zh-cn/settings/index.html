@@ -6,10 +6,10 @@
 <meta name="color-scheme" content="dark light">
 <meta name="text-scale" content="scale">
 <title>PanVK 设置：每款模拟器该怎么选</title>
-<meta name="description" content="使用 Mali 版 PanVK 驱动时，在 GameNative、Winlator、Bannerlator、ARMSX2、ARMSX3、XenDroid 系列和 hakuX 中该选哪些设置。每一项都注明由谁验证过。">
+<meta name="description" content="使用 Mali 版 PanVK 驱动时，在 GameNative、Winlator、Bannerlator、ARMSX2、ARMSX3、Eden、Peanuts Native、Swap2-Native、XenDroid 系列和 hakuX 中该选哪些设置。每一项都注明由谁验证过。">
 <meta property="og:type" content="website">
 <meta property="og:title" content="PanVK 设置：每款模拟器该怎么选">
-<meta property="og:description" content="使用 Mali 版 PanVK 驱动时，在 GameNative、Winlator、Bannerlator、ARMSX2、ARMSX3、XenDroid 系列和 hakuX 中该选哪些设置。每一项都注明由谁验证过。">
+<meta property="og:description" content="使用 Mali 版 PanVK 驱动时，在 GameNative、Winlator、Bannerlator、ARMSX2、ARMSX3、Eden、Peanuts Native、Swap2-Native、XenDroid 系列和 hakuX 中该选哪些设置。每一项都注明由谁验证过。">
 <meta property="og:url" content="https://canonspike.com/drivers/zh-cn/settings/">
 <meta name="theme-color" content="#0B1620">
 <link rel="canonical" href="https://canonspike.com/drivers/zh-cn/settings/">
@@ -68,9 +68,13 @@
 <a href="#xendroid">XenDroid</a>
 <a href="#kiwi360">Kiwi360</a>
 <a href="#hakux">hakuX</a>
+<a href="#eden">Eden</a>
+<a href="#peanuts-native">Peanuts Native</a>
+<a href="#swap2-native">Swap2-Native</a>
 </nav>
 <ul class="legend card">
 <li><span class="badge b-ok">我已验证</span><p>我在自己的设备上运行过，并注明了设备和版本。</p></li>
+<li><span class="badge b-part">玩家反馈</span><p>这是一位玩家告诉我的，我自己没有验证过。</p></li>
 <li><span class="badge b-try">尚未测试</span><p>从应用的工作方式来看应该有用，但还没有人确认。</p></li>
 </ul>
 
@@ -161,6 +165,56 @@
 <li><span class="set" translate="no">GPU driver</span><span class="val">添加驱动，然后选择 PanVK 的 ZIP 文件</span><span class="badge b-try">尚未测试</span>
 <p>下次启动游戏时生效。其他保持原样。</p></li>
 </ul>
+</article>
+
+<article class="card emu" id="eden">
+<h3><span translate="no">Eden</span></h3>
+<p class="for">Switch 游戏。设置名称取自应用的公开源代码。</p>
+<ul class="sets">
+<li><span class="set" translate="no">GPU driver manager</span><span class="val">安装 PanVK 的 ZIP 文件，然后选择它</span><span class="badge b-part">玩家反馈</span>
+<p>有两位玩家在使用，设备分别是 Mali-G615 和 Immortalis-G925。两人在部分游戏中仍有问题。</p></li>
+<li><span class="set" translate="no">GPU Mode</span><span class="val">Fast。缺少特效时选 Accurate</span><span class="badge b-try">尚未测试</span>
+<p>应用说明称，大多数游戏用 Fast 就可以。</p></li>
+<li><span class="set" translate="no">GPU Fence Behavior</span><span class="val">Default。物体闪烁时选 Balanced</span><span class="badge b-try">尚未测试</span>
+<p>应用说明称，Balanced 可能会修复部分游戏。</p></li>
+<li><span class="set" translate="no">Disk shader cache</span><span class="val">开启</span><span class="badge b-try">尚未测试</span>
+<p>应用会保存已生成的着色器，游戏卡顿会减少。</p></li>
+<li><span class="set" translate="no">Use asynchronous shaders</span><span class="val">关闭。游戏卡顿严重时开启</span><span class="badge b-try">尚未测试</span>
+<p>它可以减少卡顿，但应用提醒可能出现画面错误。</p></li>
+</ul>
+<p class="proof">我自己没有用 PanVK 测试过 Eden。</p>
+</article>
+
+<article class="card emu" id="peanuts-native">
+<h3><span translate="no">Peanuts Native</span></h3>
+<p class="for">Switch 游戏。设置取自版本 0.2.3。</p>
+<ul class="sets">
+<li><span class="set" translate="no">GPU driver</span><span class="val">添加 PanVK 的 ZIP 文件，点按 Install，然后选择它</span><span class="badge b-ok">我已验证</span>
+<p>这一项是必需的。使用我的 Pixel 7 自带的驱动时，应用提示不会绘制任何画面。</p></li>
+<li><span class="set" translate="no">Resolution scale</span><span class="val" translate="no">1x</span><span class="badge b-ok">我已验证</span>
+<p>设为 0.5x 时，一款游戏的画面变成了白色和蓝色；设为 1x 时正常。</p></li>
+<li><span class="set" translate="no">Learn shaders while playing</span><span class="val">开启</span><span class="badge b-try">尚未测试</span>
+<p>它默认就是开启的。请保持开启，下次启动游戏时卡顿会更少。</p></li>
+</ul>
+<p class="proof">驱动于 2026-12-03 在 Google Pixel 7（Mali-G710）上用 Peanuts Native 0.1.8 验证，分辨率于 2026-12-21 在 Retroid Pocket 4 Pro（Mali-G77）上用 PanVK 2.1.0 beta 11 验证。更新版本的 PanVK 尚未在这里测试。</p>
+</article>
+
+<article class="card emu" id="swap2-native">
+<h3><span translate="no">Swap2-Native</span></h3>
+<p class="for">Switch 2 游戏。设置取自版本 0.2.7 beta。</p>
+<ul class="sets">
+<li><span class="set" translate="no">GPU driver</span><span class="val">安装 PanVK 的 ZIP 文件，然后选择它</span><span class="badge b-part">玩家反馈</span></li>
+<li><span class="set" translate="no">Upscaler</span><span class="val" translate="no">FSR 1</span><span class="badge b-part">玩家反馈</span>
+<p>用其他放大方式时，这位玩家的画面不正确。</p></li>
+<li><span class="set" translate="no">Game resolution</span><span class="val" translate="no">540p</span><span class="badge b-part">玩家反馈</span>
+<p>设为 720p 时，这位玩家的画面一直是黑的。</p></li>
+<li><span class="set" translate="no">RAM saver (uses storage)</span><span class="val">开启（如果应用自行关闭）</span><span class="badge b-try">尚未测试</span>
+<p>它需要可用存储空间，并且会大量写入。</p></li>
+<li><span class="set" translate="no">Texture detail</span><span class="val">Softer（如果应用自行关闭）</span><span class="badge b-try">尚未测试</span>
+<p>它能节省内存，大纹理会稍微柔和一些。</p></li>
+<li><span class="set" translate="no">GPU memory sharing</span><span class="val">另一个选项（如果应用在加载场景时关闭）</span><span class="badge b-try">尚未测试</span></li>
+</ul>
+<p class="proof">这三条反馈都来自 Discord 上的同一位玩家，只涉及一款游戏，设备是 POCO X7 Pro（Mali-G720），使用 Swap2-Native 0.2.7 和 PanVK 2.1.0 beta 16。更新版本的 PanVK 尚未在这里测试。</p>
 </article>
 
 <h2 id="trouble">如果画面不对</h2>

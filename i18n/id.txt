@@ -122,7 +122,7 @@ Untuk Android dan iPhone
 Driver oleh faux123 (Paul Reioux). Hasil perangkat berasal dari <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>, per 2026-10-15.
 <a href="/">canonspike.com</a>
 Pengaturan PanVK: apa yang dipilih di setiap emulator
-Pengaturan yang perlu dipilih di GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, keluarga XenDroid, dan hakuX saat memakai driver PanVK untuk Mali. Di setiap pengaturan tertulis siapa yang sudah memeriksanya.
+Pengaturan yang perlu dipilih di GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, Eden, Peanuts Native, Swap2-Native, keluarga XenDroid, dan hakuX saat memakai driver PanVK untuk Mali. Di setiap pengaturan tertulis siapa yang sudah memeriksanya.
 <a class="skip" href="#main">Langsung ke konten</a>
 Emulator
 Masalah
@@ -135,6 +135,8 @@ Mulai di sini
 Pilih emulator Anda
 <span class="badge b-ok">Sudah saya periksa</span>
 Saya menjalankannya di perangkat milik saya. Perangkat dan versinya disebutkan.
+<span class="badge b-part">Laporan pemain</span>
+Seorang pemain memberi tahu saya. Saya sendiri belum memeriksanya.
 Seharusnya membantu, melihat cara kerja aplikasinya. Belum ada yang memastikannya.
 Game Windows. Gunakan versi 1.4.3 atau yang lebih baru.
 <span class="val">Impor file ZIP PanVK, lalu pilih di pengaturan game</span><span class="badge b-ok">Sudah saya periksa</span>
@@ -169,6 +171,32 @@ Tambahkan driver dan biarkan yang lain apa adanya. Saya tidak tahu ada pengatura
 Game untuk Xbox pertama.
 <span class="val">Tambahkan driver, lalu pilih file ZIP PanVK</span><span class="badge b-try">Belum diuji</span>
 Berlaku saat Anda memulai game berikutnya. Biarkan yang lain apa adanya.
+Game Switch. Nama dibaca di kode sumber publik aplikasinya.
+<span class="val">Pasang file ZIP PanVK, lalu pilih file itu</span><span class="badge b-part">Laporan pemain</span>
+Dua pemain memakainya, di Mali-G615 dan di Immortalis-G925. Keduanya masih punya masalah di beberapa game.
+<span class="val">Fast. Accurate jika ada efek yang hilang</span><span class="badge b-try">Belum diuji</span>
+Menurut aplikasinya, Fast cukup untuk sebagian besar game.
+<span class="val">Default. Balanced jika ada objek yang berkedip</span><span class="badge b-try">Belum diuji</span>
+Menurut aplikasinya, Balanced bisa memperbaiki beberapa game.
+Aplikasi menyimpan shader yang sudah jadi, sehingga game lebih jarang tersendat.
+<span class="val">Mati. Nyala jika game sering tersendat</span><span class="badge b-try">Belum diuji</span>
+Ini bisa mengurangi sendatan, tetapi aplikasinya memperingatkan soal kesalahan gambar.
+Saya sendiri belum menguji Eden dengan PanVK.
+Game Switch. Dibaca di versi 0.2.3.
+<span class="val">Tambahkan file ZIP PanVK, ketuk Install, lalu pilih file itu</span><span class="badge b-ok">Sudah saya periksa</span>
+Anda membutuhkannya. Dengan driver bawaan Pixel 7 saya, aplikasi memberi tahu bahwa tidak ada yang digambar.
+Pada 0.5x, gambar satu game menjadi putih dan biru. Pada 1x gambarnya benar.
+Sejak awal sudah nyala. Biarkan begitu, supaya game lebih jarang tersendat saat dibuka lagi.
+Driver diperiksa di Google Pixel 7 (Mali-G710) dengan Peanuts Native 0.1.8 pada 2026-12-03, resolusi di Retroid Pocket 4 Pro (Mali-G77) dengan PanVK 2.1.0 beta 11 pada 2026-12-21. Versi PanVK yang lebih baru belum diuji di sini.
+Game Switch 2. Dibaca di versi 0.2.7 beta.
+Dengan upscaler lain, gambarnya salah bagi pemain ini.
+Pada 720p, gambarnya tetap hitam bagi pemain ini.
+<span class="val">Nyala, jika aplikasi tertutup sendiri</span><span class="badge b-try">Belum diuji</span>
+Ini memerlukan ruang penyimpanan kosong dan banyak menulis ke sana.
+<span class="val">Softer, jika aplikasi tertutup sendiri</span><span class="badge b-try">Belum diuji</span>
+Ini menghemat memori. Tekstur besar terlihat sedikit lebih lembut.
+<span class="val">Pilihan yang lain, jika aplikasi tertutup saat memuat adegan</span><span class="badge b-try">Belum diuji</span>
+Ketiga laporan berasal dari satu pemain di Discord, dengan satu game, di POCO X7 Pro (Mali-G720) dengan Swap2-Native 0.2.7 dan PanVK 2.1.0 beta 16. Versi PanVK yang lebih baru belum diuji di sini.
 Jika ada yang terlihat salah
 Layar hitam
 Tutup game, buka lagi, dan tunggu satu menit. Masih hitam? Kembali ke driver bawaan perangkat dan coba game itu sekali lagi. Jika di sana juga hitam, penyebabnya bukan driver.
