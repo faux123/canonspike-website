@@ -66,3 +66,13 @@ python3 -m http.server 8000
   or deploy. If `/api/releases` fails, the release line stays hidden and **Download** still opens the
   repo's releases page.
 - The translations were written by Claude and no native speaker has read them.
+
+## Settings page and file addresses (2026-12-28)
+
+- `/drivers/settings/` says which settings to choose in each emulator with PanVK. Its source is
+  `drivers/settings/index.html`, translated like the drivers page. A setting is **Checked by me** only with the
+  device, the versions, and the date on the page. Anything else is **Players report it** (with a link) or
+  **Not tested yet**.
+- `tool/deploy.sh` adds `?v=<hash>` to every stylesheet and script address in the uploaded copy
+  (`tool/stamp.py`), because browsers keep those files for four hours. The sources stay without it.
+  Test: `python3 tool/test_stamp.py`.

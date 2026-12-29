@@ -15,6 +15,7 @@ fi
 out=$(mktemp -d)
 trap 'rm -rf "$out"' EXIT
 git archive HEAD | tar -x -C "$out"
+python3 tool/stamp.py "$out"
 rm -rf "$out/tool" "$out/i18n"
 cd "$out"
 npx --yes wrangler@latest pages deploy . --project-name canonspike-website --branch main --commit-dirty=true

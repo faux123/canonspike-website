@@ -3,7 +3,8 @@
   "source_dir": "drivers",
   "output_dir": "drivers",
   "pages": [
-    "index.html"
+    "index.html",
+    "settings/index.html"
   ],
   "legal_pages": [],
   "note_class": "note",
@@ -63,7 +64,8 @@
   ],
   "base_path": "/drivers",
   "localized_links": [
-    "/drivers/"
+    "/drivers/",
+    "/drivers/settings/"
   ],
   "language_menu_after": "</nav>\n"
 }
