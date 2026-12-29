@@ -123,6 +123,7 @@ Face Trend
 <a href="/">canonspike.com</a>
 إعدادات PanVK: ماذا تختار في كل محاكٍ
 الإعدادات التي تختارها في GameNative وWinlator وBannerlator وARMSX2 وARMSX3 وعائلة XenDroid وhakuX عند استخدام تعريف PanVK لمعالجات Mali. ستجد بجانب كل إعداد من تحقّق منه.
+<a class="skip" href="#main">الانتقال إلى المحتوى</a>
 المحاكيات
 المشكلات
 PanVK <span class="grad">بالإعدادات الصحيحة</span>

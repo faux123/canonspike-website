@@ -123,6 +123,7 @@ Driver di faux123 (Paul Reioux). I risultati sui dispositivi provengono da <a hr
 <a href="/">canonspike.com</a>
 Impostazioni di PanVK: cosa scegliere in ogni emulatore
 Quali impostazioni scegliere in GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, nella famiglia XenDroid e in hakuX quando usi il driver PanVK per Mali. Per ognuna è indicato chi l'ha verificata.
+<a class="skip" href="#main">Vai al contenuto</a>
 Emulatori
 Problemi
 PanVK, <span class="grad">impostato bene</span>

@@ -11,7 +11,7 @@
 --a1:#64748B;--a2:#94A3B8}
 @media (prefers-color-scheme:light){:root{color-scheme:light;
 --bg:#F2F7FA;--bg2:#E8F0F5;--card:#FFFFFF;--card2:#F4F8FB;--line:#cbdbe4;--text:#0B1620;--muted:#425968;--link:#0A6B8F;
---ok:#0E8A57;--part:#B26A00;--no:#C62828;--none:#64798A;--gold:#8A5A00;
+--ok:#0A6B43;--part:#855000;--no:#B71C1C;--none:#64798A;--gold:#7D5100;
 --shadow:0 6px 22px rgba(20,50,70,.10);--hero-a:rgba(61,220,151,.28);--hero-b:rgba(139,92,246,.18)}}
 .fam-adreno{--a1:#FF5A5F;--a2:#FF9F43}.fam-mali{--a1:#3B82F6;--a2:#22D3EE}
 .acc-vktest{--a1:#3DDC97;--a2:#22D3EE}.acc-cooling{--a1:#7DD3FC;--a2:#38BDF8}.acc-clock{--a1:#F5B83D;--a2:#F97316}
@@ -270,3 +270,4 @@ code{direction:ltr;unicode-bidi:isolate}
 .after{margin-top:20px}
 @media (max-width:720px){.emu{padding:20px 16px 16px}.sets li{grid-template-columns:minmax(0,1fr) auto;padding:12px 14px}.set{grid-column:1/-1}}
 .btn.alt{background:var(--card2);color:var(--text);border:1px solid var(--line);white-space:normal;text-align:center;max-width:100%}
+.skip{position:fixed;inset-block-start:8px;inset-inline-start:8px;z-index:30;padding:12px 18px;border-radius:12px;background:var(--card);color:var(--text);border:1px solid var(--line);font-weight:700;translate:0 -300%}.skip:focus{translate:0}

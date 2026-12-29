@@ -123,6 +123,7 @@ faux123（Paul Reioux）製作的驅動程式。裝置結果來自 <a href="http
 <a href="/">canonspike.com</a>
 PanVK 設定：每款模擬器該怎麼選
 使用 Mali 版 PanVK 驅動程式時，在 GameNative、Winlator、Bannerlator、ARMSX2、ARMSX3、XenDroid 系列和 hakuX 中該選哪些設定。每一項都註明由誰驗證過。
+<a class="skip" href="#main">跳到主要內容</a>
 模擬器
 遇到問題
 PanVK，<span class="grad">這樣設定才對</span>

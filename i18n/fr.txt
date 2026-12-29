@@ -123,6 +123,7 @@ Pilotes de faux123 (Paul Reioux). Les résultats par appareil proviennent de <a 
 <a href="/">canonspike.com</a>
 Réglages PanVK : que choisir dans chaque émulateur
 Quels réglages choisir dans GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, la famille XenDroid et hakuX avec le pilote PanVK pour Mali. Pour chacun, vous voyez qui l'a vérifié.
+<a class="skip" href="#main">Aller au contenu</a>
 Émulateurs
 Problèmes
 PanVK, <span class="grad">bien réglé</span>

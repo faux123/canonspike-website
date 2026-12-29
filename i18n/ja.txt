@@ -123,6 +123,7 @@ faux123（Paul Reioux）によるドライバーです。デバイスの結果�
 <a href="/">canonspike.com</a>
 PanVKの設定：エミュレーターごとに選ぶもの
 Mali向けPanVKドライバーを使うときに、GameNative、Winlator、Bannerlator、ARMSX2、ARMSX3、XenDroid系、hakuXで選ぶ設定です。それぞれ、誰が確認したかを示しています。
+<a class="skip" href="#main">本文へ移動</a>
 エミュレーター
 困ったとき
 PanVKを<span class="grad">正しく設定</span>
