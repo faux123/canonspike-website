@@ -91,7 +91,7 @@ FauxVkTest على Google Play
 تنزيل من Google Play: FauxVkTest
 FauxCooling على GitHub
 <a class="cardlink" href="https://fauxcooling.canonspike.com/" rel="noopener">FauxCooling</a>
-يحافظ على برودة جهازك أثناء اللعب. يعمل على أجهزة AYN وRetroid Pocket المحمولة، وعلى أي هاتف أو جهاز لوحي أو جهاز ألعاب محمول من شركات أخرى بصلاحيات الروت.
+يحافظ على برودة جهازك أثناء اللعب. يعمل على أجهزة AYN وRetroid Pocket المحمولة، وعلى أي هاتف أو جهاز لوحي أو جهاز ألعاب محمول بصلاحيات الروت من الشركات الأخرى.
 لأجهزة الألعاب المحمولة والهواتف والأجهزة اللوحية بنظام Android
 تنزيل من GitHub: FauxCooling
 FauxClockNG على GitHub
