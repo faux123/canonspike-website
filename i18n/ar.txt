@@ -158,12 +158,12 @@ PanVK <span class="grad">بالإعدادات الصحيحة</span>
 اختار Auto واجهة OpenGL على GameForce Ace (Mali-G610) مع ARMSX2 2.9.1 بتاريخ 3 نوفمبر 2026.
 ألعاب PlayStation 3.
 <span class="val">3072 أو 4096</span><span class="badge b-try">غير مختبَر</span>
-فقط إذا بقيت شاشة اللعبة سوداء بعد تشغيلها. أفاد ذلك في God of War Collection على جهاز برسومات Adreno، ولم يجرّبه أحد مع PanVK.
+فقط إذا بقيت شاشة اللعبة سوداء بعد تشغيلها. أفاد ذلك في God of War Collection على جهاز بمعالج رسومات Adreno، ولم يجرّبه أحد مع PanVK.
 ألعاب Xbox 360.
 <span class="val">تشغيل</span><span class="badge b-try">غير مختبَر</span>
 هذا الإعداد مفعّل من البداية. اتركه كذلك، لأن الطريقة الأخرى تزيد العبء على معالج Mali.
 في Xendroid Plus فقط. لا يدعم PanVK هذه الميزة.
-تمكّن أحد اللاعبين من تشغيل Far Cry Classic باستخدام PanVK 1.1.8 على Mali-G77، بينما كان تعريف الهاتف الأصلي يتعطّل: <a href="https://github.com/phforner0/Xendroid-Plus/issues/143" rel="noopener">بلاغ اللاعب</a>. مشكلة معروفة: على المعالج نفسه لا تظهر القوائم والنصوص لدى أحد اللاعبين مع PanVK 1.1.9: <a href="https://github.com/phforner0/Xendroid-Plus/issues/168" rel="noopener">بلاغ اللاعب</a>.
+تمكّن أحد اللاعبين من تشغيل Far Cry Classic باستخدام PanVK 1.1.8 على Mali-G77، بينما كان تعريف الهاتف الأصلي يتعطّل: <a href="https://github.com/phforner0/Xendroid-Plus/issues/143" rel="noopener">تقرير اللاعب</a>. مشكلة معروفة: على المعالج نفسه لا تظهر القوائم والنصوص لدى أحد اللاعبين مع PanVK 1.1.9: <a href="https://github.com/phforner0/Xendroid-Plus/issues/168" rel="noopener">تقرير اللاعب</a>.
 أضف التعريف واترك الباقي كما هو. لا أعرف إعدادًا هنا يفيد PanVK.
 ألعاب جهاز Xbox الأول.
 <span class="val">أضف تعريفًا، ثم اختر ملف ZIP الخاص بـ PanVK</span><span class="badge b-try">غير مختبَر</span>
@@ -172,7 +172,7 @@ PanVK <span class="grad">بالإعدادات الصحيحة</span>
 شاشة سوداء
 أغلق اللعبة وشغّلها من جديد وانتظر دقيقة. ما زالت سوداء؟ ارجع إلى تعريف جهازك الأصلي وجرّب اللعبة مرة أخرى. إذا بقيت سوداء معه أيضًا، فالسبب ليس التعريف.
 مربّعات سوداء أو أنسجة مفقودة
-راجع إعداد الأنسجة للمحاكي الذي تستخدمه أعلاه. لا يحتاج PanVK إلى تحويل الأنسجة.
+راجع أعلاه إعداد الأنسجة في المحاكي الذي تستخدمه. لا يحتاج PanVK إلى تحويل الأنسجة.
 اللعبة تُغلق
 اختر تعريف جهازك الأصلي في المحاكي. لا يستبدله PanVK أبدًا، لذا يمكنك الرجوع إليه دائمًا.
 هل أفادك أحد الإعدادات على هاتفك؟ أخبرني في <a href="https://discord.gg/2gEkPPxzh3" rel="noopener">خادم FauxApps على Discord</a>، مع ذكر هاتفك والمحاكي وإصدار التعريف.
