@@ -132,11 +132,12 @@ Die wenigen Einstellungen, auf die es ankommt, wenn du den PanVK- oder den Turni
 Welchen Grafikchip hast du?
 <span>Alle Chips</span>
 Nicht sicher? Auf der <a href="/drivers/">Treiberseite</a> stehen viele Geräte mit ihrem Chip.
-So fängst du an
+Wähle deinen Emulator
+Bevor du anfängst
 <b>Füge den Treiber hinzu.</b> Hol dir die ZIP-Datei von der <a href="/drivers/">Treiberseite</a> und wähle sie in deinem Emulator aus. Entpacke sie nicht.
 <b>Stell nur ein, was in der Liste deines Emulators steht.</b> Alles andere lässt du, wie es ist.
 <b>Probier dein Spiel aus.</b> Wenn etwas falsch aussieht, ändere immer nur eine Sache. Dann weißt du, was geholfen hat.
-Wähle deinen Emulator
+Einstellungen für jeden Emulator
 <span class="badge b-ok">Von mir geprüft</span>
 Ich habe es auf einem Gerät ausgeführt, das ich besitze. Gerät und Versionen stehen dabei.
 <span class="badge b-part">Von Spielern gemeldet</span>

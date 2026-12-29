@@ -226,6 +226,12 @@ class Settings(unittest.TestCase):
         self.assertNotIn("Old Dev", text)
         self.assertIn("Dev A", text)
 
+    def test_non_legacy_test_date_inside_nowrap_span(self):
+        """A non-legacy test shows its date wrapped in <span class="nw">.</span>"""
+        text = self.build()
+        self.assertIn('<span class="nw">2026-12-29</span>', text)
+        self.assertNotIn('>2026-12-29</li>', text)
+
     def test_no_details_when_nothing_remains(self):
         app = json.loads(json.dumps(APP))
         app["settings"] = [s for s in app["settings"] if s.get("main")]

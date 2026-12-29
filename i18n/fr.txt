@@ -132,11 +132,12 @@ Les quelques réglages qui comptent quand vous utilisez le pilote PanVK ou Turni
 Quelle puce graphique avez-vous ?
 <span>Toutes les puces</span>
 Vous ne savez pas ? La <a href="/drivers/">page des pilotes</a> indique la puce de nombreux appareils.
-Commencez ici
+Choisissez votre émulateur
+Avant de commencer
 <b>Ajoutez le pilote.</b> Récupérez le fichier ZIP sur la <a href="/drivers/">page des pilotes</a> et choisissez-le dans votre émulateur. Ne le décompressez pas.
 <b>Ne réglez que ce qui figure dans la liste de votre émulateur.</b> Laissez tout le reste tel quel.
 <b>Essayez votre jeu.</b> Si l'image a un problème, changez une seule chose à la fois : vous saurez ce qui a aidé.
-Choisissez votre émulateur
+Réglages pour chaque émulateur
 <span class="badge b-ok">Vérifié par moi</span>
 Je l'ai fait tourner sur un appareil que je possède. L'appareil et les versions sont indiqués.
 <span class="badge b-part">Signalé par des joueurs</span>

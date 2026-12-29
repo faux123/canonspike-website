@@ -132,11 +132,12 @@ Los pocos ajustes que importan cuando usas el driver PanVK o Turnip en un emulad
 ¿Qué chip gráfico tienes?
 <span>Todos los chips</span>
 ¿No lo sabes? En la <a href="/drivers/">página de drivers</a> aparecen muchos dispositivos con su chip.
-Empieza aquí
+Elige tu emulador
+Antes de empezar
 <b>Añade el driver.</b> Consigue el archivo ZIP en la <a href="/drivers/">página de drivers</a> y elígelo en tu emulador. No lo descomprimas.
 <b>Cambia solo lo que dice la lista de tu emulador.</b> Deja todo lo demás como está.
 <b>Prueba tu juego.</b> Si algo se ve mal, cambia una sola cosa cada vez, así sabrás qué ha ayudado.
-Elige tu emulador
+Ajustes para cada emulador
 <span class="badge b-ok">Comprobado por mí</span>
 Lo he probado en un dispositivo mío. Se indican el dispositivo y las versiones.
 <span class="badge b-part">Lo dicen jugadores</span>

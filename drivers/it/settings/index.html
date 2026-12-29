@@ -67,13 +67,6 @@
 </fieldset>
 <!-- /settings:gpu -->
 
-<h2 id="start">Inizia da qui</h2>
-<ol class="steps">
-<li class="card"><p><b>Aggiungi il driver.</b> Prendi il file ZIP dalla <a href="/drivers/it/">pagina dei driver</a> e sceglilo nel tuo emulatore. Non estrarlo.</p></li>
-<li class="card"><p><b>Imposta solo quello che dice l'elenco del tuo emulatore.</b> Lascia tutto il resto com'è.</p></li>
-<li class="card"><p><b>Prova il tuo gioco.</b> Se qualcosa non va, cambia una cosa alla volta, così sai che cosa ha aiutato.</p></li>
-</ol>
-
 <h2 id="apps">Scegli il tuo emulatore</h2>
 <nav class="jump" aria-labelledby="apps" translate="no">
 <!-- settings:jump -->
@@ -90,6 +83,15 @@
 <a href="#swap2-native" data-gpu="mali-v9 mali-v10">Swap2-Native</a>
 <!-- /settings:jump -->
 </nav>
+
+<h2 id="start">Prima di iniziare</h2>
+<ol class="steps">
+<li class="card"><p><b>Aggiungi il driver.</b> Prendi il file ZIP dalla <a href="/drivers/it/">pagina dei driver</a> e sceglilo nel tuo emulatore. Non estrarlo.</p></li>
+<li class="card"><p><b>Imposta solo quello che dice l'elenco del tuo emulatore.</b> Lascia tutto il resto com'è.</p></li>
+<li class="card"><p><b>Prova il tuo gioco.</b> Se qualcosa non va, cambia una cosa alla volta, così sai che cosa ha aiutato.</p></li>
+</ol>
+
+<h2 id="settings">Impostazioni per ogni emulatore</h2>
 <ul class="legend card">
 <li><span class="badge b-ok">Verificato da me</span><p>L'ho provato su un dispositivo che possiedo. Sono indicati il dispositivo e le versioni.</p></li>
 <li><span class="badge b-part">Lo dicono i giocatori</span><p>Me l'ha detto un giocatore. Io non l'ho verificato.</p></li>
@@ -106,7 +108,7 @@
 <p class="proof">Verificato sull'Anbernic RG557 (Mali-G615): programmi di prova con la versione preliminare di GameNative 1.4.3 e una build di prova di PanVK del 2026-12-26, e un gioco DirectX 11. Gli altri chip Mali non sono ancora stati testati.</p>
 <p class="tip">Hai configurato un gioco con un GameNative più vecchio? Mantiene le sue vecchie versioni. Apri le sue impostazioni e scegli le due versioni qui sopra.</p>
 <ul class="tests" translate="no" data-gpu="mali-v10">
-<li data-gpu="mali-v10">Anbernic RG557 (Mali-G615) · GameNative 1.4.3 · PanVK 2.1.0 beta 17 · 2026-12-29</li>
+<li data-gpu="mali-v10">Anbernic RG557 (Mali-G615) · GameNative 1.4.3 · PanVK 2.1.0 beta 17 · <span class="nw">2026-12-29</span></li>
 </ul>
 <p class="nochip">Ancora nessuna impostazione per questo chip.</p>
 </article>
@@ -170,7 +172,7 @@
 <details class="more" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><summary>Altre impostazioni</summary><ul class="sets" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><li data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><span class="set" translate="no">Resolution (Handheld/Docked)</span><div class="v" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><div class="when">Se un gioco è troppo lento:</div><div class="val" translate="no">0.75X (540p/810p)</div><div class="st" data-gpu="mali-v9"><div class="badge b-ok">Verificato da me</div><div class="by" translate="no">Anbernic RG556 (Mali-G57)</div></div><div class="st" data-gpu="mali-v10 adreno-6 adreno-7 adreno-8"><div class="badge b-try">Non ancora testato</div><div class="on">Altri chip</div></div></div><p>Il gioco disegna meno pixel, quindi l'immagine è meno nitida.</p></li><li data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><span class="set" translate="no">GPU Fence Behavior</span><div class="v" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><div class="when">Se un gioco ha problemi grafici:</div><div class="val" translate="no">Balanced</div><div class="st" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><div class="badge b-try">Non ancora testato</div></div></div><p>Secondo l'app, Balanced può sistemare alcuni giochi.</p></li><li data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><span class="set" translate="no">Use asynchronous shaders</span><div class="v" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><div class="val">Disattivato. Attivo se un gioco scatta molto</div><div class="st" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><div class="badge b-try">Non ancora testato</div></div></div><p>Può ridurre gli scatti, ma l'app avverte di possibili errori nell'immagine.</p></li></ul></details>
 <p class="proof" data-gpu="mali-v9">Verificato con un solo gioco. Altri giochi possono comportarsi in modo diverso.</p>
 <ul class="tests" translate="no" data-gpu="mali-v9">
-<li data-gpu="mali-v9">Anbernic RG556 (Mali-G57) · Eden 0.2.1 (1f6734c) · PanVK test build from 2026-12-29 · 2026-12-29</li>
+<li data-gpu="mali-v9">Anbernic RG556 (Mali-G57) · Eden 0.2.1 (1f6734c) · PanVK test build from <span class="nw">2026-12-29</span> · <span class="nw">2026-12-29</span></li>
 </ul>
 <p class="nochip">Ancora nessuna impostazione per questo chip.</p>
 </article>
@@ -181,7 +183,7 @@
 <ul class="sets" data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><li data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><span class="set" translate="no">GPU driver</span><div class="v" data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><div class="val">Aggiungi il file ZIP del driver, tocca Install, poi sceglilo</div><div class="st" data-gpu="mali-v10"><div class="badge b-ok">Verificato da me</div><div class="by" translate="no">Google Pixel 7 (Mali-G710)</div></div><div class="st" data-gpu="adreno-7"><div class="badge b-ok">Verificato da me</div><div class="by" translate="no">Retroid Pocket Duo (Adreno 722)</div></div><div class="st" data-gpu="mali-v9 adreno-8"><div class="badge b-try">Non ancora testato</div><div class="on">Altri chip</div></div></div><p>Con il driver originale del mio Pixel 7, l'app diceva che non viene disegnato nulla.</p></li><li data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><span class="set" translate="no">Resolution scale</span><div class="v" data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><div class="val" translate="no">1x</div><div class="st" data-gpu="mali-v9"><div class="badge b-ok">Verificato da me</div><div class="by" translate="no">Retroid Pocket 4 Pro (Mali-G77)</div></div><div class="st" data-gpu="adreno-7"><div class="badge b-ok">Verificato da me</div><div class="by" translate="no">Retroid Pocket Duo (Adreno 722)</div></div><div class="st" data-gpu="mali-v10 adreno-8"><div class="badge b-try">Non ancora testato</div><div class="on">Altri chip</div></div></div><div class="v" data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><div class="when">Se un gioco è troppo lento:</div><div class="val" translate="no">0.75x</div><div class="st" data-gpu="adreno-7"><div class="badge b-ok">Verificato da me</div><div class="by" translate="no">Retroid Pocket Duo (Adreno 722)</div></div><div class="st" data-gpu="mali-v9 mali-v10 adreno-8"><div class="badge b-try">Non ancora testato</div><div class="on">Altri chip</div></div></div><p>Sotto 1x il chip grafico lavora molto meno e l'immagine è meno nitida.</p><p class="brk"><b>Se lo cambi:</b> A 0.5x l'immagine di un gioco è diventata bianca e blu.</p></li><li data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><span class="set" translate="no">Learn shaders while playing</span><div class="v" data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><div class="val">Attivo</div><div class="st" data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><div class="badge b-try">Non ancora testato</div></div></div><p>È attivo fin dall'inizio. Lascialo così: i giochi scatteranno meno al prossimo avvio.</p></li></ul>
 <p class="proof" data-gpu="mali-v9 mali-v10">Il driver è stato verificato sul Google Pixel 7 (Mali-G710) con Peanuts Native 0.1.8 il 2026-12-03, la risoluzione sulla Retroid Pocket 4 Pro (Mali-G77) con PanVK 2.1.0 beta 11 il 2026-12-21. Le versioni più recenti di PanVK non sono ancora state testate qui.</p>
 <ul class="tests" translate="no" data-gpu="adreno-7">
-<li data-gpu="adreno-7">Retroid Pocket Duo (Adreno 722) · Peanuts Native 0.1.9 · Turnip 1.2.11-rc3 · 2026-12-29</li>
+<li data-gpu="adreno-7">Retroid Pocket Duo (Adreno 722) · Peanuts Native 0.1.9 · Turnip 1.2.11-rc3 · <span class="nw">2026-12-29</span></li>
 </ul>
 <p class="nochip">Ancora nessuna impostazione per questo chip.</p>
 </article>

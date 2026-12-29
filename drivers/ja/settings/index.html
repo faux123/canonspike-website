@@ -67,13 +67,6 @@
 </fieldset>
 <!-- /settings:gpu -->
 
-<h2 id="start">はじめに</h2>
-<ol class="steps">
-<li class="card"><p><b>ドライバーを追加します。</b><a href="/drivers/ja/">ドライバーのページ</a>からZIPファイルを入手し、エミュレーターで選びます。展開はしないでください。</p></li>
-<li class="card"><p><b>お使いのエミュレーターの一覧にある項目だけを設定します。</b>ほかはそのままにしておきます。</p></li>
-<li class="card"><p><b>ゲームを試します。</b>表示がおかしいときは、1つずつ変えてください。何が効いたのかがわかります。</p></li>
-</ol>
-
 <h2 id="apps">エミュレーターを選ぶ</h2>
 <nav class="jump" aria-labelledby="apps" translate="no">
 <!-- settings:jump -->
@@ -90,6 +83,15 @@
 <a href="#swap2-native" data-gpu="mali-v9 mali-v10">Swap2-Native</a>
 <!-- /settings:jump -->
 </nav>
+
+<h2 id="start">始める前に</h2>
+<ol class="steps">
+<li class="card"><p><b>ドライバーを追加します。</b><a href="/drivers/ja/">ドライバーのページ</a>からZIPファイルを入手し、エミュレーターで選びます。展開はしないでください。</p></li>
+<li class="card"><p><b>お使いのエミュレーターの一覧にある項目だけを設定します。</b>ほかはそのままにしておきます。</p></li>
+<li class="card"><p><b>ゲームを試します。</b>表示がおかしいときは、1つずつ変えてください。何が効いたのかがわかります。</p></li>
+</ol>
+
+<h2 id="settings">各エミュレーターの設定</h2>
 <ul class="legend card">
 <li><span class="badge b-ok">私が確認済み</span><p>私が持っているデバイスで動かしました。デバイス名とバージョンも書いてあります。</p></li>
 <li><span class="badge b-part">プレイヤーの報告</span><p>プレイヤーから聞いた情報です。私自身は確認していません。</p></li>
@@ -106,7 +108,7 @@
 <p class="proof">Anbernic RG557（Mali-G615）で確認しました。GameNative 1.4.3のプレリリース版と2026-12-26のPanVKテストビルドでテスト用プログラムを、さらにDirectX 11のゲームを1本試しました。ほかのMaliチップは、まだテストしていません。</p>
 <p class="tip">以前のGameNativeでゲームを設定しましたか？そのゲームには古いバージョンが残っています。ゲームの設定を開き、上の2つのバージョンを選んでください。</p>
 <ul class="tests" translate="no" data-gpu="mali-v10">
-<li data-gpu="mali-v10">Anbernic RG557 (Mali-G615) · GameNative 1.4.3 · PanVK 2.1.0 beta 17 · 2026-12-29</li>
+<li data-gpu="mali-v10">Anbernic RG557 (Mali-G615) · GameNative 1.4.3 · PanVK 2.1.0 beta 17 · <span class="nw">2026-12-29</span></li>
 </ul>
 <p class="nochip">このチップ向けの設定はまだありません。</p>
 </article>
@@ -170,7 +172,7 @@
 <details class="more" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><summary>その他の設定</summary><ul class="sets" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><li data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><span class="set" translate="no">Resolution (Handheld/Docked)</span><div class="v" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><div class="when">ゲームが遅すぎる場合：</div><div class="val" translate="no">0.75X (540p/810p)</div><div class="st" data-gpu="mali-v9"><div class="badge b-ok">私が確認済み</div><div class="by" translate="no">Anbernic RG556 (Mali-G57)</div></div><div class="st" data-gpu="mali-v10 adreno-6 adreno-7 adreno-8"><div class="badge b-try">未テスト</div><div class="on">その他のチップ</div></div></div><p>ゲームが描画するピクセルが減るため、画面は少しぼやけます。</p></li><li data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><span class="set" translate="no">GPU Fence Behavior</span><div class="v" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><div class="when">ゲームの表示に問題がある場合：</div><div class="val" translate="no">Balanced</div><div class="st" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><div class="badge b-try">未テスト</div></div></div><p>アプリの説明では、Balancedで直るゲームがあります。</p></li><li data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><span class="set" translate="no">Use asynchronous shaders</span><div class="v" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><div class="val">オフ。カクつきがひどいゲームではオン</div><div class="st" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><div class="badge b-try">未テスト</div></div></div><p>カクつきが減ることがありますが、アプリは画面の乱れについて注意しています。</p></li></ul></details>
 <p class="proof" data-gpu="mali-v9">1本のゲームで確認しました。ほかのゲームでは結果が異なることがあります。</p>
 <ul class="tests" translate="no" data-gpu="mali-v9">
-<li data-gpu="mali-v9">Anbernic RG556 (Mali-G57) · Eden 0.2.1 (1f6734c) · PanVK test build from 2026-12-29 · 2026-12-29</li>
+<li data-gpu="mali-v9">Anbernic RG556 (Mali-G57) · Eden 0.2.1 (1f6734c) · PanVK test build from <span class="nw">2026-12-29</span> · <span class="nw">2026-12-29</span></li>
 </ul>
 <p class="nochip">このチップ向けの設定はまだありません。</p>
 </article>
@@ -181,7 +183,7 @@
 <ul class="sets" data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><li data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><span class="set" translate="no">GPU driver</span><div class="v" data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><div class="val">ドライバーのZIPファイルを追加し、Installをタップして選ぶ</div><div class="st" data-gpu="mali-v10"><div class="badge b-ok">私が確認済み</div><div class="by" translate="no">Google Pixel 7 (Mali-G710)</div></div><div class="st" data-gpu="adreno-7"><div class="badge b-ok">私が確認済み</div><div class="by" translate="no">Retroid Pocket Duo (Adreno 722)</div></div><div class="st" data-gpu="mali-v9 adreno-8"><div class="badge b-try">未テスト</div><div class="on">その他のチップ</div></div></div><p>私のPixel 7の標準ドライバーでは、何も描画されないとアプリに表示されました。</p></li><li data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><span class="set" translate="no">Resolution scale</span><div class="v" data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><div class="val" translate="no">1x</div><div class="st" data-gpu="mali-v9"><div class="badge b-ok">私が確認済み</div><div class="by" translate="no">Retroid Pocket 4 Pro (Mali-G77)</div></div><div class="st" data-gpu="adreno-7"><div class="badge b-ok">私が確認済み</div><div class="by" translate="no">Retroid Pocket Duo (Adreno 722)</div></div><div class="st" data-gpu="mali-v10 adreno-8"><div class="badge b-try">未テスト</div><div class="on">その他のチップ</div></div></div><div class="v" data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><div class="when">ゲームが遅すぎる場合：</div><div class="val" translate="no">0.75x</div><div class="st" data-gpu="adreno-7"><div class="badge b-ok">私が確認済み</div><div class="by" translate="no">Retroid Pocket Duo (Adreno 722)</div></div><div class="st" data-gpu="mali-v9 mali-v10 adreno-8"><div class="badge b-try">未テスト</div><div class="on">その他のチップ</div></div></div><p>1x未満ではグラフィックスチップの負荷が大きく減り、画面は少しぼやけます。</p><p class="brk"><b>変更した場合：</b>0.5xでは、あるゲームの画面が白と青になりました。</p></li><li data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><span class="set" translate="no">Learn shaders while playing</span><div class="v" data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><div class="val">オン</div><div class="st" data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><div class="badge b-try">未テスト</div></div></div><p>最初からオンになっています。オンのままにすると、次に起動したときのカクつきが減ります。</p></li></ul>
 <p class="proof" data-gpu="mali-v9 mali-v10">ドライバーは2026-12-03にGoogle Pixel 7（Mali-G710）とPeanuts Native 0.1.8で、解像度は2026-12-21にRetroid Pocket 4 Pro（Mali-G77）とPanVK 2.1.0 beta 11で確認しました。これより新しいPanVKは、ここではまだテストしていません。</p>
 <ul class="tests" translate="no" data-gpu="adreno-7">
-<li data-gpu="adreno-7">Retroid Pocket Duo (Adreno 722) · Peanuts Native 0.1.9 · Turnip 1.2.11-rc3 · 2026-12-29</li>
+<li data-gpu="adreno-7">Retroid Pocket Duo (Adreno 722) · Peanuts Native 0.1.9 · Turnip 1.2.11-rc3 · <span class="nw">2026-12-29</span></li>
 </ul>
 <p class="nochip">このチップ向けの設定はまだありません。</p>
 </article>

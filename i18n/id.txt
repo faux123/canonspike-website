@@ -132,11 +132,12 @@ Beberapa pengaturan yang penting saat Anda memakai driver PanVK atau Turnip di e
 Chip grafis apa yang Anda pakai?
 <span>Semua chip</span>
 Tidak yakin? <a href="/drivers/">Halaman driver</a> memuat banyak perangkat beserta chipnya.
-Mulai di sini
+Pilih emulator Anda
+Sebelum mulai
 <b>Tambahkan driver.</b> Ambil file ZIP dari <a href="/drivers/">halaman driver</a> lalu pilih file itu di emulator Anda. Jangan diekstrak.
 <b>Atur hanya yang ada di daftar emulator Anda.</b> Biarkan yang lain apa adanya.
 <b>Coba game Anda.</b> Jika ada yang terlihat salah, ubah satu hal setiap kali, supaya Anda tahu apa yang membantu.
-Pilih emulator Anda
+Pengaturan untuk setiap emulator
 <span class="badge b-ok">Sudah saya periksa</span>
 Saya menjalankannya di perangkat milik saya. Perangkat dan versinya disebutkan.
 <span class="badge b-part">Laporan pemain</span>

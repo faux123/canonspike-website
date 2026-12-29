@@ -132,11 +132,12 @@ The few settings that matter when you use the PanVK or Turnip driver in an emula
 Which graphics chip do you have?
 <span>All chips</span>
 Not sure? The <a href="/drivers/">drivers page</a> lists many devices with their chip.
-Start here
+Choose your emulator
+Before you start
 <b>Add the driver.</b> Get the ZIP file from the <a href="/drivers/">drivers page</a> and choose it in your emulator. Do not unpack it.
 <b>Set only what your emulator's list says.</b> Leave everything else as it is.
 <b>Try your game.</b> If something looks wrong, change one thing at a time, so you know what helped.
-Choose your emulator
+Settings for each emulator
 <span class="badge b-ok">Checked by me</span>
 I ran it on a device I own. The line names the device and the versions.
 <span class="badge b-part">Players report it</span>

@@ -38,6 +38,10 @@ def no_dashes(text: str, where: str) -> None:
         sys.exit(f"FAILED: {where} has an em dash or an en dash")
 
 
+def nowrap_dates(text: str) -> str:
+    return re.sub(r"\d{4}-\d\d-\d\d", r'<span class="nw">\g<0></span>', text)
+
+
 def check_id(value: str, where: str) -> None:
     if not ID_RE.match(value):
         sys.exit(f"FAILED: {where} is not an id of lower-case letters, numbers, and dashes: {value!r}")
@@ -240,7 +244,7 @@ def app_article(app: dict, labels: dict[str, str], all_tiers: list[str]) -> str:
         rows.append(f'<ul class="tests" translate="no" data-gpu="{" ".join(t["tier"] for t in visible_tests)}">')
         for t in visible_tests:
             rows.append(f'<li data-gpu="{t["tier"]}">{html.escape(t["device"])} ({html.escape(t["gpu"])}) · '
-                        f'{html.escape(app["name"])} {html.escape(t["app"])} · {html.escape(t["driver"])} · {t["date"]}</li>')
+                        f'{html.escape(app["name"])} {html.escape(t["app"])} · {nowrap_dates(html.escape(t["driver"]))} · {nowrap_dates(t["date"])}</li>')
         rows.append("</ul>")
     if not set(all_tiers) <= set(tiers):
         rows.append('<p class="nochip">No settings for this chip yet.</p>')

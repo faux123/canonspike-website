@@ -67,13 +67,6 @@
 </fieldset>
 <!-- /settings:gpu -->
 
-<h2 id="start">So fängst du an</h2>
-<ol class="steps">
-<li class="card"><p><b>Füge den Treiber hinzu.</b> Hol dir die ZIP-Datei von der <a href="/drivers/de/">Treiberseite</a> und wähle sie in deinem Emulator aus. Entpacke sie nicht.</p></li>
-<li class="card"><p><b>Stell nur ein, was in der Liste deines Emulators steht.</b> Alles andere lässt du, wie es ist.</p></li>
-<li class="card"><p><b>Probier dein Spiel aus.</b> Wenn etwas falsch aussieht, ändere immer nur eine Sache. Dann weißt du, was geholfen hat.</p></li>
-</ol>
-
 <h2 id="apps">Wähle deinen Emulator</h2>
 <nav class="jump" aria-labelledby="apps" translate="no">
 <!-- settings:jump -->
@@ -90,6 +83,15 @@
 <a href="#swap2-native" data-gpu="mali-v9 mali-v10">Swap2-Native</a>
 <!-- /settings:jump -->
 </nav>
+
+<h2 id="start">Bevor du anfängst</h2>
+<ol class="steps">
+<li class="card"><p><b>Füge den Treiber hinzu.</b> Hol dir die ZIP-Datei von der <a href="/drivers/de/">Treiberseite</a> und wähle sie in deinem Emulator aus. Entpacke sie nicht.</p></li>
+<li class="card"><p><b>Stell nur ein, was in der Liste deines Emulators steht.</b> Alles andere lässt du, wie es ist.</p></li>
+<li class="card"><p><b>Probier dein Spiel aus.</b> Wenn etwas falsch aussieht, ändere immer nur eine Sache. Dann weißt du, was geholfen hat.</p></li>
+</ol>
+
+<h2 id="settings">Einstellungen für jeden Emulator</h2>
 <ul class="legend card">
 <li><span class="badge b-ok">Von mir geprüft</span><p>Ich habe es auf einem Gerät ausgeführt, das ich besitze. Gerät und Versionen stehen dabei.</p></li>
 <li><span class="badge b-part">Von Spielern gemeldet</span><p>Ein Spieler hat es mir berichtet. Ich habe es nicht selbst geprüft.</p></li>
@@ -106,7 +108,7 @@
 <p class="proof">Geprüft auf dem Anbernic RG557 (Mali-G615): Testprogramme mit der Vorabversion GameNative 1.4.3 und einem PanVK-Testbuild vom 2026-12-26 sowie ein DirectX-11-Spiel. Andere Mali-Chips sind noch nicht getestet.</p>
 <p class="tip">Hast du ein Spiel mit einem älteren GameNative eingerichtet? Dann behält es seine alten Versionen. Öffne die Einstellungen des Spiels und wähle die beiden Versionen von oben.</p>
 <ul class="tests" translate="no" data-gpu="mali-v10">
-<li data-gpu="mali-v10">Anbernic RG557 (Mali-G615) · GameNative 1.4.3 · PanVK 2.1.0 beta 17 · 2026-12-29</li>
+<li data-gpu="mali-v10">Anbernic RG557 (Mali-G615) · GameNative 1.4.3 · PanVK 2.1.0 beta 17 · <span class="nw">2026-12-29</span></li>
 </ul>
 <p class="nochip">Für diesen Chip gibt es noch keine Einstellungen.</p>
 </article>
@@ -170,7 +172,7 @@
 <details class="more" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><summary>Weitere Einstellungen</summary><ul class="sets" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><li data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><span class="set" translate="no">Resolution (Handheld/Docked)</span><div class="v" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><div class="when">Wenn ein Spiel zu langsam ist:</div><div class="val" translate="no">0.75X (540p/810p)</div><div class="st" data-gpu="mali-v9"><div class="badge b-ok">Von mir geprüft</div><div class="by" translate="no">Anbernic RG556 (Mali-G57)</div></div><div class="st" data-gpu="mali-v10 adreno-6 adreno-7 adreno-8"><div class="badge b-try">Noch nicht getestet</div><div class="on">Andere Chips</div></div></div><p>Das Spiel zeichnet weniger Pixel, das Bild ist deshalb weicher.</p></li><li data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><span class="set" translate="no">GPU Fence Behavior</span><div class="v" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><div class="when">Wenn ein Spiel Grafikfehler hat:</div><div class="val" translate="no">Balanced</div><div class="st" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><div class="badge b-try">Noch nicht getestet</div></div></div><p>Laut App kann Balanced manche Spiele reparieren.</p></li><li data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><span class="set" translate="no">Use asynchronous shaders</span><div class="v" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><div class="val">Aus. An, wenn ein Spiel stark ruckelt</div><div class="st" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><div class="badge b-try">Noch nicht getestet</div></div></div><p>Es kann Ruckeln verringern, aber die App warnt vor Bildfehlern.</p></li></ul></details>
 <p class="proof" data-gpu="mali-v9">Mit einem Spiel geprüft. Andere Spiele können sich anders verhalten.</p>
 <ul class="tests" translate="no" data-gpu="mali-v9">
-<li data-gpu="mali-v9">Anbernic RG556 (Mali-G57) · Eden 0.2.1 (1f6734c) · PanVK test build from 2026-12-29 · 2026-12-29</li>
+<li data-gpu="mali-v9">Anbernic RG556 (Mali-G57) · Eden 0.2.1 (1f6734c) · PanVK test build from <span class="nw">2026-12-29</span> · <span class="nw">2026-12-29</span></li>
 </ul>
 <p class="nochip">Für diesen Chip gibt es noch keine Einstellungen.</p>
 </article>
@@ -181,7 +183,7 @@
 <ul class="sets" data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><li data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><span class="set" translate="no">GPU driver</span><div class="v" data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><div class="val">Füge die ZIP-Datei des Treibers hinzu, tippe auf Install und wähle ihn dann aus</div><div class="st" data-gpu="mali-v10"><div class="badge b-ok">Von mir geprüft</div><div class="by" translate="no">Google Pixel 7 (Mali-G710)</div></div><div class="st" data-gpu="adreno-7"><div class="badge b-ok">Von mir geprüft</div><div class="by" translate="no">Retroid Pocket Duo (Adreno 722)</div></div><div class="st" data-gpu="mali-v9 adreno-8"><div class="badge b-try">Noch nicht getestet</div><div class="on">Andere Chips</div></div></div><p>Mit dem eigenen Treiber meines Pixel 7 meldete die App, dass nichts gezeichnet wird.</p></li><li data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><span class="set" translate="no">Resolution scale</span><div class="v" data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><div class="val" translate="no">1x</div><div class="st" data-gpu="mali-v9"><div class="badge b-ok">Von mir geprüft</div><div class="by" translate="no">Retroid Pocket 4 Pro (Mali-G77)</div></div><div class="st" data-gpu="adreno-7"><div class="badge b-ok">Von mir geprüft</div><div class="by" translate="no">Retroid Pocket Duo (Adreno 722)</div></div><div class="st" data-gpu="mali-v10 adreno-8"><div class="badge b-try">Noch nicht getestet</div><div class="on">Andere Chips</div></div></div><div class="v" data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><div class="when">Wenn ein Spiel zu langsam ist:</div><div class="val" translate="no">0.75x</div><div class="st" data-gpu="adreno-7"><div class="badge b-ok">Von mir geprüft</div><div class="by" translate="no">Retroid Pocket Duo (Adreno 722)</div></div><div class="st" data-gpu="mali-v9 mali-v10 adreno-8"><div class="badge b-try">Noch nicht getestet</div><div class="on">Andere Chips</div></div></div><p>Unter 1x hat der Grafikchip viel weniger Arbeit, und das Bild ist weicher.</p><p class="brk"><b>Wenn du es änderst:</b> Bei 0.5x wurde das Bild eines Spiels weiß und blau.</p></li><li data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><span class="set" translate="no">Learn shaders while playing</span><div class="v" data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><div class="val">An</div><div class="st" data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><div class="badge b-try">Noch nicht getestet</div></div></div><p>Es ist von Anfang an eingeschaltet. Lass es an, dann ruckeln Spiele beim nächsten Start weniger.</p></li></ul>
 <p class="proof" data-gpu="mali-v9 mali-v10">Der Treiber wurde am 2026-12-03 auf dem Google Pixel 7 (Mali-G710) mit Peanuts Native 0.1.8 geprüft, die Auflösung am 2026-12-21 auf dem Retroid Pocket 4 Pro (Mali-G77) mit PanVK 2.1.0 Beta 11. Neuere Versionen von PanVK sind hier noch nicht getestet.</p>
 <ul class="tests" translate="no" data-gpu="adreno-7">
-<li data-gpu="adreno-7">Retroid Pocket Duo (Adreno 722) · Peanuts Native 0.1.9 · Turnip 1.2.11-rc3 · 2026-12-29</li>
+<li data-gpu="adreno-7">Retroid Pocket Duo (Adreno 722) · Peanuts Native 0.1.9 · Turnip 1.2.11-rc3 · <span class="nw">2026-12-29</span></li>
 </ul>
 <p class="nochip">Für diesen Chip gibt es noch keine Einstellungen.</p>
 </article>

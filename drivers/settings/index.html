@@ -67,13 +67,6 @@
 </fieldset>
 <!-- /settings:gpu -->
 
-<h2 id="start">Start here</h2>
-<ol class="steps">
-<li class="card"><p><b>Add the driver.</b> Get the ZIP file from the <a href="/drivers/">drivers page</a> and choose it in your emulator. Do not unpack it.</p></li>
-<li class="card"><p><b>Set only what your emulator's list says.</b> Leave everything else as it is.</p></li>
-<li class="card"><p><b>Try your game.</b> If something looks wrong, change one thing at a time, so you know what helped.</p></li>
-</ol>
-
 <h2 id="apps">Choose your emulator</h2>
 <nav class="jump" aria-labelledby="apps" translate="no">
 <!-- settings:jump -->
@@ -90,6 +83,15 @@
 <a href="#swap2-native" data-gpu="mali-v9 mali-v10">Swap2-Native</a>
 <!-- /settings:jump -->
 </nav>
+
+<h2 id="start">Before you start</h2>
+<ol class="steps">
+<li class="card"><p><b>Add the driver.</b> Get the ZIP file from the <a href="/drivers/">drivers page</a> and choose it in your emulator. Do not unpack it.</p></li>
+<li class="card"><p><b>Set only what your emulator's list says.</b> Leave everything else as it is.</p></li>
+<li class="card"><p><b>Try your game.</b> If something looks wrong, change one thing at a time, so you know what helped.</p></li>
+</ol>
+
+<h2 id="settings">Settings for each emulator</h2>
 <ul class="legend card">
 <li><span class="badge b-ok">Checked by me</span><p>I ran it on a device I own. The line names the device and the versions.</p></li>
 <li><span class="badge b-part">Players report it</span><p>A player told me so. I have not checked it myself.</p></li>
@@ -106,7 +108,7 @@
 <p class="proof">Checked on the Anbernic RG557 (Mali-G615): test programs with GameNative 1.4.3 prerelease and a PanVK test build from 2026-12-26, and one DirectX 11 game. Other Mali chips are not tested yet.</p>
 <p class="tip">Did you set up a game with an older GameNative? It keeps its old versions. Open its settings and choose the two versions above.</p>
 <ul class="tests" translate="no" data-gpu="mali-v10">
-<li data-gpu="mali-v10">Anbernic RG557 (Mali-G615) · GameNative 1.4.3 · PanVK 2.1.0 beta 17 · 2026-12-29</li>
+<li data-gpu="mali-v10">Anbernic RG557 (Mali-G615) · GameNative 1.4.3 · PanVK 2.1.0 beta 17 · <span class="nw">2026-12-29</span></li>
 </ul>
 <p class="nochip">No settings for this chip yet.</p>
 </article>
@@ -170,7 +172,7 @@
 <details class="more" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><summary>More settings</summary><ul class="sets" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><li data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><span class="set" translate="no">Resolution (Handheld/Docked)</span><div class="v" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><div class="when">If a game is too slow:</div><div class="val" translate="no">0.75X (540p/810p)</div><div class="st" data-gpu="mali-v9"><div class="badge b-ok">Checked by me</div><div class="by" translate="no">Anbernic RG556 (Mali-G57)</div></div><div class="st" data-gpu="mali-v10 adreno-6 adreno-7 adreno-8"><div class="badge b-try">Not tested yet</div><div class="on">Other chips</div></div></div><p>The game draws fewer pixels, so the picture is softer.</p></li><li data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><span class="set" translate="no">GPU Fence Behavior</span><div class="v" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><div class="when">If a game has graphics problems:</div><div class="val" translate="no">Balanced</div><div class="st" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><div class="badge b-try">Not tested yet</div></div></div><p>The app says that Balanced may fix some games.</p></li><li data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><span class="set" translate="no">Use asynchronous shaders</span><div class="v" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><div class="val">Off. On if a game stutters a lot</div><div class="st" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><div class="badge b-try">Not tested yet</div></div></div><p>It can cut stutter, but the app warns of picture errors.</p></li></ul></details>
 <p class="proof" data-gpu="mali-v9">Checked with one game. Other games can behave differently.</p>
 <ul class="tests" translate="no" data-gpu="mali-v9">
-<li data-gpu="mali-v9">Anbernic RG556 (Mali-G57) · Eden 0.2.1 (1f6734c) · PanVK test build from 2026-12-29 · 2026-12-29</li>
+<li data-gpu="mali-v9">Anbernic RG556 (Mali-G57) · Eden 0.2.1 (1f6734c) · PanVK test build from <span class="nw">2026-12-29</span> · <span class="nw">2026-12-29</span></li>
 </ul>
 <p class="nochip">No settings for this chip yet.</p>
 </article>
@@ -181,7 +183,7 @@
 <ul class="sets" data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><li data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><span class="set" translate="no">GPU driver</span><div class="v" data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><div class="val">Add the driver ZIP file, tap Install, then choose it</div><div class="st" data-gpu="mali-v10"><div class="badge b-ok">Checked by me</div><div class="by" translate="no">Google Pixel 7 (Mali-G710)</div></div><div class="st" data-gpu="adreno-7"><div class="badge b-ok">Checked by me</div><div class="by" translate="no">Retroid Pocket Duo (Adreno 722)</div></div><div class="st" data-gpu="mali-v9 adreno-8"><div class="badge b-try">Not tested yet</div><div class="on">Other chips</div></div></div><p>With my Pixel 7's own driver, the app said that nothing is drawn.</p></li><li data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><span class="set" translate="no">Resolution scale</span><div class="v" data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><div class="val" translate="no">1x</div><div class="st" data-gpu="mali-v9"><div class="badge b-ok">Checked by me</div><div class="by" translate="no">Retroid Pocket 4 Pro (Mali-G77)</div></div><div class="st" data-gpu="adreno-7"><div class="badge b-ok">Checked by me</div><div class="by" translate="no">Retroid Pocket Duo (Adreno 722)</div></div><div class="st" data-gpu="mali-v10 adreno-8"><div class="badge b-try">Not tested yet</div><div class="on">Other chips</div></div></div><div class="v" data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><div class="when">If a game is too slow:</div><div class="val" translate="no">0.75x</div><div class="st" data-gpu="adreno-7"><div class="badge b-ok">Checked by me</div><div class="by" translate="no">Retroid Pocket Duo (Adreno 722)</div></div><div class="st" data-gpu="mali-v9 mali-v10 adreno-8"><div class="badge b-try">Not tested yet</div><div class="on">Other chips</div></div></div><p>Below 1x the graphics chip has much less work, and the picture is softer.</p><p class="brk"><b>If you change it:</b> At 0.5x, the picture of one game turned white and blue.</p></li><li data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><span class="set" translate="no">Learn shaders while playing</span><div class="v" data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><div class="val">On</div><div class="st" data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><div class="badge b-try">Not tested yet</div></div></div><p>It is on from the start. Leave it on, so games stutter less the next time you start them.</p></li></ul>
 <p class="proof" data-gpu="mali-v9 mali-v10">The driver was checked on the Google Pixel 7 (Mali-G710) with Peanuts Native 0.1.8 on 2026-12-03, the resolution on the Retroid Pocket 4 Pro (Mali-G77) with PanVK 2.1.0 beta 11 on 2026-12-21. Newer versions of PanVK are not tested here yet.</p>
 <ul class="tests" translate="no" data-gpu="adreno-7">
-<li data-gpu="adreno-7">Retroid Pocket Duo (Adreno 722) · Peanuts Native 0.1.9 · Turnip 1.2.11-rc3 · 2026-12-29</li>
+<li data-gpu="adreno-7">Retroid Pocket Duo (Adreno 722) · Peanuts Native 0.1.9 · Turnip 1.2.11-rc3 · <span class="nw">2026-12-29</span></li>
 </ul>
 <p class="nochip">No settings for this chip yet.</p>
 </article>

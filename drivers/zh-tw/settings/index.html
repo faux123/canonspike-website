@@ -67,13 +67,6 @@
 </fieldset>
 <!-- /settings:gpu -->
 
-<h2 id="start">從這裡開始</h2>
-<ol class="steps">
-<li class="card"><p><b>加入驅動程式。</b>從 <a href="/drivers/zh-tw/">驅動程式頁面</a>取得 ZIP 檔，然後在模擬器中選擇它。不要解壓縮。</p></li>
-<li class="card"><p><b>只改你的模擬器清單裡寫到的設定。</b>其他的都維持原樣。</p></li>
-<li class="card"><p><b>試試你的遊戲。</b>如果畫面不對，每次只改一項，這樣才知道是哪一項有效。</p></li>
-</ol>
-
 <h2 id="apps">選擇你的模擬器</h2>
 <nav class="jump" aria-labelledby="apps" translate="no">
 <!-- settings:jump -->
@@ -90,6 +83,15 @@
 <a href="#swap2-native" data-gpu="mali-v9 mali-v10">Swap2-Native</a>
 <!-- /settings:jump -->
 </nav>
+
+<h2 id="start">開始之前</h2>
+<ol class="steps">
+<li class="card"><p><b>加入驅動程式。</b>從 <a href="/drivers/zh-tw/">驅動程式頁面</a>取得 ZIP 檔，然後在模擬器中選擇它。不要解壓縮。</p></li>
+<li class="card"><p><b>只改你的模擬器清單裡寫到的設定。</b>其他的都維持原樣。</p></li>
+<li class="card"><p><b>試試你的遊戲。</b>如果畫面不對，每次只改一項，這樣才知道是哪一項有效。</p></li>
+</ol>
+
+<h2 id="settings">每款模擬器的設定</h2>
 <ul class="legend card">
 <li><span class="badge b-ok">我已驗證</span><p>我在自己的裝置上執行過，並註明了裝置和版本。</p></li>
 <li><span class="badge b-part">玩家回報</span><p>這是一位玩家告訴我的，我自己沒有驗證過。</p></li>
@@ -106,7 +108,7 @@
 <p class="proof">在 Anbernic RG557（Mali-G615）上驗證：用 GameNative 1.4.3 預先發行版和 2026-12-26 的 PanVK 測試版執行了測試程式，另外還執行了一款 DirectX 11 遊戲。其他 Mali 晶片尚未測試。</p>
 <p class="tip">你是用舊版 GameNative 設定遊戲的嗎？它會保留舊的版本。請開啟該遊戲的設定，選擇上面的兩個版本。</p>
 <ul class="tests" translate="no" data-gpu="mali-v10">
-<li data-gpu="mali-v10">Anbernic RG557 (Mali-G615) · GameNative 1.4.3 · PanVK 2.1.0 beta 17 · 2026-12-29</li>
+<li data-gpu="mali-v10">Anbernic RG557 (Mali-G615) · GameNative 1.4.3 · PanVK 2.1.0 beta 17 · <span class="nw">2026-12-29</span></li>
 </ul>
 <p class="nochip">目前還沒有適用於這款晶片的設定。</p>
 </article>
@@ -170,7 +172,7 @@
 <details class="more" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><summary>更多設定</summary><ul class="sets" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><li data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><span class="set" translate="no">Resolution (Handheld/Docked)</span><div class="v" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><div class="when">如果遊戲太慢：</div><div class="val" translate="no">0.75X (540p/810p)</div><div class="st" data-gpu="mali-v9"><div class="badge b-ok">我已驗證</div><div class="by" translate="no">Anbernic RG556 (Mali-G57)</div></div><div class="st" data-gpu="mali-v10 adreno-6 adreno-7 adreno-8"><div class="badge b-try">尚未測試</div><div class="on">其他晶片</div></div></div><p>遊戲繪製的像素較少，因此畫面會柔和一些。</p></li><li data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><span class="set" translate="no">GPU Fence Behavior</span><div class="v" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><div class="when">如果遊戲畫面有問題：</div><div class="val" translate="no">Balanced</div><div class="st" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><div class="badge b-try">尚未測試</div></div></div><p>應用程式的說明表示，Balanced 可能會修正部分遊戲。</p></li><li data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><span class="set" translate="no">Use asynchronous shaders</span><div class="v" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><div class="val">關閉。遊戲卡頓嚴重時開啟</div><div class="st" data-gpu="mali-v9 mali-v10 adreno-6 adreno-7 adreno-8"><div class="badge b-try">尚未測試</div></div></div><p>它可以減少卡頓，但應用程式提醒可能出現畫面錯誤。</p></li></ul></details>
 <p class="proof" data-gpu="mali-v9">只用一款遊戲驗證過。其他遊戲的表現可能不同。</p>
 <ul class="tests" translate="no" data-gpu="mali-v9">
-<li data-gpu="mali-v9">Anbernic RG556 (Mali-G57) · Eden 0.2.1 (1f6734c) · PanVK test build from 2026-12-29 · 2026-12-29</li>
+<li data-gpu="mali-v9">Anbernic RG556 (Mali-G57) · Eden 0.2.1 (1f6734c) · PanVK test build from <span class="nw">2026-12-29</span> · <span class="nw">2026-12-29</span></li>
 </ul>
 <p class="nochip">目前還沒有適用於這款晶片的設定。</p>
 </article>
@@ -181,7 +183,7 @@
 <ul class="sets" data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><li data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><span class="set" translate="no">GPU driver</span><div class="v" data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><div class="val">加入驅動程式的 ZIP 檔，輕觸 Install，然後選擇它</div><div class="st" data-gpu="mali-v10"><div class="badge b-ok">我已驗證</div><div class="by" translate="no">Google Pixel 7 (Mali-G710)</div></div><div class="st" data-gpu="adreno-7"><div class="badge b-ok">我已驗證</div><div class="by" translate="no">Retroid Pocket Duo (Adreno 722)</div></div><div class="st" data-gpu="mali-v9 adreno-8"><div class="badge b-try">尚未測試</div><div class="on">其他晶片</div></div></div><p>使用我的 Pixel 7 內建的驅動程式時，應用程式提示不會繪製任何畫面。</p></li><li data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><span class="set" translate="no">Resolution scale</span><div class="v" data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><div class="val" translate="no">1x</div><div class="st" data-gpu="mali-v9"><div class="badge b-ok">我已驗證</div><div class="by" translate="no">Retroid Pocket 4 Pro (Mali-G77)</div></div><div class="st" data-gpu="adreno-7"><div class="badge b-ok">我已驗證</div><div class="by" translate="no">Retroid Pocket Duo (Adreno 722)</div></div><div class="st" data-gpu="mali-v10 adreno-8"><div class="badge b-try">尚未測試</div><div class="on">其他晶片</div></div></div><div class="v" data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><div class="when">如果遊戲太慢：</div><div class="val" translate="no">0.75x</div><div class="st" data-gpu="adreno-7"><div class="badge b-ok">我已驗證</div><div class="by" translate="no">Retroid Pocket Duo (Adreno 722)</div></div><div class="st" data-gpu="mali-v9 mali-v10 adreno-8"><div class="badge b-try">尚未測試</div><div class="on">其他晶片</div></div></div><p>低於 1x 時，繪圖晶片的負擔會小很多，畫面也會柔和一些。</p><p class="brk"><b>如果變更：</b>設為 0.5x 時，一款遊戲的畫面變成了白色和藍色。</p></li><li data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><span class="set" translate="no">Learn shaders while playing</span><div class="v" data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><div class="val">開啟</div><div class="st" data-gpu="mali-v9 mali-v10 adreno-7 adreno-8"><div class="badge b-try">尚未測試</div></div></div><p>它預設就是開啟的。請維持開啟，下次啟動遊戲時卡頓會更少。</p></li></ul>
 <p class="proof" data-gpu="mali-v9 mali-v10">驅動程式於 2026-12-03 在 Google Pixel 7（Mali-G710）上用 Peanuts Native 0.1.8 驗證，解析度於 2026-12-21 在 Retroid Pocket 4 Pro（Mali-G77）上用 PanVK 2.1.0 beta 11 驗證。更新版本的 PanVK 尚未在這裡測試。</p>
 <ul class="tests" translate="no" data-gpu="adreno-7">
-<li data-gpu="adreno-7">Retroid Pocket Duo (Adreno 722) · Peanuts Native 0.1.9 · Turnip 1.2.11-rc3 · 2026-12-29</li>
+<li data-gpu="adreno-7">Retroid Pocket Duo (Adreno 722) · Peanuts Native 0.1.9 · Turnip 1.2.11-rc3 · <span class="nw">2026-12-29</span></li>
 </ul>
 <p class="nochip">目前還沒有適用於這款晶片的設定。</p>
 </article>
