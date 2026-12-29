@@ -2,6 +2,7 @@
 """Build the translated copies of a small static site.
 
     python3 tool/i18n.py extract   # write i18n/en.txt from the English pages
+    python3 tool/i18n.py sync      # reorder translations when English lines move
     python3 tool/i18n.py build     # write <out>/<prefix>/<page> for every language
     python3 tool/i18n.py check     # fail if en.txt or any built page is out of date
     python3 tool/i18n.py prefixes  # print the language folders, for a deploy script
@@ -14,10 +15,11 @@ copies each English page, swaps each piece for its translation, sets the page
 language, points internal links at the same language, and writes the language
 list and the hreflang links on every page, the English ones included.
 
-When you change English text: run `extract`, then change the same line numbers
-in every i18n/<prefix>.txt, then run `build`. `build` refuses to run while
-en.txt is stale, and refuses a translation whose links or <code> text differ
-from the English line.
+When you change English text: change the page, run `sync`, translate the lines
+that start with !!, then run `build`. `build` refuses to run while en.txt is
+stale, and refuses a translation whose links or <code> text differ from the
+English line. A line starting with `!! ` marks an untranslated new line;
+`build --draft` cuts the marker and uses the English text instead.
 
 Settings are in i18n/config.json. Standard library only.
 
@@ -284,7 +286,7 @@ def translate(page: str, lang: dict, en: list[str], tr: list[str]) -> str:
     return with_blocks(text, page, prefix)
 
 
-def plan() -> dict[Path, str]:
+def plan(draft: bool = False) -> dict[Path, str]:
     """Every file `build` writes, with its content."""
     en = english()
     stored = (SITE / "i18n" / "en.txt").read_text(encoding="utf-8").split("\n")
@@ -298,6 +300,7 @@ def plan() -> dict[Path, str]:
     files: dict[Path, str] = {}
     for page in PAGES:
         files[SRC / page] = with_blocks((SRC / page).read_text(encoding="utf-8"), page, "")
+    draft_counts: dict[str, int] = {}
     for lang in LANGS:
         path = SITE / "i18n" / f"{lang['prefix']}.txt"
         tr = path.read_text(encoding="utf-8").split("\n")
@@ -307,28 +310,113 @@ def plan() -> dict[Path, str]:
         for n, (e, t) in enumerate(zip(en, tr), 1):
             if not t.strip():
                 sys.exit(f"FAILED: {path.name} line {n} is empty")
+            if t.startswith("!! "):
+                if not draft:
+                    sys.exit(f"FAILED: {path.name} line {n} is not translated yet")
+                # Draft mode: cut the marker and use the English text
+                tr[n - 1] = e
+                draft_counts[lang["prefix"]] = draft_counts.get(lang["prefix"], 0) + 1
             if signature(e) != signature(t):
                 sys.exit(f"FAILED: {path.name} line {n} does not keep the tags, links, or <code> text of en.txt line {n}")
         if lang["prefix"] not in EXTRA or not EXTRA[lang["prefix"]].get("legal_note"):
             sys.exit(f"FAILED: i18n/extra.json has no legal_note for {lang['prefix']}")
         for page in PAGES:
             files[OUT / lang["prefix"] / page] = translate(page, lang, en, tr)
+    if draft and draft_counts:
+        counts_str = ", ".join(f"{prefix}: {count}" for prefix, count in sorted(draft_counts.items()))
+        print(f"draft build: {counts_str} lines still in English")
     return files
+
+
+def sync() -> None:
+    """Reorder translation files when English lines move."""
+    old_en = (SITE / "i18n" / "en.txt").read_text(encoding="utf-8").split("\n")
+    old_en = old_en[:-1] if old_en and old_en[-1] == "" else old_en
+    new_en = english()
+
+    # Build a map from old English text to line number
+    old_map: dict[str, int] = {}
+    for i, line in enumerate(old_en):
+        if line not in old_map:  # first occurrence wins
+            old_map[line] = i
+
+    new_lines: list[str] = []
+    new_count = 0
+
+    for i, new_line in enumerate(new_en):
+        if new_line in old_map:
+            # Line exists in old file, keep its position
+            new_lines.append(old_en[old_map[new_line]])
+        else:
+            # New line, mark it
+            new_lines.append(f"!! {new_line}")
+            new_count += 1
+
+    # Count dropped lines (in old but not in new)
+    new_set = set(new_en)
+    dropped = sum(1 for line in old_en if line not in new_set)
+
+    # Validate all language files have correct line count before writing anything
+    for lang in LANGS:
+        path = SITE / "i18n" / f"{lang['prefix']}.txt"
+        tr = path.read_text(encoding="utf-8").split("\n")
+        tr = tr[:-1] if tr and tr[-1] == "" else tr
+
+        if len(tr) != len(old_en):
+            sys.exit(f"FAILED: {path.name} has {len(tr)} lines, en.txt has {len(old_en)}")
+
+    # Write en.txt
+    (SITE / "i18n" / "en.txt").write_text("\n".join(new_en) + "\n", encoding="utf-8")
+
+    # Print new lines once
+    for i, line in enumerate(new_en, 1):
+        if line not in old_map:
+            print(f"line {i}: {line}")
+
+    if dropped:
+        print(f"dropped {dropped} lines")
+
+    # Update each language file
+    for lang in LANGS:
+        path = SITE / "i18n" / f"{lang['prefix']}.txt"
+        tr = path.read_text(encoding="utf-8").split("\n")
+        tr = tr[:-1] if tr and tr[-1] == "" else tr
+
+        # Build map from old English to translation
+        tr_map: dict[str, str] = {}
+        for old_line, trans in zip(old_en, tr):
+            if old_line not in tr_map:  # first occurrence wins
+                tr_map[old_line] = trans
+
+        # Build new translation list
+        new_tr: list[str] = []
+        for new_line in new_en:
+            if new_line in tr_map:
+                new_tr.append(tr_map[new_line])
+            else:
+                new_tr.append(f"!! {new_line}")
+
+        path.write_text("\n".join(new_tr) + "\n", encoding="utf-8")
 
 
 def main() -> None:
     mode = sys.argv[1] if len(sys.argv) > 1 else ""
+    draft = "--draft" in sys.argv
     if mode == "extract":
         en = english()
         (SITE / "i18n" / "en.txt").write_text("\n".join(en) + "\n", encoding="utf-8")
         print(f"i18n/en.txt: {len(en)} lines from {len(PAGES)} pages")
+    elif mode == "sync":
+        sync()
     elif mode == "build":
-        files = plan()
+        files = plan(draft=draft)
         for path, content in files.items():
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(content, encoding="utf-8")
         print(f"built {len(files)} pages: English plus {len(LANGS)} languages")
     elif mode == "check":
+        if draft:
+            sys.exit("FAILED: check does not accept --draft")
         stale = [str(p.relative_to(SITE)) for p, c in plan().items() if not p.exists() or p.read_text(encoding="utf-8") != c]
         if stale:
             sys.exit(f"FAILED: {len(stale)} pages are out of date, run `build`: {stale[:6]}")
