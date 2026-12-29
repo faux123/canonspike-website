@@ -282,6 +282,8 @@ code{direction:ltr;unicode-bidi:isolate}
 .chipbox{display:none;margin:18px 0 0;border:1px solid var(--line);padding:18px 20px}
 .js .chipbox{display:block}
 .chipbox legend{float:inline-start;width:100%;font-size:1.25rem;font-weight:800;padding:0;margin:0 0 12px}
+:root:not(:lang(ja),:lang(zh)) .chipbox legend{text-wrap:balance}
+:root:lang(ja) .chipbox legend{font-size:1.15rem}
 .chipbox p{margin:12px 0 0;color:var(--muted);font-size:.95rem}
 .picks{clear:both;display:flex;flex-wrap:wrap;gap:10px}
 .picks label{position:relative;display:inline-flex;max-width:100%}
@@ -294,6 +296,12 @@ code{direction:ltr;unicode-bidi:isolate}
 /* Names and versions keep their own order in a right-to-left page: "G720+", not "+G720". */
 [dir=rtl] :is(.emu,.picks) [translate=no],[dir=rtl] .tests li{unicode-bidi:plaintext;text-align:right}
 :root:lang(ar) .hero h1{max-width:none;font-size:clamp(2.5rem,1.5rem + 5vw,5rem)}
+/* The settings page: the colored half of the title stays together, and long titles take two lines, not three. */
+main:has(.chipbox) .hero h1{max-width:none}
+/* The padding keeps the lower parts of g and p inside the box that clips the color. */
+@media (min-width:721px){main:has(.chipbox) .hero .grad{display:inline-block;padding-bottom:.16em;margin-bottom:-.16em}}
+:root:lang(ja) main:has(.chipbox) .hero h1{word-break:keep-all}:root:lang(ja) main:has(.chipbox) .hero .grad{display:inline-block;padding-bottom:.16em;margin-bottom:-.16em}
+:root:is(:lang(de),:lang(id)) main:has(.chipbox) .hero h1{font-size:clamp(2.2rem,1.2rem + 4vw,6rem)}
 .nochip{display:none}
 html[data-gpu] .emu .on{display:none}
 html[data-gpu="mali-v7"] .emu [data-gpu]:not([data-gpu~="mali-v7"]),html[data-gpu="mali-v7"] .emu:not([data-gpu~="mali-v7"])>:not(h3,.nochip){display:none}html[data-gpu="mali-v7"] .emu:not([data-gpu~="mali-v7"])>.nochip{display:block}html[data-gpu="mali-v7"] .emu:not([data-gpu~="mali-v7"]){order:1}html[data-gpu="mali-v7"] .jump a:not([data-gpu~="mali-v7"]){border-style:dashed;color:var(--muted);font-weight:400}
