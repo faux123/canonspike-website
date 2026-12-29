@@ -121,15 +121,18 @@ For Android and iPhone
 <span class="soonbadge"><img src="/drivers/img/google-play.webp" width="161" height="48" alt="Coming soon to Google Play: Face Trend" loading="lazy"><span>Coming soon</span></span><span class="soonbadge"><img src="/drivers/img/app-store.svg" width="144" height="48" alt="Coming soon to the App Store: Face Trend" loading="lazy"><span>Coming soon</span></span>
 Drivers by faux123 (Paul Reioux). Device results come from <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>, as of 2026-10-15.
 <a href="/">canonspike.com</a>
-PanVK settings: what to choose in each emulator
-Which settings to choose in GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, Eden, Peanuts Native, Swap2-Native, the XenDroid family, and hakuX when you use the PanVK driver for Mali. Each one says who has checked it.
+Driver settings: what to choose in each emulator
+Which settings to choose in GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, Eden, Peanuts Native, Swap2-Native, the XenDroid family, and hakuX when you use the PanVK or Turnip driver. Each one says who has checked it.
 <a class="skip" href="#main">Skip to content</a>
 Emulators
 Trouble
-PanVK, <span class="grad">set up right</span>
-The few settings that matter when you use the PanVK driver for Mali in an emulator. Every line says who has checked it.
+Your driver, <span class="grad">set up right</span>
+The few settings that matter when you use the PanVK or Turnip driver in an emulator. Every line says who has checked it.
+Which graphics chip do you have?
+<span>All chips</span>
+Not sure? The <a href="/drivers/">drivers page</a> lists many devices with their chip.
 Start here
-<b>Add the driver.</b> Get the ZIP file from the <a href="/drivers/#panvk">PanVK download</a> and choose it in your emulator. Do not unpack it.
+<b>Add the driver.</b> Get the ZIP file from the <a href="/drivers/">drivers page</a> and choose it in your emulator. Do not unpack it.
 <b>Set only what your emulator's list says.</b> Leave everything else as it is.
 <b>Try your game.</b> If something looks wrong, change one thing at a time, so you know what helped.
 Choose your emulator
@@ -139,51 +142,57 @@ I ran it on a device I own. The line names the device and the versions.
 A player told me so. I have not checked it myself.
 It should help, going by how the app works. Nobody has confirmed it.
 Windows games. Use version 1.4.3 or newer.
-<span class="val">Import the PanVK ZIP file, then choose it in the game's settings</span><span class="badge b-ok">Checked by me</span>
+Import the PanVK ZIP file, then choose it in the game's settings
+Checked by me
+Not tested yet
+Other chips
 For DirectX 8 to 11 games.
 For DirectX 12 games.
+More settings
 PanVK reads these compressed textures by itself, so nothing has to be converted.
 Checked on the Anbernic RG557 (Mali-G615) with test programs, GameNative 1.4.3 prerelease, and a PanVK test build from 2026-12-26. Real games and other Mali chips are not tested yet.
 Did you set up a game with an older GameNative? It keeps its old versions. Open its settings and choose the two versions above.
+No settings for this chip yet.
 Windows games. For version 11.
-<span class="val">2.7.1 or newer</span><span class="badge b-try">Not tested yet</span>
+2.7.1 or newer
 Winlator can choose the old 1.10.3 because it looks at your phone's own driver, not at PanVK.
-<span class="val">3.0 or newer</span><span class="badge b-try">Not tested yet</span>
+3.0 or newer
 Only for DirectX 12 games.
 Windows games. Read in version 3.5.0.
-<span class="val">Off</span><span class="badge b-try">Not tested yet</span>
+Off
 This mode is made for another developer's PanVK driver. With mine it can cause flicker or tearing.
 Check this right after you turn the mode off, because the app may switch it back. Bannerlator warns that converting textures can freeze the phone.
 PlayStation 2 games.
 Do not leave it on Auto. Auto can choose OpenGL, and then PanVK is not used at all.
-<span class="val">On, as a test</span><span class="badge b-try">Not tested yet</span>
+On, as a test
 Only for MediaTek phones and the Mali-G57. It can make slow games faster. If textures turn black or go missing, turn it off again.
 Auto chose OpenGL on the GameForce Ace (Mali-G610) with ARMSX2 2.9.1 on 2026-11-03.
 PlayStation 3 games.
-<span class="val">3072 or 4096</span><span class="badge b-try">Not tested yet</span>
+3072 or 4096
 Only if a game stays black after it starts. It helped in God of War Collection on a device with Adreno graphics. Nobody has tried it with PanVK.
 Xbox 360 games.
-<span class="val">On</span><span class="badge b-try">Not tested yet</span>
+On
 It is on from the start. Leave it on, because the other way costs a Mali chip more work.
 Only in Xendroid Plus. PanVK does not have this feature.
 A player got Far Cry Classic running with PanVK 1.1.8 on a Mali-G77, where the phone's own driver crashed: <a href="https://github.com/phforner0/Xendroid-Plus/issues/143" rel="noopener">player report</a>. Known problem: a player sees missing menus and text with PanVK 1.1.9 on the same chip: <a href="https://github.com/phforner0/Xendroid-Plus/issues/168" rel="noopener">player report</a>.
 Add the driver and leave the rest as it is. I know of no setting that helps PanVK here.
 Games for the first Xbox.
-<span class="val">Add a driver, then choose the PanVK ZIP file</span><span class="badge b-try">Not tested yet</span>
+Add a driver, then choose the PanVK ZIP file
 It takes effect the next time you start a game. Leave the rest as it is.
 Switch games. Names read in the app's public source.
-<span class="val">Install the PanVK ZIP file, then choose it</span><span class="badge b-part">Players report it</span>
+Install the PanVK ZIP file, then choose it
+Players report it
 Two players use it, on a Mali-G615 and on an Immortalis-G925. Both still have problems in some games.
-<span class="val">Fast. Accurate if effects are missing</span><span class="badge b-try">Not tested yet</span>
+Fast. Accurate if effects are missing
 The app says that Fast is fine for most games.
-<span class="val">Default. Balanced if objects flicker</span><span class="badge b-try">Not tested yet</span>
-The app says that Balanced may fix some games.
 The app saves finished shaders, so games stutter less.
-<span class="val">Off. On if a game stutters a lot</span><span class="badge b-try">Not tested yet</span>
+Default. Balanced if objects flicker
+The app says that Balanced may fix some games.
+Off. On if a game stutters a lot
 It can cut stutter, but the app warns of picture errors.
 I have not tested Eden with PanVK myself.
 Switch games. Read in version 0.2.3.
-<span class="val">Add the PanVK ZIP file, tap Install, then choose it</span><span class="badge b-ok">Checked by me</span>
+Add the PanVK ZIP file, tap Install, then choose it
 You need it. With my Pixel 7's own driver, the app said that nothing is drawn.
 At 0.5x, the picture of one game turned white and blue. At 1x it was right.
 It is on from the start. Leave it on, so games stutter less the next time you start them.
@@ -191,11 +200,11 @@ The driver was checked on the Google Pixel 7 (Mali-G710) with Peanuts Native 0.1
 Switch 2 games. Read in version 0.2.7 beta.
 Other upscalers gave this player a wrong picture.
 At 720p the picture stayed black for this player.
-<span class="val">On, if the app closes by itself</span><span class="badge b-try">Not tested yet</span>
+On, if the app closes by itself
 It needs free storage and writes a lot to it.
-<span class="val">Softer, if the app closes by itself</span><span class="badge b-try">Not tested yet</span>
+Softer, if the app closes by itself
 It saves memory. Large textures look a little softer.
-<span class="val">The other choice, if the app closes when a scene loads</span><span class="badge b-try">Not tested yet</span>
+The other choice, if the app closes when a scene loads
 All three reports come from one player on Discord, with one game, on a POCO X7 Pro (Mali-G720) with Swap2-Native 0.2.7 and PanVK 2.1.0 beta 16. Newer versions of PanVK are not tested here yet.
 If something looks wrong
 Black screen

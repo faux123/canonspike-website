@@ -1,0 +1,75 @@
+{
+  "id": "armsx2",
+  "order": 40,
+  "name": "ARMSX2",
+  "intro": "PlayStation 2 games.",
+  "tiers": [
+    "mali-v7",
+    "mali-v9",
+    "mali-v10"
+  ],
+  "tests": [
+    {
+      "id": "t1",
+      "tier": "mali-v10",
+      "device": "GameForce Ace",
+      "gpu": "Mali-G610",
+      "what": "which graphics API Auto chooses",
+      "legacy": true
+    }
+  ],
+  "settings": [
+    {
+      "group": "",
+      "name": "Graphics API",
+      "path": "",
+      "default": "",
+      "main": true,
+      "values": [
+        {
+          "value": "Vulkan",
+          "tiers": [
+            "mali-v7",
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": [
+            "t1"
+          ]
+        }
+      ],
+      "why": "Do not leave it on Auto. Auto can choose OpenGL, and then PanVK is not used at all.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
+    {
+      "group": "",
+      "name": "Force Framebuffer Fetch (MediaTek Mali)",
+      "path": "",
+      "default": "",
+      "main": true,
+      "values": [
+        {
+          "do": "On, as a test",
+          "tiers": [
+            "mali-v7",
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "Only for MediaTek phones and the Mali-G57. It can make slow games faster. If textures turn black or go missing, turn it off again.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    }
+  ],
+  "notes": [
+    {
+      "kind": "proof",
+      "html": "Auto chose OpenGL on the GameForce Ace (Mali-G610) with ARMSX2 2.9.1 on 2026-11-03."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "kiwi360",
+  "order": 70,
+  "name": "Kiwi360",
+  "intro": "Xbox 360 games.",
+  "tiers": [
+    "mali-v9",
+    "mali-v10"
+  ],
+  "tests": [],
+  "settings": [],
+  "notes": [
+    {
+      "kind": "none",
+      "html": "Add the driver and leave the rest as it is. I know of no setting that helps PanVK here."
+    }
+  ]
+}

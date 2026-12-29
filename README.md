@@ -58,7 +58,7 @@ python3 -m http.server 8000
 
 - `drivers/index.html` is the source. `i18n/en.txt` lists every piece of its text, one per line;
   `i18n/<lang>.txt` holds the same lines translated, in the same order.
-- After changing English text: `python3 tool/i18n.py extract`, change the same line numbers in every
+- After changing English text: `python3 tool/i18n.py sync`, translate the lines that start with `!!` in every
   `i18n/<lang>.txt`, then `python3 tool/i18n.py build`, commit, and `bash tool/deploy.sh`.
 - Device and chip names carry `translate="no"`. Each release line is `<span class="ver" hidden>` with an
   empty `<span class="tag">`: `releases.js` fills the tag from `/api/releases` and shows the line.
@@ -69,10 +69,9 @@ python3 -m http.server 8000
 
 ## Settings page and file addresses (2026-12-28)
 
-- `/drivers/settings/` says which settings to choose in each emulator with PanVK. Its source is
-  `drivers/settings/index.html`, translated like the drivers page. A setting is **Checked by me** only with the
-  device, the versions, and the date on the page. Anything else is **Players report it** (with a link) or
-  **Not tested yet**.
+- `/drivers/settings/` says which settings to choose in each emulator, per graphics chip. The cards, the emulator links, and the chip chooser are generated: edit `tool/settings/<app>.json` (copy `_example.json`), never the page between the `settings:` markers.
+- **Checked by me** is computed from the tests in the file and counts only for the chip group of the test. Nobody types it. A player report shows as **Players report it**, everything else as **Not tested yet**. This repository is public: evidence paths and tester names stay out of these files, and `build` refuses local paths.
+- After a change: `python3 tool/settings.py build`, `python3 tool/i18n.py sync`, translate the lines that start with `!!` in every `i18n/<lang>.txt`, `python3 tool/i18n.py build`. Tests: `python3 tool/test_settings.py` and `python3 tool/test_i18n_sync.py`.
 - `tool/deploy.sh` adds `?v=<hash>` to every stylesheet and script address in the uploaded copy
   (`tool/stamp.py`), because browsers keep those files for four hours. The sources stay without it.
   Test: `python3 tool/test_stamp.py`.

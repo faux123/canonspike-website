@@ -121,15 +121,18 @@ AndroidとiPhone向け
 <span class="soonbadge"><img src="/drivers/img/google-play.webp" width="161" height="48" alt="Google Playで近日公開：Face Trend" loading="lazy"><span>近日公開</span></span><span class="soonbadge"><img src="/drivers/img/app-store.svg" width="144" height="48" alt="App Storeで近日公開：Face Trend" loading="lazy"><span>近日公開</span></span>
 faux123（Paul Reioux）によるドライバーです。デバイスの結果は<a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>から取得したもので、2026-10-15時点の情報です。
 <a href="/">canonspike.com</a>
-PanVKの設定：エミュレーターごとに選ぶもの
-Mali向けPanVKドライバーを使うときに、GameNative、Winlator、Bannerlator、ARMSX2、ARMSX3、Eden、Peanuts Native、Swap2-Native、XenDroid系、hakuXで選ぶ設定です。それぞれ、誰が確認したかを示しています。
+ドライバーの設定：エミュレーターごとに選ぶもの
+PanVKまたはTurnipのドライバーを使うときに、GameNative、Winlator、Bannerlator、ARMSX2、ARMSX3、Eden、Peanuts Native、Swap2-Native、XenDroid系、hakuXで選ぶ設定です。それぞれ、誰が確認したかを示しています。
 <a class="skip" href="#main">本文へ移動</a>
 エミュレーター
 困ったとき
-PanVKを<span class="grad">正しく設定</span>
-Mali向けPanVKドライバーをエミュレーターで使うときに、大事な設定だけをまとめました。どの行にも、誰が確認したかを書いています。
+ドライバーを<span class="grad">正しく設定</span>
+PanVKまたはTurnipのドライバーをエミュレーターで使うときに、大事な設定だけをまとめました。どの行にも、誰が確認したかを書いています。
+お使いのグラフィックスチップは？
+<span>すべてのチップ</span>
+わからないときは、<a href="/drivers/">ドライバーのページ</a>に多くの機種とチップの一覧があります。
 はじめに
-<b>ドライバーを追加します。</b><a href="/drivers/#panvk">PanVKのダウンロード</a>からZIPファイルを入手し、エミュレーターで選びます。展開はしないでください。
+<b>ドライバーを追加します。</b><a href="/drivers/">ドライバーのページ</a>からZIPファイルを入手し、エミュレーターで選びます。展開はしないでください。
 <b>お使いのエミュレーターの一覧にある項目だけを設定します。</b>ほかはそのままにしておきます。
 <b>ゲームを試します。</b>表示がおかしいときは、1つずつ変えてください。何が効いたのかがわかります。
 エミュレーターを選ぶ
@@ -139,51 +142,57 @@ Mali向けPanVKドライバーをエミュレーターで使うときに、大�
 プレイヤーから聞いた情報です。私自身は確認していません。
 アプリの仕組みから見て、効果があるはずです。まだ誰も確認していません。
 Windowsゲーム用。バージョン1.4.3以降を使ってください。
-<span class="val">PanVKのZIPファイルをインポートし、ゲームの設定で選ぶ</span><span class="badge b-ok">私が確認済み</span>
+PanVKのZIPファイルをインポートし、ゲームの設定で選ぶ
+私が確認済み
+未テスト
+その他のチップ
 DirectX 8から11のゲーム用です。
 DirectX 12のゲーム用です。
+その他の設定
 PanVKはこの圧縮テクスチャをそのまま読めるので、変換は必要ありません。
 Anbernic RG557（Mali-G615）で、テスト用プログラム、GameNative 1.4.3のプレリリース版、2026-12-26のPanVKテストビルドを使って確認しました。実際のゲームとほかのMaliチップは、まだテストしていません。
 以前のGameNativeでゲームを設定しましたか？そのゲームには古いバージョンが残っています。ゲームの設定を開き、上の2つのバージョンを選んでください。
+このチップ向けの設定はまだありません。
 Windowsゲーム用。バージョン11向けです。
-<span class="val">2.7.1以降</span><span class="badge b-try">未テスト</span>
+2.7.1以降
 WinlatorはPanVKではなくスマートフォン標準のドライバーを見て判断するため、古い1.10.3を選ぶことがあります。
-<span class="val">3.0以降</span><span class="badge b-try">未テスト</span>
+3.0以降
 DirectX 12のゲームだけに必要です。
 Windowsゲーム用。バージョン3.5.0で確認した項目です。
-<span class="val">オフ</span><span class="badge b-try">未テスト</span>
+オフ
 このモードは、別の開発者のPanVKドライバー向けに作られています。私のドライバーでは、ちらつきや画面の乱れが起きることがあります。
 モードをオフにした直後に確認してください。アプリが元に戻すことがあります。Bannerlatorは、テクスチャの変換でスマートフォンが固まることがあると警告しています。
 PlayStation 2のゲーム用。
 Autoのままにしないでください。AutoはOpenGLを選ぶことがあり、その場合PanVKはまったく使われません。
-<span class="val">オン（お試し）</span><span class="badge b-try">未テスト</span>
+オン（お試し）
 MediaTekのスマートフォンとMali-G57だけが対象です。遅いゲームが速くなることがあります。テクスチャが黒くなったり消えたりしたら、オフに戻してください。
 2026-11-03に、GameForce Ace（Mali-G610）のARMSX2 2.9.1でAutoがOpenGLを選びました。
 PlayStation 3のゲーム用。
-<span class="val">3072または4096</span><span class="badge b-try">未テスト</span>
+3072または4096
 起動後もゲームの画面が黒いままのときだけ変えてください。Adrenoグラフィックのデバイスでは、God of War Collectionで効果がありました。PanVKではまだ誰も試していません。
 Xbox 360のゲーム用。
-<span class="val">オン</span><span class="badge b-try">未テスト</span>
+オン
 最初からオンになっています。オンのままにしてください。オフにするとMaliチップの負担が増えます。
 Xendroid Plusだけの項目です。PanVKにこの機能はありません。
 Mali-G77のスマートフォンで、標準のドライバーではクラッシュするFar Cry Classicが、PanVK 1.1.8で動いたという報告があります：<a href="https://github.com/phforner0/Xendroid-Plus/issues/143" rel="noopener">プレイヤーの報告</a>。既知の問題：同じチップのPanVK 1.1.9で、メニューや文字が表示されないという報告があります：<a href="https://github.com/phforner0/Xendroid-Plus/issues/168" rel="noopener">プレイヤーの報告</a>。
 ドライバーを追加し、ほかはそのままにしておきます。ここでPanVKに役立つ設定は、私の知るかぎりありません。
 初代Xboxのゲーム用。
-<span class="val">ドライバーを追加し、PanVKのZIPファイルを選ぶ</span><span class="badge b-try">未テスト</span>
+ドライバーを追加し、PanVKのZIPファイルを選ぶ
 次にゲームを起動したときから有効になります。ほかはそのままにしておきます。
 Switchゲーム用。設定名はアプリの公開ソースで確認しました。
-<span class="val">PanVKのZIPファイルをインストールして選ぶ</span><span class="badge b-part">プレイヤーの報告</span>
+PanVKのZIPファイルをインストールして選ぶ
+プレイヤーの報告
 2人のプレイヤーが、Mali-G615とImmortalis-G925で使っています。どちらも、一部のゲームでまだ問題が残っています。
-<span class="val">Fast。エフェクトが欠けるならAccurate</span><span class="badge b-try">未テスト</span>
+Fast。エフェクトが欠けるならAccurate
 アプリの説明では、ほとんどのゲームはFastで問題ありません。
-<span class="val">Default。物がちらつくならBalanced</span><span class="badge b-try">未テスト</span>
-アプリの説明では、Balancedで直るゲームがあります。
 できあがったシェーダーをアプリが保存するので、カクつきが減ります。
-<span class="val">オフ。カクつきがひどいゲームではオン</span><span class="badge b-try">未テスト</span>
+Default。物がちらつくならBalanced
+アプリの説明では、Balancedで直るゲームがあります。
+オフ。カクつきがひどいゲームではオン
 カクつきが減ることがありますが、アプリは画面の乱れについて注意しています。
 私自身は、EdenをPanVKでテストしていません。
 Switchゲーム用。バージョン0.2.3で確認した項目です。
-<span class="val">PanVKのZIPファイルを追加し、Installをタップして選ぶ</span><span class="badge b-ok">私が確認済み</span>
+PanVKのZIPファイルを追加し、Installをタップして選ぶ
 これは必須です。私のPixel 7の標準ドライバーでは、何も描画されないとアプリに表示されました。
 0.5xでは、あるゲームの画面が白と青になりました。1xでは正しく表示されました。
 最初からオンになっています。オンのままにすると、次に起動したときのカクつきが減ります。
@@ -191,11 +200,11 @@ Switchゲーム用。バージョン0.2.3で確認した項目です。
 Switch 2ゲーム用。バージョン0.2.7 betaで確認した項目です。
 ほかのアップスケーラーでは、このプレイヤーの画面が乱れました。
 720pでは、このプレイヤーの画面は黒いままでした。
-<span class="val">オン（アプリが勝手に閉じるとき）</span><span class="badge b-try">未テスト</span>
+オン（アプリが勝手に閉じるとき）
 空き容量が必要で、ストレージに大量に書き込みます。
-<span class="val">Softer（アプリが勝手に閉じるとき）</span><span class="badge b-try">未テスト</span>
+Softer（アプリが勝手に閉じるとき）
 メモリを節約します。大きなテクスチャが少しぼやけます。
-<span class="val">もう一方の選択肢（場面の読み込み中にアプリが閉じるとき）</span><span class="badge b-try">未テスト</span>
+もう一方の選択肢（場面の読み込み中にアプリが閉じるとき）
 3つの報告はすべて、Discordの1人のプレイヤーが1つのゲームで試したものです。環境はPOCO X7 Pro（Mali-G720）、Swap2-Native 0.2.7、PanVK 2.1.0 beta 16です。これより新しいPanVKは、ここではまだテストしていません。
 表示がおかしいとき
 画面が黒い

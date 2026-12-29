@@ -1,0 +1,59 @@
+{
+  "id": "winlator",
+  "order": 20,
+  "name": "Winlator",
+  "intro": "Windows games. For version 11.",
+  "tiers": [
+    "mali-v7",
+    "mali-v9",
+    "mali-v10"
+  ],
+  "tests": [],
+  "settings": [
+    {
+      "group": "",
+      "name": "DXVK",
+      "path": "",
+      "default": "",
+      "main": true,
+      "values": [
+        {
+          "do": "2.7.1 or newer",
+          "tiers": [
+            "mali-v7",
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "Winlator can choose the old 1.10.3 because it looks at your phone's own driver, not at PanVK.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
+    {
+      "group": "",
+      "name": "VKD3D",
+      "path": "",
+      "default": "",
+      "main": true,
+      "values": [
+        {
+          "do": "3.0 or newer",
+          "tiers": [
+            "mali-v7",
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "Only for DirectX 12 games.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    }
+  ],
+  "notes": []
+}

@@ -7,6 +7,7 @@
 # tool/, and i18n/ never reach the site. Refuses while the translated drivers pages are out of date.
 set -euo pipefail
 cd "$(dirname "$0")/.."
+python3 tool/settings.py check
 python3 tool/i18n.py check
 if ! git diff --quiet HEAD -- drivers; then
   echo "FAILED: drivers/ has uncommitted changes; commit them first (the deploy uploads HEAD)" >&2

@@ -1,0 +1,54 @@
+{
+  "id": "example-app",
+  "name": "Example App",
+  "intro": "Windows games.",
+  "tiers": ["mali-v9", "mali-v10", "adreno-7"],
+  "tests": [
+    {
+      "id": "t1",
+      "tier": "mali-v10",
+      "device": "Anbernic RG557",
+      "gpu": "Mali-G615",
+      "app": "1.4.3",
+      "driver": "PanVK 2.1.0 beta 17",
+      "driver_sha256": "79155f6b8500",
+      "date": "2026-12-29",
+      "what": "a DirectX 11 test program, 3 runs each"
+    }
+  ],
+  "settings": [
+    {
+      "group": "renderer",
+      "name": "DXVK Version",
+      "path": "Container settings, Graphics",
+      "default": "1.10.3",
+      "main": true,
+      "values": [
+        {"value": "3.2.1", "tiers": ["mali-v9", "mali-v10"], "tests": ["t1"]},
+        {"value": "2.7.1", "tiers": ["adreno-7"], "tests": []}
+      ],
+      "why": "Older versions refuse some games.",
+      "breaks": "The game closes at the start.",
+      "measured": [
+        {"test": "t1", "metric": "fps", "before": [30.1, 30.4, 29.9], "after": [34.2, 34.0, 34.5]}
+      ],
+      "reports": [
+        {"tier": "mali-v9", "url": "https://github.com/OWNER/REPO/issues/1", "says": "A player got the game running."}
+      ]
+    },
+    {
+      "group": "driver",
+      "name": "GPU driver",
+      "path": "Game settings, Graphics",
+      "default": "The phone's own driver",
+      "main": true,
+      "values": [
+        {"do": "Import the ZIP file, then choose it", "tiers": ["mali-v9", "mali-v10", "adreno-7"], "tests": ["t1"]}
+      ],
+      "why": "",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    }
+  ]
+}

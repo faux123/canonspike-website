@@ -1,0 +1,131 @@
+{
+  "id": "eden",
+  "order": 90,
+  "name": "Eden",
+  "intro": "Switch games. Names read in the app's public source.",
+  "tiers": [
+    "mali-v9",
+    "mali-v10"
+  ],
+  "tests": [],
+  "settings": [
+    {
+      "group": "",
+      "name": "GPU driver manager",
+      "path": "",
+      "default": "",
+      "main": true,
+      "values": [
+        {
+          "do": "Install the PanVK ZIP file, then choose it",
+          "tiers": [
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "Two players use it, on a Mali-G615 and on an Immortalis-G925. Both still have problems in some games.",
+      "breaks": "",
+      "measured": [],
+      "reports": [
+        {
+          "tier": "mali-v10",
+          "url": "",
+          "says": "",
+          "legacy": true
+        }
+      ]
+    },
+    {
+      "group": "",
+      "name": "GPU Mode",
+      "path": "",
+      "default": "",
+      "main": true,
+      "values": [
+        {
+          "do": "Fast. Accurate if effects are missing",
+          "tiers": [
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "The app says that Fast is fine for most games.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
+    {
+      "group": "",
+      "name": "GPU Fence Behavior",
+      "path": "",
+      "default": "",
+      "main": false,
+      "values": [
+        {
+          "do": "Default. Balanced if objects flicker",
+          "tiers": [
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "The app says that Balanced may fix some games.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
+    {
+      "group": "",
+      "name": "Disk shader cache",
+      "path": "",
+      "default": "",
+      "main": true,
+      "values": [
+        {
+          "do": "On",
+          "tiers": [
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "The app saves finished shaders, so games stutter less.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
+    {
+      "group": "",
+      "name": "Use asynchronous shaders",
+      "path": "",
+      "default": "",
+      "main": false,
+      "values": [
+        {
+          "do": "Off. On if a game stutters a lot",
+          "tiers": [
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "It can cut stutter, but the app warns of picture errors.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    }
+  ],
+  "notes": [
+    {
+      "kind": "proof",
+      "html": "I have not tested Eden with PanVK myself."
+    }
+  ]
+}

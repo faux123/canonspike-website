@@ -1,0 +1,166 @@
+{
+  "id": "swap2-native",
+  "order": 110,
+  "name": "Swap2-Native",
+  "intro": "Switch 2 games. Read in version 0.2.7 beta.",
+  "tiers": [
+    "mali-v9",
+    "mali-v10"
+  ],
+  "tests": [],
+  "settings": [
+    {
+      "group": "",
+      "name": "GPU driver",
+      "path": "",
+      "default": "",
+      "main": true,
+      "values": [
+        {
+          "do": "Install the PanVK ZIP file, then choose it",
+          "tiers": [
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "",
+      "breaks": "",
+      "measured": [],
+      "reports": [
+        {
+          "tier": "mali-v10",
+          "url": "",
+          "says": "",
+          "legacy": true
+        }
+      ]
+    },
+    {
+      "group": "",
+      "name": "Upscaler",
+      "path": "",
+      "default": "",
+      "main": true,
+      "values": [
+        {
+          "value": "FSR 1",
+          "tiers": [
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "Other upscalers gave this player a wrong picture.",
+      "breaks": "",
+      "measured": [],
+      "reports": [
+        {
+          "tier": "mali-v10",
+          "url": "",
+          "says": "",
+          "legacy": true
+        }
+      ]
+    },
+    {
+      "group": "",
+      "name": "Game resolution",
+      "path": "",
+      "default": "",
+      "main": true,
+      "values": [
+        {
+          "value": "540p",
+          "tiers": [
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "At 720p the picture stayed black for this player.",
+      "breaks": "",
+      "measured": [],
+      "reports": [
+        {
+          "tier": "mali-v10",
+          "url": "",
+          "says": "",
+          "legacy": true
+        }
+      ]
+    },
+    {
+      "group": "",
+      "name": "RAM saver (uses storage)",
+      "path": "",
+      "default": "",
+      "main": false,
+      "values": [
+        {
+          "do": "On, if the app closes by itself",
+          "tiers": [
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "It needs free storage and writes a lot to it.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
+    {
+      "group": "",
+      "name": "Texture detail",
+      "path": "",
+      "default": "",
+      "main": false,
+      "values": [
+        {
+          "do": "Softer, if the app closes by itself",
+          "tiers": [
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "It saves memory. Large textures look a little softer.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
+    {
+      "group": "",
+      "name": "GPU memory sharing",
+      "path": "",
+      "default": "",
+      "main": false,
+      "values": [
+        {
+          "do": "The other choice, if the app closes when a scene loads",
+          "tiers": [
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    }
+  ],
+  "notes": [
+    {
+      "kind": "proof",
+      "html": "All three reports come from one player on Discord, with one game, on a POCO X7 Pro (Mali-G720) with Swap2-Native 0.2.7 and PanVK 2.1.0 beta 16. Newer versions of PanVK are not tested here yet."
+    }
+  ]
+}

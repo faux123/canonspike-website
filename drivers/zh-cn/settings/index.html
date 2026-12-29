@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark light">
 <meta name="text-scale" content="scale">
-<title>PanVK 设置：每款模拟器该怎么选</title>
-<meta name="description" content="使用 Mali 版 PanVK 驱动时，在 GameNative、Winlator、Bannerlator、ARMSX2、ARMSX3、Eden、Peanuts Native、Swap2-Native、XenDroid 系列和 hakuX 中该选哪些设置。每一项都注明由谁验证过。">
+<title>驱动设置：每款模拟器该怎么选</title>
+<meta name="description" content="使用 PanVK 或 Turnip 驱动时，在 GameNative、Winlator、Bannerlator、ARMSX2、ARMSX3、Eden、Peanuts Native、Swap2-Native、XenDroid 系列和 hakuX 中该选哪些设置。每一项都注明由谁验证过。">
 <meta property="og:type" content="website">
-<meta property="og:title" content="PanVK 设置：每款模拟器该怎么选">
-<meta property="og:description" content="使用 Mali 版 PanVK 驱动时，在 GameNative、Winlator、Bannerlator、ARMSX2、ARMSX3、Eden、Peanuts Native、Swap2-Native、XenDroid 系列和 hakuX 中该选哪些设置。每一项都注明由谁验证过。">
+<meta property="og:title" content="驱动设置：每款模拟器该怎么选">
+<meta property="og:description" content="使用 PanVK 或 Turnip 驱动时，在 GameNative、Winlator、Bannerlator、ARMSX2、ARMSX3、Eden、Peanuts Native、Swap2-Native、XenDroid 系列和 hakuX 中该选哪些设置。每一项都注明由谁验证过。">
 <meta property="og:url" content="https://canonspike.com/drivers/zh-cn/settings/">
 <meta name="theme-color" content="#0B1620">
 <link rel="canonical" href="https://canonspike.com/drivers/zh-cn/settings/">
@@ -17,6 +17,7 @@
 <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 <link rel="stylesheet" href="/drivers/drivers.css">
+<script src="/drivers/settings.js"></script>
 <script type="module" src="/topbar.js"></script>
 <!-- i18n:alternates -->
 <link rel="alternate" hreflang="en" href="https://canonspike.com/drivers/settings/">
@@ -47,30 +48,44 @@
 <main class="fam-mali" id="main"><div class="wrap">
 
 <section class="hero"><div class="aurora" aria-hidden="true"></div>
-<h1>PanVK，<span class="grad">这样设置才对</span></h1>
-<p class="sub">在模拟器中使用 Mali 版 PanVK 驱动时，真正重要的几项设置。每一行都注明由谁验证过。</p>
+<h1>你的驱动，<span class="grad">这样设置才对</span></h1>
+<p class="sub">在模拟器中使用 PanVK 或 Turnip 驱动时，真正重要的几项设置。每一行都注明由谁验证过。</p>
 </section>
+<!-- settings:gpu -->
+<fieldset class="chipbox card">
+<legend>你的图形芯片是哪一款？</legend>
+<div class="picks">
+<label><input type="radio" name="gpu" value="" autocomplete="off" checked><span>所有芯片</span></label>
+<label><input type="radio" name="gpu" value="mali-v7" autocomplete="off"><span translate="no">Mali-G31, G51, G52, G76</span></label>
+<label><input type="radio" name="gpu" value="mali-v9" autocomplete="off"><span translate="no">Mali-G57, G68, G77, G78</span></label>
+<label><input type="radio" name="gpu" value="mali-v10" autocomplete="off"><span translate="no">Mali-G310, G610, G615, G710, G715, G720+</span></label>
+</div>
+<p>不确定？<a href="/drivers/zh-cn/">驱动页面</a>列出了许多设备及其芯片。</p>
+</fieldset>
+<!-- /settings:gpu -->
 
 <h2 id="start">从这里开始</h2>
 <ol class="steps">
-<li class="card"><p><b>添加驱动。</b>从 <a href="/drivers/zh-cn/#panvk">PanVK 下载页</a>获取 ZIP 文件，然后在模拟器中选择它。不要解压。</p></li>
+<li class="card"><p><b>添加驱动。</b>从 <a href="/drivers/zh-cn/">驱动页面</a>获取 ZIP 文件，然后在模拟器中选择它。不要解压。</p></li>
 <li class="card"><p><b>只改你的模拟器列表里写到的设置。</b>其他的都保持原样。</p></li>
 <li class="card"><p><b>试试你的游戏。</b>如果画面不对，每次只改一项，这样才知道是哪一项起了作用。</p></li>
 </ol>
 
 <h2 id="apps">选择你的模拟器</h2>
 <nav class="jump" aria-labelledby="apps" translate="no">
-<a href="#gamenative">GameNative</a>
-<a href="#winlator">Winlator</a>
-<a href="#bannerlator">Bannerlator</a>
-<a href="#armsx2">ARMSX2</a>
-<a href="#armsx3">ARMSX3</a>
-<a href="#xendroid">XenDroid</a>
-<a href="#kiwi360">Kiwi360</a>
-<a href="#hakux">hakuX</a>
-<a href="#eden">Eden</a>
-<a href="#peanuts-native">Peanuts Native</a>
-<a href="#swap2-native">Swap2-Native</a>
+<!-- settings:jump -->
+<a href="#gamenative" data-gpu="mali-v7 mali-v9 mali-v10">GameNative</a>
+<a href="#winlator" data-gpu="mali-v7 mali-v9 mali-v10">Winlator</a>
+<a href="#bannerlator" data-gpu="mali-v7 mali-v9 mali-v10">Bannerlator</a>
+<a href="#armsx2" data-gpu="mali-v7 mali-v9 mali-v10">ARMSX2</a>
+<a href="#armsx3" data-gpu="mali-v7 mali-v9 mali-v10">ARMSX3</a>
+<a href="#xendroid" data-gpu="mali-v9 mali-v10">XenDroid, Xendroid Plus</a>
+<a href="#kiwi360" data-gpu="mali-v9 mali-v10">Kiwi360</a>
+<a href="#hakux" data-gpu="mali-v9 mali-v10">hakuX</a>
+<a href="#eden" data-gpu="mali-v9 mali-v10">Eden</a>
+<a href="#peanuts-native" data-gpu="mali-v9 mali-v10">Peanuts Native</a>
+<a href="#swap2-native" data-gpu="mali-v9 mali-v10">Swap2-Native</a>
+<!-- /settings:jump -->
 </nav>
 <ul class="legend card">
 <li><span class="badge b-ok">我已验证</span><p>我在自己的设备上运行过，并注明了设备和版本。</p></li>
@@ -78,144 +93,95 @@
 <li><span class="badge b-try">尚未测试</span><p>从应用的工作方式来看应该有用，但还没有人确认。</p></li>
 </ul>
 
-<article class="card emu" id="gamenative">
+<!-- settings:apps -->
+<article class="card emu" id="gamenative" data-gpu="mali-v7 mali-v9 mali-v10">
 <h3><span translate="no">GameNative</span></h3>
 <p class="for">Windows 游戏。请使用 1.4.3 或更新版本。</p>
-<ul class="sets">
-<li><span class="set" translate="no">Driver Manager</span><span class="val">导入 PanVK 的 ZIP 文件，然后在游戏设置中选择它</span><span class="badge b-ok">我已验证</span></li>
-<li><span class="set" translate="no">DXVK Version</span><span class="val" translate="no">3.2.1</span><span class="badge b-ok">我已验证</span>
-<p>用于 DirectX 8 到 11 的游戏。</p></li>
-<li><span class="set" translate="no">VKD3D Version</span><span class="val" translate="no">3.2</span><span class="badge b-ok">我已验证</span>
-<p>用于 DirectX 12 的游戏。</p></li>
-<li><span class="set" translate="no">BCn Emulation</span><span class="val" translate="no">auto</span><span class="badge b-ok">我已验证</span>
-<p>PanVK 能直接读取这些压缩纹理，所以不需要任何转换。</p></li>
-</ul>
+<ul class="sets" data-gpu="mali-v7 mali-v9 mali-v10"><li data-gpu="mali-v7 mali-v9 mali-v10"><span class="set" translate="no">Driver Manager</span><div class="v" data-gpu="mali-v7 mali-v9 mali-v10"><div class="val">导入 PanVK 的 ZIP 文件，然后在游戏设置中选择它</div><div class="st" data-gpu="mali-v10"><div class="badge b-ok">我已验证</div><div class="by" translate="no">Anbernic RG557 (Mali-G615)</div></div><div class="st" data-gpu="mali-v7 mali-v9"><div class="badge b-try">尚未测试</div><div class="on">其他芯片</div></div></div></li><li data-gpu="mali-v7 mali-v9 mali-v10"><span class="set" translate="no">DXVK Version</span><div class="v" data-gpu="mali-v7 mali-v9 mali-v10"><div class="val" translate="no">3.2.1</div><div class="st" data-gpu="mali-v10"><div class="badge b-ok">我已验证</div><div class="by" translate="no">Anbernic RG557 (Mali-G615)</div></div><div class="st" data-gpu="mali-v7 mali-v9"><div class="badge b-try">尚未测试</div><div class="on">其他芯片</div></div></div><p>用于 DirectX 8 到 11 的游戏。</p></li><li data-gpu="mali-v7 mali-v9 mali-v10"><span class="set" translate="no">VKD3D Version</span><div class="v" data-gpu="mali-v7 mali-v9 mali-v10"><div class="val" translate="no">3.2</div><div class="st" data-gpu="mali-v10"><div class="badge b-ok">我已验证</div><div class="by" translate="no">Anbernic RG557 (Mali-G615)</div></div><div class="st" data-gpu="mali-v7 mali-v9"><div class="badge b-try">尚未测试</div><div class="on">其他芯片</div></div></div><p>用于 DirectX 12 的游戏。</p></li></ul>
+<details class="more" data-gpu="mali-v7 mali-v9 mali-v10"><summary>更多设置</summary><ul class="sets" data-gpu="mali-v7 mali-v9 mali-v10"><li data-gpu="mali-v7 mali-v9 mali-v10"><span class="set" translate="no">BCn Emulation</span><div class="v" data-gpu="mali-v7 mali-v9 mali-v10"><div class="val" translate="no">auto</div><div class="st" data-gpu="mali-v10"><div class="badge b-ok">我已验证</div><div class="by" translate="no">Anbernic RG557 (Mali-G615)</div></div><div class="st" data-gpu="mali-v7 mali-v9"><div class="badge b-try">尚未测试</div><div class="on">其他芯片</div></div></div><p>PanVK 能直接读取这些压缩纹理，所以不需要任何转换。</p></li></ul></details>
 <p class="proof">在 Anbernic RG557（Mali-G615）上用测试程序、GameNative 1.4.3 预发布版和 2026-12-26 的 PanVK 测试版验证。真实游戏和其他 Mali 芯片尚未测试。</p>
 <p class="tip">你是用旧版 GameNative 设置的游戏吗？它会保留旧的版本。请打开该游戏的设置，选择上面的两个版本。</p>
+<p class="nochip">暂时还没有适用于这款芯片的设置。</p>
 </article>
 
-<article class="card emu" id="winlator">
+<article class="card emu" id="winlator" data-gpu="mali-v7 mali-v9 mali-v10">
 <h3><span translate="no">Winlator</span></h3>
 <p class="for">Windows 游戏。适用于版本 11。</p>
-<ul class="sets">
-<li><span class="set" translate="no">DXVK</span><span class="val">2.7.1 或更新版本</span><span class="badge b-try">尚未测试</span>
-<p>Winlator 可能会选择旧的 1.10.3，因为它看的是手机自带的驱动，而不是 PanVK。</p></li>
-<li><span class="set" translate="no">VKD3D</span><span class="val">3.0 或更新版本</span><span class="badge b-try">尚未测试</span>
-<p>仅用于 DirectX 12 的游戏。</p></li>
-</ul>
+<ul class="sets" data-gpu="mali-v7 mali-v9 mali-v10"><li data-gpu="mali-v7 mali-v9 mali-v10"><span class="set" translate="no">DXVK</span><div class="v" data-gpu="mali-v7 mali-v9 mali-v10"><div class="val">2.7.1 或更新版本</div><div class="st" data-gpu="mali-v7 mali-v9 mali-v10"><div class="badge b-try">尚未测试</div></div></div><p>Winlator 可能会选择旧的 1.10.3，因为它看的是手机自带的驱动，而不是 PanVK。</p></li><li data-gpu="mali-v7 mali-v9 mali-v10"><span class="set" translate="no">VKD3D</span><div class="v" data-gpu="mali-v7 mali-v9 mali-v10"><div class="val">3.0 或更新版本</div><div class="st" data-gpu="mali-v7 mali-v9 mali-v10"><div class="badge b-try">尚未测试</div></div></div><p>仅用于 DirectX 12 的游戏。</p></li></ul>
+<p class="nochip">暂时还没有适用于这款芯片的设置。</p>
 </article>
 
-<article class="card emu" id="bannerlator">
+<article class="card emu" id="bannerlator" data-gpu="mali-v7 mali-v9 mali-v10">
 <h3><span translate="no">Bannerlator</span></h3>
 <p class="for">Windows 游戏。设置取自版本 3.5.0。</p>
-<ul class="sets">
-<li><span class="set" translate="no">Mali (PanVK) mode</span><span class="val">关闭</span><span class="badge b-try">尚未测试</span>
-<p>这个模式是为另一位开发者的 PanVK 驱动设计的。用我的驱动时，它可能导致画面闪烁或撕裂。</p></li>
-<li><span class="set" translate="no">BCn Emulation</span><span class="val" translate="no">none</span><span class="badge b-try">尚未测试</span>
-<p>关闭该模式后请马上检查这一项，因为应用可能会把它改回去。Bannerlator 提醒，转换纹理可能会让手机死机。</p></li>
-<li><span class="set" translate="no">DXVK Version</span><span class="val">2.7.1 或更新版本</span><span class="badge b-try">尚未测试</span></li>
-<li><span class="set" translate="no">VKD3D Version</span><span class="val">3.0 或更新版本</span><span class="badge b-try">尚未测试</span>
-<p>仅用于 DirectX 12 的游戏。</p></li>
-</ul>
+<ul class="sets" data-gpu="mali-v7 mali-v9 mali-v10"><li data-gpu="mali-v7 mali-v9 mali-v10"><span class="set" translate="no">Mali (PanVK) mode</span><div class="v" data-gpu="mali-v7 mali-v9 mali-v10"><div class="val">关闭</div><div class="st" data-gpu="mali-v7 mali-v9 mali-v10"><div class="badge b-try">尚未测试</div></div></div><p>这个模式是为另一位开发者的 PanVK 驱动设计的。用我的驱动时，它可能导致画面闪烁或撕裂。</p></li><li data-gpu="mali-v7 mali-v9 mali-v10"><span class="set" translate="no">BCn Emulation</span><div class="v" data-gpu="mali-v7 mali-v9 mali-v10"><div class="val" translate="no">none</div><div class="st" data-gpu="mali-v7 mali-v9 mali-v10"><div class="badge b-try">尚未测试</div></div></div><p>关闭该模式后请马上检查这一项，因为应用可能会把它改回去。Bannerlator 提醒，转换纹理可能会让手机死机。</p></li><li data-gpu="mali-v7 mali-v9 mali-v10"><span class="set" translate="no">DXVK Version</span><div class="v" data-gpu="mali-v7 mali-v9 mali-v10"><div class="val">2.7.1 或更新版本</div><div class="st" data-gpu="mali-v7 mali-v9 mali-v10"><div class="badge b-try">尚未测试</div></div></div></li></ul>
+<details class="more" data-gpu="mali-v7 mali-v9 mali-v10"><summary>更多设置</summary><ul class="sets" data-gpu="mali-v7 mali-v9 mali-v10"><li data-gpu="mali-v7 mali-v9 mali-v10"><span class="set" translate="no">VKD3D Version</span><div class="v" data-gpu="mali-v7 mali-v9 mali-v10"><div class="val">3.0 或更新版本</div><div class="st" data-gpu="mali-v7 mali-v9 mali-v10"><div class="badge b-try">尚未测试</div></div></div><p>仅用于 DirectX 12 的游戏。</p></li></ul></details>
+<p class="nochip">暂时还没有适用于这款芯片的设置。</p>
 </article>
 
-<article class="card emu" id="armsx2">
+<article class="card emu" id="armsx2" data-gpu="mali-v7 mali-v9 mali-v10">
 <h3><span translate="no">ARMSX2</span></h3>
 <p class="for">PlayStation 2 游戏。</p>
-<ul class="sets">
-<li><span class="set" translate="no">Graphics API</span><span class="val" translate="no">Vulkan</span><span class="badge b-ok">我已验证</span>
-<p>不要留在 Auto。Auto 可能会选择 OpenGL，那样就完全不会用到 PanVK。</p></li>
-<li><span class="set" translate="no">Force Framebuffer Fetch (MediaTek Mali)</span><span class="val">开启，先试试</span><span class="badge b-try">尚未测试</span>
-<p>仅适用于联发科手机和 Mali-G57。它可能让慢的游戏变快。如果纹理变黑或消失，请重新关闭。</p></li>
-</ul>
+<ul class="sets" data-gpu="mali-v7 mali-v9 mali-v10"><li data-gpu="mali-v7 mali-v9 mali-v10"><span class="set" translate="no">Graphics API</span><div class="v" data-gpu="mali-v7 mali-v9 mali-v10"><div class="val" translate="no">Vulkan</div><div class="st" data-gpu="mali-v10"><div class="badge b-ok">我已验证</div><div class="by" translate="no">GameForce Ace (Mali-G610)</div></div><div class="st" data-gpu="mali-v7 mali-v9"><div class="badge b-try">尚未测试</div><div class="on">其他芯片</div></div></div><p>不要留在 Auto。Auto 可能会选择 OpenGL，那样就完全不会用到 PanVK。</p></li><li data-gpu="mali-v7 mali-v9 mali-v10"><span class="set" translate="no">Force Framebuffer Fetch (MediaTek Mali)</span><div class="v" data-gpu="mali-v7 mali-v9 mali-v10"><div class="val">开启，先试试</div><div class="st" data-gpu="mali-v7 mali-v9 mali-v10"><div class="badge b-try">尚未测试</div></div></div><p>仅适用于联发科手机和 Mali-G57。它可能让慢的游戏变快。如果纹理变黑或消失，请重新关闭。</p></li></ul>
 <p class="proof">2026-11-03 在 GameForce Ace（Mali-G610）上，ARMSX2 2.9.1 的 Auto 选择了 OpenGL。</p>
+<p class="nochip">暂时还没有适用于这款芯片的设置。</p>
 </article>
 
-<article class="card emu" id="armsx3">
+<article class="card emu" id="armsx3" data-gpu="mali-v7 mali-v9 mali-v10">
 <h3><span translate="no">ARMSX3</span></h3>
 <p class="for">PlayStation 3 游戏。</p>
-<ul class="sets">
-<li><span class="set" translate="no">VRAM Allocation Limit</span><span class="val">3072 或 4096</span><span class="badge b-try">尚未测试</span>
-<p>仅当游戏启动后一直黑屏时才需要。在一台 Adreno 图形的设备上，它对 God of War Collection 有帮助。还没有人在 PanVK 上试过。</p></li>
-</ul>
+<ul class="sets" data-gpu="mali-v7 mali-v9 mali-v10"><li data-gpu="mali-v7 mali-v9 mali-v10"><span class="set" translate="no">VRAM Allocation Limit</span><div class="v" data-gpu="mali-v7 mali-v9 mali-v10"><div class="val">3072 或 4096</div><div class="st" data-gpu="mali-v7 mali-v9 mali-v10"><div class="badge b-try">尚未测试</div></div></div><p>仅当游戏启动后一直黑屏时才需要。在一台 Adreno 图形的设备上，它对 God of War Collection 有帮助。还没有人在 PanVK 上试过。</p></li></ul>
+<p class="nochip">暂时还没有适用于这款芯片的设置。</p>
 </article>
 
-<article class="card emu" id="xendroid">
+<article class="card emu" id="xendroid" data-gpu="mali-v9 mali-v10">
 <h3><span translate="no">XenDroid, Xendroid Plus</span></h3>
 <p class="for">Xbox 360 游戏。</p>
-<ul class="sets">
-<li><span class="set" translate="no">Avoid geometry shaders</span><span class="val">开启</span><span class="badge b-try">尚未测试</span>
-<p>它默认就是开启的。请保持开启，因为另一种方式会增加 Mali 芯片的负担。</p></li>
-<li><span class="set" translate="no">Vulkan shader objects (EXT)</span><span class="val">关闭</span><span class="badge b-try">尚未测试</span>
-<p>仅 Xendroid Plus 有此项。PanVK 没有这个功能。</p></li>
-</ul>
+<ul class="sets" data-gpu="mali-v9 mali-v10"><li data-gpu="mali-v9 mali-v10"><span class="set" translate="no">Avoid geometry shaders</span><div class="v" data-gpu="mali-v9 mali-v10"><div class="val">开启</div><div class="st" data-gpu="mali-v9 mali-v10"><div class="badge b-try">尚未测试</div></div></div><p>它默认就是开启的。请保持开启，因为另一种方式会增加 Mali 芯片的负担。</p></li><li data-gpu="mali-v9 mali-v10"><span class="set" translate="no">Vulkan shader objects (EXT)</span><div class="v" data-gpu="mali-v9 mali-v10"><div class="val">关闭</div><div class="st" data-gpu="mali-v9 mali-v10"><div class="badge b-try">尚未测试</div></div></div><p>仅 Xendroid Plus 有此项。PanVK 没有这个功能。</p></li></ul>
 <p class="proof">有玩家在 Mali-G77 上用 PanVK 1.1.8 成功运行了 Far Cry Classic，而手机自带的驱动会崩溃：<a href="https://github.com/phforner0/Xendroid-Plus/issues/143" rel="noopener">玩家反馈</a>。已知问题：在同款芯片上，有玩家使用 PanVK 1.1.9 时看不到菜单和文字：<a href="https://github.com/phforner0/Xendroid-Plus/issues/168" rel="noopener">玩家反馈</a>。</p>
+<p class="nochip">暂时还没有适用于这款芯片的设置。</p>
 </article>
 
-<article class="card emu" id="kiwi360">
+<article class="card emu" id="kiwi360" data-gpu="mali-v9 mali-v10">
 <h3><span translate="no">Kiwi360</span></h3>
 <p class="for">Xbox 360 游戏。</p>
 <p class="none">添加驱动，其他保持原样。据我所知，这里没有对 PanVK 有帮助的设置。</p>
+<p class="nochip">暂时还没有适用于这款芯片的设置。</p>
 </article>
 
-<article class="card emu" id="hakux">
+<article class="card emu" id="hakux" data-gpu="mali-v9 mali-v10">
 <h3><span translate="no">hakuX</span></h3>
 <p class="for">初代 Xbox 游戏。</p>
-<ul class="sets">
-<li><span class="set" translate="no">GPU driver</span><span class="val">添加驱动，然后选择 PanVK 的 ZIP 文件</span><span class="badge b-try">尚未测试</span>
-<p>下次启动游戏时生效。其他保持原样。</p></li>
-</ul>
+<ul class="sets" data-gpu="mali-v9 mali-v10"><li data-gpu="mali-v9 mali-v10"><span class="set" translate="no">GPU driver</span><div class="v" data-gpu="mali-v9 mali-v10"><div class="val">添加驱动，然后选择 PanVK 的 ZIP 文件</div><div class="st" data-gpu="mali-v9 mali-v10"><div class="badge b-try">尚未测试</div></div></div><p>下次启动游戏时生效。其他保持原样。</p></li></ul>
+<p class="nochip">暂时还没有适用于这款芯片的设置。</p>
 </article>
 
-<article class="card emu" id="eden">
+<article class="card emu" id="eden" data-gpu="mali-v9 mali-v10">
 <h3><span translate="no">Eden</span></h3>
 <p class="for">Switch 游戏。设置名称取自应用的公开源代码。</p>
-<ul class="sets">
-<li><span class="set" translate="no">GPU driver manager</span><span class="val">安装 PanVK 的 ZIP 文件，然后选择它</span><span class="badge b-part">玩家反馈</span>
-<p>有两位玩家在使用，设备分别是 Mali-G615 和 Immortalis-G925。两人在部分游戏中仍有问题。</p></li>
-<li><span class="set" translate="no">GPU Mode</span><span class="val">Fast。缺少特效时选 Accurate</span><span class="badge b-try">尚未测试</span>
-<p>应用说明称，大多数游戏用 Fast 就可以。</p></li>
-<li><span class="set" translate="no">GPU Fence Behavior</span><span class="val">Default。物体闪烁时选 Balanced</span><span class="badge b-try">尚未测试</span>
-<p>应用说明称，Balanced 可能会修复部分游戏。</p></li>
-<li><span class="set" translate="no">Disk shader cache</span><span class="val">开启</span><span class="badge b-try">尚未测试</span>
-<p>应用会保存已生成的着色器，游戏卡顿会减少。</p></li>
-<li><span class="set" translate="no">Use asynchronous shaders</span><span class="val">关闭。游戏卡顿严重时开启</span><span class="badge b-try">尚未测试</span>
-<p>它可以减少卡顿，但应用提醒可能出现画面错误。</p></li>
-</ul>
+<ul class="sets" data-gpu="mali-v9 mali-v10"><li data-gpu="mali-v9 mali-v10"><span class="set" translate="no">GPU driver manager</span><div class="v" data-gpu="mali-v9 mali-v10"><div class="val">安装 PanVK 的 ZIP 文件，然后选择它</div><div class="st" data-gpu="mali-v10"><div class="badge b-part">玩家反馈</div><div class="on" translate="no">Mali-G310, G610, G615, G710, G715, G720+</div></div><div class="st" data-gpu="mali-v9"><div class="badge b-try">尚未测试</div><div class="on">其他芯片</div></div></div><p>有两位玩家在使用，设备分别是 Mali-G615 和 Immortalis-G925。两人在部分游戏中仍有问题。</p></li><li data-gpu="mali-v9 mali-v10"><span class="set" translate="no">GPU Mode</span><div class="v" data-gpu="mali-v9 mali-v10"><div class="val">Fast。缺少特效时选 Accurate</div><div class="st" data-gpu="mali-v9 mali-v10"><div class="badge b-try">尚未测试</div></div></div><p>应用说明称，大多数游戏用 Fast 就可以。</p></li><li data-gpu="mali-v9 mali-v10"><span class="set" translate="no">Disk shader cache</span><div class="v" data-gpu="mali-v9 mali-v10"><div class="val">开启</div><div class="st" data-gpu="mali-v9 mali-v10"><div class="badge b-try">尚未测试</div></div></div><p>应用会保存已生成的着色器，游戏卡顿会减少。</p></li></ul>
+<details class="more" data-gpu="mali-v9 mali-v10"><summary>更多设置</summary><ul class="sets" data-gpu="mali-v9 mali-v10"><li data-gpu="mali-v9 mali-v10"><span class="set" translate="no">GPU Fence Behavior</span><div class="v" data-gpu="mali-v9 mali-v10"><div class="val">Default。物体闪烁时选 Balanced</div><div class="st" data-gpu="mali-v9 mali-v10"><div class="badge b-try">尚未测试</div></div></div><p>应用说明称，Balanced 可能会修复部分游戏。</p></li><li data-gpu="mali-v9 mali-v10"><span class="set" translate="no">Use asynchronous shaders</span><div class="v" data-gpu="mali-v9 mali-v10"><div class="val">关闭。游戏卡顿严重时开启</div><div class="st" data-gpu="mali-v9 mali-v10"><div class="badge b-try">尚未测试</div></div></div><p>它可以减少卡顿，但应用提醒可能出现画面错误。</p></li></ul></details>
 <p class="proof">我自己没有用 PanVK 测试过 Eden。</p>
+<p class="nochip">暂时还没有适用于这款芯片的设置。</p>
 </article>
 
-<article class="card emu" id="peanuts-native">
+<article class="card emu" id="peanuts-native" data-gpu="mali-v9 mali-v10">
 <h3><span translate="no">Peanuts Native</span></h3>
 <p class="for">Switch 游戏。设置取自版本 0.2.3。</p>
-<ul class="sets">
-<li><span class="set" translate="no">GPU driver</span><span class="val">添加 PanVK 的 ZIP 文件，点按 Install，然后选择它</span><span class="badge b-ok">我已验证</span>
-<p>这一项是必需的。使用我的 Pixel 7 自带的驱动时，应用提示不会绘制任何画面。</p></li>
-<li><span class="set" translate="no">Resolution scale</span><span class="val" translate="no">1x</span><span class="badge b-ok">我已验证</span>
-<p>设为 0.5x 时，一款游戏的画面变成了白色和蓝色；设为 1x 时正常。</p></li>
-<li><span class="set" translate="no">Learn shaders while playing</span><span class="val">开启</span><span class="badge b-try">尚未测试</span>
-<p>它默认就是开启的。请保持开启，下次启动游戏时卡顿会更少。</p></li>
-</ul>
+<ul class="sets" data-gpu="mali-v9 mali-v10"><li data-gpu="mali-v9 mali-v10"><span class="set" translate="no">GPU driver</span><div class="v" data-gpu="mali-v9 mali-v10"><div class="val">添加 PanVK 的 ZIP 文件，点按 Install，然后选择它</div><div class="st" data-gpu="mali-v10"><div class="badge b-ok">我已验证</div><div class="by" translate="no">Google Pixel 7 (Mali-G710)</div></div><div class="st" data-gpu="mali-v9"><div class="badge b-try">尚未测试</div><div class="on">其他芯片</div></div></div><p>这一项是必需的。使用我的 Pixel 7 自带的驱动时，应用提示不会绘制任何画面。</p></li><li data-gpu="mali-v9 mali-v10"><span class="set" translate="no">Resolution scale</span><div class="v" data-gpu="mali-v9 mali-v10"><div class="val" translate="no">1x</div><div class="st" data-gpu="mali-v9"><div class="badge b-ok">我已验证</div><div class="by" translate="no">Retroid Pocket 4 Pro (Mali-G77)</div></div><div class="st" data-gpu="mali-v10"><div class="badge b-try">尚未测试</div><div class="on">其他芯片</div></div></div><p>设为 0.5x 时，一款游戏的画面变成了白色和蓝色；设为 1x 时正常。</p></li><li data-gpu="mali-v9 mali-v10"><span class="set" translate="no">Learn shaders while playing</span><div class="v" data-gpu="mali-v9 mali-v10"><div class="val">开启</div><div class="st" data-gpu="mali-v9 mali-v10"><div class="badge b-try">尚未测试</div></div></div><p>它默认就是开启的。请保持开启，下次启动游戏时卡顿会更少。</p></li></ul>
 <p class="proof">驱动于 2026-12-03 在 Google Pixel 7（Mali-G710）上用 Peanuts Native 0.1.8 验证，分辨率于 2026-12-21 在 Retroid Pocket 4 Pro（Mali-G77）上用 PanVK 2.1.0 beta 11 验证。更新版本的 PanVK 尚未在这里测试。</p>
+<p class="nochip">暂时还没有适用于这款芯片的设置。</p>
 </article>
 
-<article class="card emu" id="swap2-native">
+<article class="card emu" id="swap2-native" data-gpu="mali-v9 mali-v10">
 <h3><span translate="no">Swap2-Native</span></h3>
 <p class="for">Switch 2 游戏。设置取自版本 0.2.7 beta。</p>
-<ul class="sets">
-<li><span class="set" translate="no">GPU driver</span><span class="val">安装 PanVK 的 ZIP 文件，然后选择它</span><span class="badge b-part">玩家反馈</span></li>
-<li><span class="set" translate="no">Upscaler</span><span class="val" translate="no">FSR 1</span><span class="badge b-part">玩家反馈</span>
-<p>用其他放大方式时，这位玩家的画面不正确。</p></li>
-<li><span class="set" translate="no">Game resolution</span><span class="val" translate="no">540p</span><span class="badge b-part">玩家反馈</span>
-<p>设为 720p 时，这位玩家的画面一直是黑的。</p></li>
-<li><span class="set" translate="no">RAM saver (uses storage)</span><span class="val">开启（如果应用自行关闭）</span><span class="badge b-try">尚未测试</span>
-<p>它需要可用存储空间，并且会大量写入。</p></li>
-<li><span class="set" translate="no">Texture detail</span><span class="val">Softer（如果应用自行关闭）</span><span class="badge b-try">尚未测试</span>
-<p>它能节省内存，大纹理会稍微柔和一些。</p></li>
-<li><span class="set" translate="no">GPU memory sharing</span><span class="val">另一个选项（如果应用在加载场景时关闭）</span><span class="badge b-try">尚未测试</span></li>
-</ul>
+<ul class="sets" data-gpu="mali-v9 mali-v10"><li data-gpu="mali-v9 mali-v10"><span class="set" translate="no">GPU driver</span><div class="v" data-gpu="mali-v9 mali-v10"><div class="val">安装 PanVK 的 ZIP 文件，然后选择它</div><div class="st" data-gpu="mali-v10"><div class="badge b-part">玩家反馈</div><div class="on" translate="no">Mali-G310, G610, G615, G710, G715, G720+</div></div><div class="st" data-gpu="mali-v9"><div class="badge b-try">尚未测试</div><div class="on">其他芯片</div></div></div></li><li data-gpu="mali-v9 mali-v10"><span class="set" translate="no">Upscaler</span><div class="v" data-gpu="mali-v9 mali-v10"><div class="val" translate="no">FSR 1</div><div class="st" data-gpu="mali-v10"><div class="badge b-part">玩家反馈</div><div class="on" translate="no">Mali-G310, G610, G615, G710, G715, G720+</div></div><div class="st" data-gpu="mali-v9"><div class="badge b-try">尚未测试</div><div class="on">其他芯片</div></div></div><p>用其他放大方式时，这位玩家的画面不正确。</p></li><li data-gpu="mali-v9 mali-v10"><span class="set" translate="no">Game resolution</span><div class="v" data-gpu="mali-v9 mali-v10"><div class="val" translate="no">540p</div><div class="st" data-gpu="mali-v10"><div class="badge b-part">玩家反馈</div><div class="on" translate="no">Mali-G310, G610, G615, G710, G715, G720+</div></div><div class="st" data-gpu="mali-v9"><div class="badge b-try">尚未测试</div><div class="on">其他芯片</div></div></div><p>设为 720p 时，这位玩家的画面一直是黑的。</p></li></ul>
+<details class="more" data-gpu="mali-v9 mali-v10"><summary>更多设置</summary><ul class="sets" data-gpu="mali-v9 mali-v10"><li data-gpu="mali-v9 mali-v10"><span class="set" translate="no">RAM saver (uses storage)</span><div class="v" data-gpu="mali-v9 mali-v10"><div class="val">开启（如果应用自行关闭）</div><div class="st" data-gpu="mali-v9 mali-v10"><div class="badge b-try">尚未测试</div></div></div><p>它需要可用存储空间，并且会大量写入。</p></li><li data-gpu="mali-v9 mali-v10"><span class="set" translate="no">Texture detail</span><div class="v" data-gpu="mali-v9 mali-v10"><div class="val">Softer（如果应用自行关闭）</div><div class="st" data-gpu="mali-v9 mali-v10"><div class="badge b-try">尚未测试</div></div></div><p>它能节省内存，大纹理会稍微柔和一些。</p></li><li data-gpu="mali-v9 mali-v10"><span class="set" translate="no">GPU memory sharing</span><div class="v" data-gpu="mali-v9 mali-v10"><div class="val">另一个选项（如果应用在加载场景时关闭）</div><div class="st" data-gpu="mali-v9 mali-v10"><div class="badge b-try">尚未测试</div></div></div></li></ul></details>
 <p class="proof">这三条反馈都来自 Discord 上的同一位玩家，只涉及一款游戏，设备是 POCO X7 Pro（Mali-G720），使用 Swap2-Native 0.2.7 和 PanVK 2.1.0 beta 16。更新版本的 PanVK 尚未在这里测试。</p>
+<p class="nochip">暂时还没有适用于这款芯片的设置。</p>
 </article>
+<!-- /settings:apps -->
 
 <h2 id="trouble">如果画面不对</h2>
 <div class="try">

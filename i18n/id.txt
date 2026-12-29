@@ -121,15 +121,18 @@ Untuk Android dan iPhone
 <span class="soonbadge"><img src="/drivers/img/google-play.webp" width="161" height="48" alt="Segera hadir di Google Play: Face Trend" loading="lazy"><span>Segera hadir</span></span><span class="soonbadge"><img src="/drivers/img/app-store.svg" width="144" height="48" alt="Segera hadir di App Store: Face Trend" loading="lazy"><span>Segera hadir</span></span>
 Driver oleh faux123 (Paul Reioux). Hasil perangkat berasal dari <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>, per 2026-10-15.
 <a href="/">canonspike.com</a>
-Pengaturan PanVK: apa yang dipilih di setiap emulator
-Pengaturan yang perlu dipilih di GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, Eden, Peanuts Native, Swap2-Native, keluarga XenDroid, dan hakuX saat memakai driver PanVK untuk Mali. Di setiap pengaturan tertulis siapa yang sudah memeriksanya.
+Pengaturan driver: apa yang dipilih di setiap emulator
+Pengaturan yang perlu dipilih di GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, Eden, Peanuts Native, Swap2-Native, keluarga XenDroid, dan hakuX saat memakai driver PanVK atau Turnip. Di setiap pengaturan tertulis siapa yang sudah memeriksanya.
 <a class="skip" href="#main">Langsung ke konten</a>
 Emulator
 Masalah
-PanVK, <span class="grad">diatur dengan benar</span>
-Beberapa pengaturan yang penting saat Anda memakai driver PanVK untuk Mali di emulator. Setiap baris menyebutkan siapa yang sudah memeriksanya.
+Driver Anda, <span class="grad">diatur dengan benar</span>
+Beberapa pengaturan yang penting saat Anda memakai driver PanVK atau Turnip di emulator. Setiap baris menyebutkan siapa yang sudah memeriksanya.
+Chip grafis apa yang Anda pakai?
+<span>Semua chip</span>
+Tidak yakin? <a href="/drivers/">Halaman driver</a> memuat banyak perangkat beserta chipnya.
 Mulai di sini
-<b>Tambahkan driver.</b> Ambil file ZIP dari <a href="/drivers/#panvk">unduhan PanVK</a> lalu pilih file itu di emulator Anda. Jangan diekstrak.
+<b>Tambahkan driver.</b> Ambil file ZIP dari <a href="/drivers/">halaman driver</a> lalu pilih file itu di emulator Anda. Jangan diekstrak.
 <b>Atur hanya yang ada di daftar emulator Anda.</b> Biarkan yang lain apa adanya.
 <b>Coba game Anda.</b> Jika ada yang terlihat salah, ubah satu hal setiap kali, supaya Anda tahu apa yang membantu.
 Pilih emulator Anda
@@ -139,51 +142,57 @@ Saya menjalankannya di perangkat milik saya. Perangkat dan versinya disebutkan.
 Seorang pemain memberi tahu saya. Saya sendiri belum memeriksanya.
 Seharusnya membantu, melihat cara kerja aplikasinya. Belum ada yang memastikannya.
 Game Windows. Gunakan versi 1.4.3 atau yang lebih baru.
-<span class="val">Impor file ZIP PanVK, lalu pilih di pengaturan game</span><span class="badge b-ok">Sudah saya periksa</span>
+Impor file ZIP PanVK, lalu pilih di pengaturan game
+Sudah saya periksa
+Belum diuji
+Chip lain
 Untuk game DirectX 8 sampai 11.
 Untuk game DirectX 12.
+Pengaturan lainnya
 PanVK membaca sendiri tekstur terkompresi ini, jadi tidak ada yang perlu dikonversi.
 Diperiksa di Anbernic RG557 (Mali-G615) dengan program uji, prarilis GameNative 1.4.3, dan build uji PanVK dari 2026-12-26. Game sungguhan dan chip Mali lain belum diuji.
 Pernah menyiapkan game dengan GameNative yang lebih lama? Game itu tetap memakai versi lamanya. Buka pengaturannya dan pilih kedua versi di atas.
+Belum ada pengaturan untuk chip ini.
 Game Windows. Untuk versi 11.
-<span class="val">2.7.1 atau yang lebih baru</span><span class="badge b-try">Belum diuji</span>
+2.7.1 atau yang lebih baru
 Winlator bisa memilih versi lama 1.10.3 karena yang dilihatnya adalah driver bawaan ponsel, bukan PanVK.
-<span class="val">3.0 atau yang lebih baru</span><span class="badge b-try">Belum diuji</span>
+3.0 atau yang lebih baru
 Hanya untuk game DirectX 12.
 Game Windows. Dibaca di versi 3.5.0.
-<span class="val">Mati</span><span class="badge b-try">Belum diuji</span>
+Mati
 Mode ini dibuat untuk driver PanVK dari pengembang lain. Dengan driver saya, mode ini bisa menyebabkan kedipan atau gambar terpotong.
 Periksa ini segera setelah mode dimatikan, karena aplikasi mungkin mengubahnya kembali. Bannerlator memperingatkan bahwa mengonversi tekstur bisa membuat ponsel macet.
 Game PlayStation 2.
 Jangan biarkan di Auto. Auto bisa memilih OpenGL, dan PanVK jadi tidak dipakai sama sekali.
-<span class="val">Nyala, sebagai percobaan</span><span class="badge b-try">Belum diuji</span>
+Nyala, sebagai percobaan
 Hanya untuk ponsel MediaTek dan Mali-G57. Ini bisa mempercepat game yang lambat. Jika tekstur menjadi hitam atau hilang, matikan lagi.
 Auto memilih OpenGL di GameForce Ace (Mali-G610) dengan ARMSX2 2.9.1 pada 2026-11-03.
 Game PlayStation 3.
-<span class="val">3072 atau 4096</span><span class="badge b-try">Belum diuji</span>
+3072 atau 4096
 Hanya jika game tetap hitam setelah dibuka. Ini membantu di God of War Collection pada perangkat dengan grafis Adreno. Belum ada yang mencobanya dengan PanVK.
 Game Xbox 360.
-<span class="val">Nyala</span><span class="badge b-try">Belum diuji</span>
+Nyala
 Sejak awal sudah nyala. Biarkan begitu, karena cara lainnya memberi chip Mali lebih banyak kerja.
 Hanya di Xendroid Plus. PanVK tidak punya fitur ini.
 Seorang pemain berhasil menjalankan Far Cry Classic dengan PanVK 1.1.8 di Mali-G77, sedangkan driver bawaan ponselnya crash: <a href="https://github.com/phforner0/Xendroid-Plus/issues/143" rel="noopener">laporan pemain</a>. Masalah yang diketahui: di chip yang sama, seorang pemain kehilangan menu dan teks dengan PanVK 1.1.9: <a href="https://github.com/phforner0/Xendroid-Plus/issues/168" rel="noopener">laporan pemain</a>.
 Tambahkan driver dan biarkan yang lain apa adanya. Saya tidak tahu ada pengaturan yang membantu PanVK di sini.
 Game untuk Xbox pertama.
-<span class="val">Tambahkan driver, lalu pilih file ZIP PanVK</span><span class="badge b-try">Belum diuji</span>
+Tambahkan driver, lalu pilih file ZIP PanVK
 Berlaku saat Anda memulai game berikutnya. Biarkan yang lain apa adanya.
 Game Switch. Nama dibaca di kode sumber publik aplikasinya.
-<span class="val">Pasang file ZIP PanVK, lalu pilih file itu</span><span class="badge b-part">Laporan pemain</span>
+Pasang file ZIP PanVK, lalu pilih file itu
+Laporan pemain
 Dua pemain memakainya, di Mali-G615 dan di Immortalis-G925. Keduanya masih punya masalah di beberapa game.
-<span class="val">Fast. Accurate jika ada efek yang hilang</span><span class="badge b-try">Belum diuji</span>
+Fast. Accurate jika ada efek yang hilang
 Menurut aplikasinya, Fast cukup untuk sebagian besar game.
-<span class="val">Default. Balanced jika ada objek yang berkedip</span><span class="badge b-try">Belum diuji</span>
-Menurut aplikasinya, Balanced bisa memperbaiki beberapa game.
 Aplikasi menyimpan shader yang sudah jadi, sehingga game lebih jarang tersendat.
-<span class="val">Mati. Nyala jika game sering tersendat</span><span class="badge b-try">Belum diuji</span>
+Default. Balanced jika ada objek yang berkedip
+Menurut aplikasinya, Balanced bisa memperbaiki beberapa game.
+Mati. Nyala jika game sering tersendat
 Ini bisa mengurangi sendatan, tetapi aplikasinya memperingatkan soal kesalahan gambar.
 Saya sendiri belum menguji Eden dengan PanVK.
 Game Switch. Dibaca di versi 0.2.3.
-<span class="val">Tambahkan file ZIP PanVK, ketuk Install, lalu pilih file itu</span><span class="badge b-ok">Sudah saya periksa</span>
+Tambahkan file ZIP PanVK, ketuk Install, lalu pilih file itu
 Anda membutuhkannya. Dengan driver bawaan Pixel 7 saya, aplikasi memberi tahu bahwa tidak ada yang digambar.
 Pada 0.5x, gambar satu game menjadi putih dan biru. Pada 1x gambarnya benar.
 Sejak awal sudah nyala. Biarkan begitu, supaya game lebih jarang tersendat saat dibuka lagi.
@@ -191,11 +200,11 @@ Driver diperiksa di Google Pixel 7 (Mali-G710) dengan Peanuts Native 0.1.8 pada 
 Game Switch 2. Dibaca di versi 0.2.7 beta.
 Dengan upscaler lain, gambarnya salah bagi pemain ini.
 Pada 720p, gambarnya tetap hitam bagi pemain ini.
-<span class="val">Nyala, jika aplikasi tertutup sendiri</span><span class="badge b-try">Belum diuji</span>
+Nyala, jika aplikasi tertutup sendiri
 Ini memerlukan ruang penyimpanan kosong dan banyak menulis ke sana.
-<span class="val">Softer, jika aplikasi tertutup sendiri</span><span class="badge b-try">Belum diuji</span>
+Softer, jika aplikasi tertutup sendiri
 Ini menghemat memori. Tekstur besar terlihat sedikit lebih lembut.
-<span class="val">Pilihan yang lain, jika aplikasi tertutup saat memuat adegan</span><span class="badge b-try">Belum diuji</span>
+Pilihan yang lain, jika aplikasi tertutup saat memuat adegan
 Ketiga laporan berasal dari satu pemain di Discord, dengan satu game, di POCO X7 Pro (Mali-G720) dengan Swap2-Native 0.2.7 dan PanVK 2.1.0 beta 16. Versi PanVK yang lebih baru belum diuji di sini.
 Jika ada yang terlihat salah
 Layar hitam

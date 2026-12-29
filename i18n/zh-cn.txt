@@ -121,15 +121,18 @@ Face Trend
 <span class="soonbadge"><img src="/drivers/img/google-play.webp" width="161" height="48" alt="即将登陆Google Play：Face Trend" loading="lazy"><span>即将推出</span></span><span class="soonbadge"><img src="/drivers/img/app-store.svg" width="144" height="48" alt="即将登陆App Store：Face Trend" loading="lazy"><span>即将推出</span></span>
 faux123（Paul Reioux）制作的驱动。设备结果来自 <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>，截至 2026-10-15。
 <a href="/">canonspike.com</a>
-PanVK 设置：每款模拟器该怎么选
-使用 Mali 版 PanVK 驱动时，在 GameNative、Winlator、Bannerlator、ARMSX2、ARMSX3、Eden、Peanuts Native、Swap2-Native、XenDroid 系列和 hakuX 中该选哪些设置。每一项都注明由谁验证过。
+驱动设置：每款模拟器该怎么选
+使用 PanVK 或 Turnip 驱动时，在 GameNative、Winlator、Bannerlator、ARMSX2、ARMSX3、Eden、Peanuts Native、Swap2-Native、XenDroid 系列和 hakuX 中该选哪些设置。每一项都注明由谁验证过。
 <a class="skip" href="#main">跳到正文</a>
 模拟器
 遇到问题
-PanVK，<span class="grad">这样设置才对</span>
-在模拟器中使用 Mali 版 PanVK 驱动时，真正重要的几项设置。每一行都注明由谁验证过。
+你的驱动，<span class="grad">这样设置才对</span>
+在模拟器中使用 PanVK 或 Turnip 驱动时，真正重要的几项设置。每一行都注明由谁验证过。
+你的图形芯片是哪一款？
+<span>所有芯片</span>
+不确定？<a href="/drivers/">驱动页面</a>列出了许多设备及其芯片。
 从这里开始
-<b>添加驱动。</b>从 <a href="/drivers/#panvk">PanVK 下载页</a>获取 ZIP 文件，然后在模拟器中选择它。不要解压。
+<b>添加驱动。</b>从 <a href="/drivers/">驱动页面</a>获取 ZIP 文件，然后在模拟器中选择它。不要解压。
 <b>只改你的模拟器列表里写到的设置。</b>其他的都保持原样。
 <b>试试你的游戏。</b>如果画面不对，每次只改一项，这样才知道是哪一项起了作用。
 选择你的模拟器
@@ -139,51 +142,57 @@ PanVK，<span class="grad">这样设置才对</span>
 这是一位玩家告诉我的，我自己没有验证过。
 从应用的工作方式来看应该有用，但还没有人确认。
 Windows 游戏。请使用 1.4.3 或更新版本。
-<span class="val">导入 PanVK 的 ZIP 文件，然后在游戏设置中选择它</span><span class="badge b-ok">我已验证</span>
+导入 PanVK 的 ZIP 文件，然后在游戏设置中选择它
+我已验证
+尚未测试
+其他芯片
 用于 DirectX 8 到 11 的游戏。
 用于 DirectX 12 的游戏。
+更多设置
 PanVK 能直接读取这些压缩纹理，所以不需要任何转换。
 在 Anbernic RG557（Mali-G615）上用测试程序、GameNative 1.4.3 预发布版和 2026-12-26 的 PanVK 测试版验证。真实游戏和其他 Mali 芯片尚未测试。
 你是用旧版 GameNative 设置的游戏吗？它会保留旧的版本。请打开该游戏的设置，选择上面的两个版本。
+暂时还没有适用于这款芯片的设置。
 Windows 游戏。适用于版本 11。
-<span class="val">2.7.1 或更新版本</span><span class="badge b-try">尚未测试</span>
+2.7.1 或更新版本
 Winlator 可能会选择旧的 1.10.3，因为它看的是手机自带的驱动，而不是 PanVK。
-<span class="val">3.0 或更新版本</span><span class="badge b-try">尚未测试</span>
+3.0 或更新版本
 仅用于 DirectX 12 的游戏。
 Windows 游戏。设置取自版本 3.5.0。
-<span class="val">关闭</span><span class="badge b-try">尚未测试</span>
+关闭
 这个模式是为另一位开发者的 PanVK 驱动设计的。用我的驱动时，它可能导致画面闪烁或撕裂。
 关闭该模式后请马上检查这一项，因为应用可能会把它改回去。Bannerlator 提醒，转换纹理可能会让手机死机。
 PlayStation 2 游戏。
 不要留在 Auto。Auto 可能会选择 OpenGL，那样就完全不会用到 PanVK。
-<span class="val">开启，先试试</span><span class="badge b-try">尚未测试</span>
+开启，先试试
 仅适用于联发科手机和 Mali-G57。它可能让慢的游戏变快。如果纹理变黑或消失，请重新关闭。
 2026-11-03 在 GameForce Ace（Mali-G610）上，ARMSX2 2.9.1 的 Auto 选择了 OpenGL。
 PlayStation 3 游戏。
-<span class="val">3072 或 4096</span><span class="badge b-try">尚未测试</span>
+3072 或 4096
 仅当游戏启动后一直黑屏时才需要。在一台 Adreno 图形的设备上，它对 God of War Collection 有帮助。还没有人在 PanVK 上试过。
 Xbox 360 游戏。
-<span class="val">开启</span><span class="badge b-try">尚未测试</span>
+开启
 它默认就是开启的。请保持开启，因为另一种方式会增加 Mali 芯片的负担。
 仅 Xendroid Plus 有此项。PanVK 没有这个功能。
 有玩家在 Mali-G77 上用 PanVK 1.1.8 成功运行了 Far Cry Classic，而手机自带的驱动会崩溃：<a href="https://github.com/phforner0/Xendroid-Plus/issues/143" rel="noopener">玩家反馈</a>。已知问题：在同款芯片上，有玩家使用 PanVK 1.1.9 时看不到菜单和文字：<a href="https://github.com/phforner0/Xendroid-Plus/issues/168" rel="noopener">玩家反馈</a>。
 添加驱动，其他保持原样。据我所知，这里没有对 PanVK 有帮助的设置。
 初代 Xbox 游戏。
-<span class="val">添加驱动，然后选择 PanVK 的 ZIP 文件</span><span class="badge b-try">尚未测试</span>
+添加驱动，然后选择 PanVK 的 ZIP 文件
 下次启动游戏时生效。其他保持原样。
 Switch 游戏。设置名称取自应用的公开源代码。
-<span class="val">安装 PanVK 的 ZIP 文件，然后选择它</span><span class="badge b-part">玩家反馈</span>
+安装 PanVK 的 ZIP 文件，然后选择它
+玩家反馈
 有两位玩家在使用，设备分别是 Mali-G615 和 Immortalis-G925。两人在部分游戏中仍有问题。
-<span class="val">Fast。缺少特效时选 Accurate</span><span class="badge b-try">尚未测试</span>
+Fast。缺少特效时选 Accurate
 应用说明称，大多数游戏用 Fast 就可以。
-<span class="val">Default。物体闪烁时选 Balanced</span><span class="badge b-try">尚未测试</span>
-应用说明称，Balanced 可能会修复部分游戏。
 应用会保存已生成的着色器，游戏卡顿会减少。
-<span class="val">关闭。游戏卡顿严重时开启</span><span class="badge b-try">尚未测试</span>
+Default。物体闪烁时选 Balanced
+应用说明称，Balanced 可能会修复部分游戏。
+关闭。游戏卡顿严重时开启
 它可以减少卡顿，但应用提醒可能出现画面错误。
 我自己没有用 PanVK 测试过 Eden。
 Switch 游戏。设置取自版本 0.2.3。
-<span class="val">添加 PanVK 的 ZIP 文件，点按 Install，然后选择它</span><span class="badge b-ok">我已验证</span>
+添加 PanVK 的 ZIP 文件，点按 Install，然后选择它
 这一项是必需的。使用我的 Pixel 7 自带的驱动时，应用提示不会绘制任何画面。
 设为 0.5x 时，一款游戏的画面变成了白色和蓝色；设为 1x 时正常。
 它默认就是开启的。请保持开启，下次启动游戏时卡顿会更少。
@@ -191,11 +200,11 @@ Switch 游戏。设置取自版本 0.2.3。
 Switch 2 游戏。设置取自版本 0.2.7 beta。
 用其他放大方式时，这位玩家的画面不正确。
 设为 720p 时，这位玩家的画面一直是黑的。
-<span class="val">开启（如果应用自行关闭）</span><span class="badge b-try">尚未测试</span>
+开启（如果应用自行关闭）
 它需要可用存储空间，并且会大量写入。
-<span class="val">Softer（如果应用自行关闭）</span><span class="badge b-try">尚未测试</span>
+Softer（如果应用自行关闭）
 它能节省内存，大纹理会稍微柔和一些。
-<span class="val">另一个选项（如果应用在加载场景时关闭）</span><span class="badge b-try">尚未测试</span>
+另一个选项（如果应用在加载场景时关闭）
 这三条反馈都来自 Discord 上的同一位玩家，只涉及一款游戏，设备是 POCO X7 Pro（Mali-G720），使用 Swap2-Native 0.2.7 和 PanVK 2.1.0 beta 16。更新版本的 PanVK 尚未在这里测试。
 如果画面不对
 黑屏

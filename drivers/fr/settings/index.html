@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark light">
 <meta name="text-scale" content="scale">
-<title>Réglages PanVK : que choisir dans chaque émulateur</title>
-<meta name="description" content="Quels réglages choisir dans GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, Eden, Peanuts Native, Swap2-Native, la famille XenDroid et hakuX avec le pilote PanVK pour Mali. Pour chacun, vous voyez qui l'a vérifié.">
+<title>Réglages du pilote : que choisir dans chaque émulateur</title>
+<meta name="description" content="Quels réglages choisir dans GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, Eden, Peanuts Native, Swap2-Native, la famille XenDroid et hakuX avec le pilote PanVK ou Turnip. Pour chacun, vous voyez qui l'a vérifié.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Réglages PanVK : que choisir dans chaque émulateur">
-<meta property="og:description" content="Quels réglages choisir dans GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, Eden, Peanuts Native, Swap2-Native, la famille XenDroid et hakuX avec le pilote PanVK pour Mali. Pour chacun, vous voyez qui l'a vérifié.">
+<meta property="og:title" content="Réglages du pilote : que choisir dans chaque émulateur">
+<meta property="og:description" content="Quels réglages choisir dans GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, Eden, Peanuts Native, Swap2-Native, la famille XenDroid et hakuX avec le pilote PanVK ou Turnip. Pour chacun, vous voyez qui l'a vérifié.">
 <meta property="og:url" content="https://canonspike.com/drivers/fr/settings/">
 <meta name="theme-color" content="#0B1620">
 <link rel="canonical" href="https://canonspike.com/drivers/fr/settings/">
@@ -17,6 +17,7 @@
 <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 <link rel="stylesheet" href="/drivers/drivers.css">
+<script src="/drivers/settings.js"></script>
 <script type="module" src="/topbar.js"></script>
 <!-- i18n:alternates -->
 <link rel="alternate" hreflang="en" href="https://canonspike.com/drivers/settings/">
@@ -47,30 +48,44 @@
 <main class="fam-mali" id="main"><div class="wrap">
 
 <section class="hero"><div class="aurora" aria-hidden="true"></div>
-<h1>PanVK, <span class="grad">bien réglé</span></h1>
-<p class="sub">Les quelques réglages qui comptent quand vous utilisez le pilote PanVK pour Mali dans un émulateur. Chaque ligne indique qui l'a vérifié.</p>
+<h1>Votre pilote, <span class="grad">bien réglé</span></h1>
+<p class="sub">Les quelques réglages qui comptent quand vous utilisez le pilote PanVK ou Turnip dans un émulateur. Chaque ligne indique qui l'a vérifié.</p>
 </section>
+<!-- settings:gpu -->
+<fieldset class="chipbox card">
+<legend>Quelle puce graphique avez-vous ?</legend>
+<div class="picks">
+<label><input type="radio" name="gpu" value="" autocomplete="off" checked><span>Toutes les puces</span></label>
+<label><input type="radio" name="gpu" value="mali-v7" autocomplete="off"><span translate="no">Mali-G31, G51, G52, G76</span></label>
+<label><input type="radio" name="gpu" value="mali-v9" autocomplete="off"><span translate="no">Mali-G57, G68, G77, G78</span></label>
+<label><input type="radio" name="gpu" value="mali-v10" autocomplete="off"><span translate="no">Mali-G310, G610, G615, G710, G715, G720+</span></label>
+</div>
+<p>Vous ne savez pas ? La <a href="/drivers/fr/">page des pilotes</a> indique la puce de nombreux appareils.</p>
+</fieldset>
+<!-- /settings:gpu -->
 
 <h2 id="start">Commencez ici</h2>
 <ol class="steps">
-<li class="card"><p><b>Ajoutez le pilote.</b> Récupérez le fichier ZIP depuis le <a href="/drivers/fr/#panvk">téléchargement de PanVK</a> et choisissez-le dans votre émulateur. Ne le décompressez pas.</p></li>
+<li class="card"><p><b>Ajoutez le pilote.</b> Récupérez le fichier ZIP sur la <a href="/drivers/fr/">page des pilotes</a> et choisissez-le dans votre émulateur. Ne le décompressez pas.</p></li>
 <li class="card"><p><b>Ne réglez que ce qui figure dans la liste de votre émulateur.</b> Laissez tout le reste tel quel.</p></li>
 <li class="card"><p><b>Essayez votre jeu.</b> Si l'image a un problème, changez une seule chose à la fois : vous saurez ce qui a aidé.</p></li>
 </ol>
 
 <h2 id="apps">Choisissez votre émulateur</h2>
 <nav class="jump" aria-labelledby="apps" translate="no">
-<a href="#gamenative">GameNative</a>
-<a href="#winlator">Winlator</a>
-<a href="#bannerlator">Bannerlator</a>
-<a href="#armsx2">ARMSX2</a>
-<a href="#armsx3">ARMSX3</a>
-<a href="#xendroid">XenDroid</a>
-<a href="#kiwi360">Kiwi360</a>
-<a href="#hakux">hakuX</a>
-<a href="#eden">Eden</a>
-<a href="#peanuts-native">Peanuts Native</a>
-<a href="#swap2-native">Swap2-Native</a>
+<!-- settings:jump -->
+<a href="#gamenative" data-gpu="mali-v7 mali-v9 mali-v10">GameNative</a>
+<a href="#winlator" data-gpu="mali-v7 mali-v9 mali-v10">Winlator</a>
+<a href="#bannerlator" data-gpu="mali-v7 mali-v9 mali-v10">Bannerlator</a>
+<a href="#armsx2" data-gpu="mali-v7 mali-v9 mali-v10">ARMSX2</a>
+<a href="#armsx3" data-gpu="mali-v7 mali-v9 mali-v10">ARMSX3</a>
+<a href="#xendroid" data-gpu="mali-v9 mali-v10">XenDroid, Xendroid Plus</a>
+<a href="#kiwi360" data-gpu="mali-v9 mali-v10">Kiwi360</a>
+<a href="#hakux" data-gpu="mali-v9 mali-v10">hakuX</a>
+<a href="#eden" data-gpu="mali-v9 mali-v10">Eden</a>
+<a href="#peanuts-native" data-gpu="mali-v9 mali-v10">Peanuts Native</a>
+<a href="#swap2-native" data-gpu="mali-v9 mali-v10">Swap2-Native</a>
+<!-- /settings:jump -->
 </nav>
 <ul class="legend card">
 <li><span class="badge b-ok">Vérifié par moi</span><p>Je l'ai fait tourner sur un appareil que je possède. L'appareil et les versions sont indiqués.</p></li>
@@ -78,144 +93,95 @@
 <li><span class="badge b-try">Pas encore testé</span><p>Cela devrait aider, vu le fonctionnement de l'application. Personne ne l'a confirmé.</p></li>
 </ul>
 
-<article class="card emu" id="gamenative">
+<!-- settings:apps -->
+<article class="card emu" id="gamenative" data-gpu="mali-v7 mali-v9 mali-v10">
 <h3><span translate="no">GameNative</span></h3>
 <p class="for">Jeux Windows. Utilisez la version 1.4.3 ou une plus récente.</p>
-<ul class="sets">
-<li><span class="set" translate="no">Driver Manager</span><span class="val">Importez le fichier ZIP de PanVK, puis choisissez-le dans les réglages du jeu</span><span class="badge b-ok">Vérifié par moi</span></li>
-<li><span class="set" translate="no">DXVK Version</span><span class="val" translate="no">3.2.1</span><span class="badge b-ok">Vérifié par moi</span>
-<p>Pour les jeux DirectX 8 à 11.</p></li>
-<li><span class="set" translate="no">VKD3D Version</span><span class="val" translate="no">3.2</span><span class="badge b-ok">Vérifié par moi</span>
-<p>Pour les jeux DirectX 12.</p></li>
-<li><span class="set" translate="no">BCn Emulation</span><span class="val" translate="no">auto</span><span class="badge b-ok">Vérifié par moi</span>
-<p>PanVK lit lui-même ces textures compressées, il n'y a donc rien à convertir.</p></li>
-</ul>
+<ul class="sets" data-gpu="mali-v7 mali-v9 mali-v10"><li data-gpu="mali-v7 mali-v9 mali-v10"><span class="set" translate="no">Driver Manager</span><div class="v" data-gpu="mali-v7 mali-v9 mali-v10"><div class="val">Importez le fichier ZIP de PanVK, puis choisissez-le dans les réglages du jeu</div><div class="st" data-gpu="mali-v10"><div class="badge b-ok">Vérifié par moi</div><div class="by" translate="no">Anbernic RG557 (Mali-G615)</div></div><div class="st" data-gpu="mali-v7 mali-v9"><div class="badge b-try">Pas encore testé</div><div class="on">Autres puces</div></div></div></li><li data-gpu="mali-v7 mali-v9 mali-v10"><span class="set" translate="no">DXVK Version</span><div class="v" data-gpu="mali-v7 mali-v9 mali-v10"><div class="val" translate="no">3.2.1</div><div class="st" data-gpu="mali-v10"><div class="badge b-ok">Vérifié par moi</div><div class="by" translate="no">Anbernic RG557 (Mali-G615)</div></div><div class="st" data-gpu="mali-v7 mali-v9"><div class="badge b-try">Pas encore testé</div><div class="on">Autres puces</div></div></div><p>Pour les jeux DirectX 8 à 11.</p></li><li data-gpu="mali-v7 mali-v9 mali-v10"><span class="set" translate="no">VKD3D Version</span><div class="v" data-gpu="mali-v7 mali-v9 mali-v10"><div class="val" translate="no">3.2</div><div class="st" data-gpu="mali-v10"><div class="badge b-ok">Vérifié par moi</div><div class="by" translate="no">Anbernic RG557 (Mali-G615)</div></div><div class="st" data-gpu="mali-v7 mali-v9"><div class="badge b-try">Pas encore testé</div><div class="on">Autres puces</div></div></div><p>Pour les jeux DirectX 12.</p></li></ul>
+<details class="more" data-gpu="mali-v7 mali-v9 mali-v10"><summary>Plus de réglages</summary><ul class="sets" data-gpu="mali-v7 mali-v9 mali-v10"><li data-gpu="mali-v7 mali-v9 mali-v10"><span class="set" translate="no">BCn Emulation</span><div class="v" data-gpu="mali-v7 mali-v9 mali-v10"><div class="val" translate="no">auto</div><div class="st" data-gpu="mali-v10"><div class="badge b-ok">Vérifié par moi</div><div class="by" translate="no">Anbernic RG557 (Mali-G615)</div></div><div class="st" data-gpu="mali-v7 mali-v9"><div class="badge b-try">Pas encore testé</div><div class="on">Autres puces</div></div></div><p>PanVK lit lui-même ces textures compressées, il n'y a donc rien à convertir.</p></li></ul></details>
 <p class="proof">Vérifié sur l'Anbernic RG557 (Mali-G615) avec des programmes de test, la préversion de GameNative 1.4.3 et une version de test de PanVK du 2026-12-26. Les vrais jeux et les autres puces Mali ne sont pas encore testés.</p>
 <p class="tip">Vous avez configuré un jeu avec un GameNative plus ancien ? Il garde ses anciennes versions. Ouvrez ses réglages et choisissez les deux versions ci-dessus.</p>
+<p class="nochip">Pas encore de réglages pour cette puce.</p>
 </article>
 
-<article class="card emu" id="winlator">
+<article class="card emu" id="winlator" data-gpu="mali-v7 mali-v9 mali-v10">
 <h3><span translate="no">Winlator</span></h3>
 <p class="for">Jeux Windows. Pour la version 11.</p>
-<ul class="sets">
-<li><span class="set" translate="no">DXVK</span><span class="val">2.7.1 ou plus récent</span><span class="badge b-try">Pas encore testé</span>
-<p>Winlator peut choisir l'ancienne version 1.10.3, car il regarde le pilote d'origine de votre téléphone, pas PanVK.</p></li>
-<li><span class="set" translate="no">VKD3D</span><span class="val">3.0 ou plus récent</span><span class="badge b-try">Pas encore testé</span>
-<p>Seulement pour les jeux DirectX 12.</p></li>
-</ul>
+<ul class="sets" data-gpu="mali-v7 mali-v9 mali-v10"><li data-gpu="mali-v7 mali-v9 mali-v10"><span class="set" translate="no">DXVK</span><div class="v" data-gpu="mali-v7 mali-v9 mali-v10"><div class="val">2.7.1 ou plus récent</div><div class="st" data-gpu="mali-v7 mali-v9 mali-v10"><div class="badge b-try">Pas encore testé</div></div></div><p>Winlator peut choisir l'ancienne version 1.10.3, car il regarde le pilote d'origine de votre téléphone, pas PanVK.</p></li><li data-gpu="mali-v7 mali-v9 mali-v10"><span class="set" translate="no">VKD3D</span><div class="v" data-gpu="mali-v7 mali-v9 mali-v10"><div class="val">3.0 ou plus récent</div><div class="st" data-gpu="mali-v7 mali-v9 mali-v10"><div class="badge b-try">Pas encore testé</div></div></div><p>Seulement pour les jeux DirectX 12.</p></li></ul>
+<p class="nochip">Pas encore de réglages pour cette puce.</p>
 </article>
 
-<article class="card emu" id="bannerlator">
+<article class="card emu" id="bannerlator" data-gpu="mali-v7 mali-v9 mali-v10">
 <h3><span translate="no">Bannerlator</span></h3>
 <p class="for">Jeux Windows. Lu dans la version 3.5.0.</p>
-<ul class="sets">
-<li><span class="set" translate="no">Mali (PanVK) mode</span><span class="val">Désactivé</span><span class="badge b-try">Pas encore testé</span>
-<p>Ce mode est fait pour le pilote PanVK d'un autre développeur. Avec le mien, il peut provoquer des scintillements ou des déchirures de l'image.</p></li>
-<li><span class="set" translate="no">BCn Emulation</span><span class="val" translate="no">none</span><span class="badge b-try">Pas encore testé</span>
-<p>Vérifiez ce réglage juste après avoir désactivé le mode, car l'application peut le changer de nouveau. Bannerlator avertit que la conversion des textures peut bloquer le téléphone.</p></li>
-<li><span class="set" translate="no">DXVK Version</span><span class="val">2.7.1 ou plus récent</span><span class="badge b-try">Pas encore testé</span></li>
-<li><span class="set" translate="no">VKD3D Version</span><span class="val">3.0 ou plus récent</span><span class="badge b-try">Pas encore testé</span>
-<p>Seulement pour les jeux DirectX 12.</p></li>
-</ul>
+<ul class="sets" data-gpu="mali-v7 mali-v9 mali-v10"><li data-gpu="mali-v7 mali-v9 mali-v10"><span class="set" translate="no">Mali (PanVK) mode</span><div class="v" data-gpu="mali-v7 mali-v9 mali-v10"><div class="val">Désactivé</div><div class="st" data-gpu="mali-v7 mali-v9 mali-v10"><div class="badge b-try">Pas encore testé</div></div></div><p>Ce mode est fait pour le pilote PanVK d'un autre développeur. Avec le mien, il peut provoquer des scintillements ou des déchirures de l'image.</p></li><li data-gpu="mali-v7 mali-v9 mali-v10"><span class="set" translate="no">BCn Emulation</span><div class="v" data-gpu="mali-v7 mali-v9 mali-v10"><div class="val" translate="no">none</div><div class="st" data-gpu="mali-v7 mali-v9 mali-v10"><div class="badge b-try">Pas encore testé</div></div></div><p>Vérifiez ce réglage juste après avoir désactivé le mode, car l'application peut le changer de nouveau. Bannerlator avertit que la conversion des textures peut bloquer le téléphone.</p></li><li data-gpu="mali-v7 mali-v9 mali-v10"><span class="set" translate="no">DXVK Version</span><div class="v" data-gpu="mali-v7 mali-v9 mali-v10"><div class="val">2.7.1 ou plus récent</div><div class="st" data-gpu="mali-v7 mali-v9 mali-v10"><div class="badge b-try">Pas encore testé</div></div></div></li></ul>
+<details class="more" data-gpu="mali-v7 mali-v9 mali-v10"><summary>Plus de réglages</summary><ul class="sets" data-gpu="mali-v7 mali-v9 mali-v10"><li data-gpu="mali-v7 mali-v9 mali-v10"><span class="set" translate="no">VKD3D Version</span><div class="v" data-gpu="mali-v7 mali-v9 mali-v10"><div class="val">3.0 ou plus récent</div><div class="st" data-gpu="mali-v7 mali-v9 mali-v10"><div class="badge b-try">Pas encore testé</div></div></div><p>Seulement pour les jeux DirectX 12.</p></li></ul></details>
+<p class="nochip">Pas encore de réglages pour cette puce.</p>
 </article>
 
-<article class="card emu" id="armsx2">
+<article class="card emu" id="armsx2" data-gpu="mali-v7 mali-v9 mali-v10">
 <h3><span translate="no">ARMSX2</span></h3>
 <p class="for">Jeux PlayStation 2.</p>
-<ul class="sets">
-<li><span class="set" translate="no">Graphics API</span><span class="val" translate="no">Vulkan</span><span class="badge b-ok">Vérifié par moi</span>
-<p>Ne laissez pas Auto. Auto peut choisir OpenGL, et PanVK n'est alors pas utilisé du tout.</p></li>
-<li><span class="set" translate="no">Force Framebuffer Fetch (MediaTek Mali)</span><span class="val">Activé, pour essayer</span><span class="badge b-try">Pas encore testé</span>
-<p>Seulement pour les téléphones MediaTek et le Mali-G57. Cela peut accélérer les jeux lents. Si des textures deviennent noires ou disparaissent, désactivez-le.</p></li>
-</ul>
+<ul class="sets" data-gpu="mali-v7 mali-v9 mali-v10"><li data-gpu="mali-v7 mali-v9 mali-v10"><span class="set" translate="no">Graphics API</span><div class="v" data-gpu="mali-v7 mali-v9 mali-v10"><div class="val" translate="no">Vulkan</div><div class="st" data-gpu="mali-v10"><div class="badge b-ok">Vérifié par moi</div><div class="by" translate="no">GameForce Ace (Mali-G610)</div></div><div class="st" data-gpu="mali-v7 mali-v9"><div class="badge b-try">Pas encore testé</div><div class="on">Autres puces</div></div></div><p>Ne laissez pas Auto. Auto peut choisir OpenGL, et PanVK n'est alors pas utilisé du tout.</p></li><li data-gpu="mali-v7 mali-v9 mali-v10"><span class="set" translate="no">Force Framebuffer Fetch (MediaTek Mali)</span><div class="v" data-gpu="mali-v7 mali-v9 mali-v10"><div class="val">Activé, pour essayer</div><div class="st" data-gpu="mali-v7 mali-v9 mali-v10"><div class="badge b-try">Pas encore testé</div></div></div><p>Seulement pour les téléphones MediaTek et le Mali-G57. Cela peut accélérer les jeux lents. Si des textures deviennent noires ou disparaissent, désactivez-le.</p></li></ul>
 <p class="proof">Auto a choisi OpenGL sur la GameForce Ace (Mali-G610) avec ARMSX2 2.9.1 le 2026-11-03.</p>
+<p class="nochip">Pas encore de réglages pour cette puce.</p>
 </article>
 
-<article class="card emu" id="armsx3">
+<article class="card emu" id="armsx3" data-gpu="mali-v7 mali-v9 mali-v10">
 <h3><span translate="no">ARMSX3</span></h3>
 <p class="for">Jeux PlayStation 3.</p>
-<ul class="sets">
-<li><span class="set" translate="no">VRAM Allocation Limit</span><span class="val">3072 ou 4096</span><span class="badge b-try">Pas encore testé</span>
-<p>Seulement si un jeu reste noir après son lancement. Cela a aidé dans God of War Collection sur un appareil à graphismes Adreno. Personne ne l'a essayé avec PanVK.</p></li>
-</ul>
+<ul class="sets" data-gpu="mali-v7 mali-v9 mali-v10"><li data-gpu="mali-v7 mali-v9 mali-v10"><span class="set" translate="no">VRAM Allocation Limit</span><div class="v" data-gpu="mali-v7 mali-v9 mali-v10"><div class="val">3072 ou 4096</div><div class="st" data-gpu="mali-v7 mali-v9 mali-v10"><div class="badge b-try">Pas encore testé</div></div></div><p>Seulement si un jeu reste noir après son lancement. Cela a aidé dans God of War Collection sur un appareil à graphismes Adreno. Personne ne l'a essayé avec PanVK.</p></li></ul>
+<p class="nochip">Pas encore de réglages pour cette puce.</p>
 </article>
 
-<article class="card emu" id="xendroid">
+<article class="card emu" id="xendroid" data-gpu="mali-v9 mali-v10">
 <h3><span translate="no">XenDroid, Xendroid Plus</span></h3>
 <p class="for">Jeux Xbox 360.</p>
-<ul class="sets">
-<li><span class="set" translate="no">Avoid geometry shaders</span><span class="val">Activé</span><span class="badge b-try">Pas encore testé</span>
-<p>Il est activé dès le départ. Laissez-le ainsi, car l'autre méthode donne plus de travail à une puce Mali.</p></li>
-<li><span class="set" translate="no">Vulkan shader objects (EXT)</span><span class="val">Désactivé</span><span class="badge b-try">Pas encore testé</span>
-<p>Seulement dans Xendroid Plus. PanVK n'a pas cette fonction.</p></li>
-</ul>
+<ul class="sets" data-gpu="mali-v9 mali-v10"><li data-gpu="mali-v9 mali-v10"><span class="set" translate="no">Avoid geometry shaders</span><div class="v" data-gpu="mali-v9 mali-v10"><div class="val">Activé</div><div class="st" data-gpu="mali-v9 mali-v10"><div class="badge b-try">Pas encore testé</div></div></div><p>Il est activé dès le départ. Laissez-le ainsi, car l'autre méthode donne plus de travail à une puce Mali.</p></li><li data-gpu="mali-v9 mali-v10"><span class="set" translate="no">Vulkan shader objects (EXT)</span><div class="v" data-gpu="mali-v9 mali-v10"><div class="val">Désactivé</div><div class="st" data-gpu="mali-v9 mali-v10"><div class="badge b-try">Pas encore testé</div></div></div><p>Seulement dans Xendroid Plus. PanVK n'a pas cette fonction.</p></li></ul>
 <p class="proof">Un joueur a fait tourner Far Cry Classic avec PanVK 1.1.8 sur un Mali-G77, là où le pilote d'origine du téléphone plantait : <a href="https://github.com/phforner0/Xendroid-Plus/issues/143" rel="noopener">retour du joueur</a>. Problème connu : sur la même puce, il manque des menus et du texte à un joueur avec PanVK 1.1.9 : <a href="https://github.com/phforner0/Xendroid-Plus/issues/168" rel="noopener">retour du joueur</a>.</p>
+<p class="nochip">Pas encore de réglages pour cette puce.</p>
 </article>
 
-<article class="card emu" id="kiwi360">
+<article class="card emu" id="kiwi360" data-gpu="mali-v9 mali-v10">
 <h3><span translate="no">Kiwi360</span></h3>
 <p class="for">Jeux Xbox 360.</p>
 <p class="none">Ajoutez le pilote et laissez le reste tel quel. Je ne connais aucun réglage qui aide PanVK ici.</p>
+<p class="nochip">Pas encore de réglages pour cette puce.</p>
 </article>
 
-<article class="card emu" id="hakux">
+<article class="card emu" id="hakux" data-gpu="mali-v9 mali-v10">
 <h3><span translate="no">hakuX</span></h3>
 <p class="for">Jeux de la première Xbox.</p>
-<ul class="sets">
-<li><span class="set" translate="no">GPU driver</span><span class="val">Ajoutez un pilote, puis choisissez le fichier ZIP de PanVK</span><span class="badge b-try">Pas encore testé</span>
-<p>Le changement s'applique au prochain lancement d'un jeu. Laissez le reste tel quel.</p></li>
-</ul>
+<ul class="sets" data-gpu="mali-v9 mali-v10"><li data-gpu="mali-v9 mali-v10"><span class="set" translate="no">GPU driver</span><div class="v" data-gpu="mali-v9 mali-v10"><div class="val">Ajoutez un pilote, puis choisissez le fichier ZIP de PanVK</div><div class="st" data-gpu="mali-v9 mali-v10"><div class="badge b-try">Pas encore testé</div></div></div><p>Le changement s'applique au prochain lancement d'un jeu. Laissez le reste tel quel.</p></li></ul>
+<p class="nochip">Pas encore de réglages pour cette puce.</p>
 </article>
 
-<article class="card emu" id="eden">
+<article class="card emu" id="eden" data-gpu="mali-v9 mali-v10">
 <h3><span translate="no">Eden</span></h3>
 <p class="for">Jeux Switch. Noms lus dans le code source public de l'application.</p>
-<ul class="sets">
-<li><span class="set" translate="no">GPU driver manager</span><span class="val">Installez le fichier ZIP de PanVK, puis choisissez-le</span><span class="badge b-part">Signalé par des joueurs</span>
-<p>Deux joueurs l'utilisent, sur un Mali-G615 et sur un Immortalis-G925. Tous deux ont encore des problèmes dans certains jeux.</p></li>
-<li><span class="set" translate="no">GPU Mode</span><span class="val">Fast. Accurate s'il manque des effets</span><span class="badge b-try">Pas encore testé</span>
-<p>Selon l'application, Fast suffit pour la plupart des jeux.</p></li>
-<li><span class="set" translate="no">GPU Fence Behavior</span><span class="val">Default. Balanced si des objets clignotent</span><span class="badge b-try">Pas encore testé</span>
-<p>Selon l'application, Balanced peut corriger certains jeux.</p></li>
-<li><span class="set" translate="no">Disk shader cache</span><span class="val">Activé</span><span class="badge b-try">Pas encore testé</span>
-<p>L'application garde les shaders déjà préparés, les jeux saccadent donc moins.</p></li>
-<li><span class="set" translate="no">Use asynchronous shaders</span><span class="val">Désactivé. Activé si un jeu saccade beaucoup</span><span class="badge b-try">Pas encore testé</span>
-<p>Cela peut réduire les saccades, mais l'application prévient d'erreurs d'image.</p></li>
-</ul>
+<ul class="sets" data-gpu="mali-v9 mali-v10"><li data-gpu="mali-v9 mali-v10"><span class="set" translate="no">GPU driver manager</span><div class="v" data-gpu="mali-v9 mali-v10"><div class="val">Installez le fichier ZIP de PanVK, puis choisissez-le</div><div class="st" data-gpu="mali-v10"><div class="badge b-part">Signalé par des joueurs</div><div class="on" translate="no">Mali-G310, G610, G615, G710, G715, G720+</div></div><div class="st" data-gpu="mali-v9"><div class="badge b-try">Pas encore testé</div><div class="on">Autres puces</div></div></div><p>Deux joueurs l'utilisent, sur un Mali-G615 et sur un Immortalis-G925. Tous deux ont encore des problèmes dans certains jeux.</p></li><li data-gpu="mali-v9 mali-v10"><span class="set" translate="no">GPU Mode</span><div class="v" data-gpu="mali-v9 mali-v10"><div class="val">Fast. Accurate s'il manque des effets</div><div class="st" data-gpu="mali-v9 mali-v10"><div class="badge b-try">Pas encore testé</div></div></div><p>Selon l'application, Fast suffit pour la plupart des jeux.</p></li><li data-gpu="mali-v9 mali-v10"><span class="set" translate="no">Disk shader cache</span><div class="v" data-gpu="mali-v9 mali-v10"><div class="val">Activé</div><div class="st" data-gpu="mali-v9 mali-v10"><div class="badge b-try">Pas encore testé</div></div></div><p>L'application garde les shaders déjà préparés, les jeux saccadent donc moins.</p></li></ul>
+<details class="more" data-gpu="mali-v9 mali-v10"><summary>Plus de réglages</summary><ul class="sets" data-gpu="mali-v9 mali-v10"><li data-gpu="mali-v9 mali-v10"><span class="set" translate="no">GPU Fence Behavior</span><div class="v" data-gpu="mali-v9 mali-v10"><div class="val">Default. Balanced si des objets clignotent</div><div class="st" data-gpu="mali-v9 mali-v10"><div class="badge b-try">Pas encore testé</div></div></div><p>Selon l'application, Balanced peut corriger certains jeux.</p></li><li data-gpu="mali-v9 mali-v10"><span class="set" translate="no">Use asynchronous shaders</span><div class="v" data-gpu="mali-v9 mali-v10"><div class="val">Désactivé. Activé si un jeu saccade beaucoup</div><div class="st" data-gpu="mali-v9 mali-v10"><div class="badge b-try">Pas encore testé</div></div></div><p>Cela peut réduire les saccades, mais l'application prévient d'erreurs d'image.</p></li></ul></details>
 <p class="proof">Je n'ai pas testé Eden avec PanVK moi-même.</p>
+<p class="nochip">Pas encore de réglages pour cette puce.</p>
 </article>
 
-<article class="card emu" id="peanuts-native">
+<article class="card emu" id="peanuts-native" data-gpu="mali-v9 mali-v10">
 <h3><span translate="no">Peanuts Native</span></h3>
 <p class="for">Jeux Switch. Lu dans la version 0.2.3.</p>
-<ul class="sets">
-<li><span class="set" translate="no">GPU driver</span><span class="val">Ajoutez le fichier ZIP de PanVK, touchez Install, puis choisissez-le</span><span class="badge b-ok">Vérifié par moi</span>
-<p>Il vous le faut. Avec le pilote d'origine de mon Pixel 7, l'application indiquait que rien n'est affiché.</p></li>
-<li><span class="set" translate="no">Resolution scale</span><span class="val" translate="no">1x</span><span class="badge b-ok">Vérifié par moi</span>
-<p>À 0.5x, l'image d'un jeu est devenue blanche et bleue. À 1x, elle était correcte.</p></li>
-<li><span class="set" translate="no">Learn shaders while playing</span><span class="val">Activé</span><span class="badge b-try">Pas encore testé</span>
-<p>Il est activé dès le départ. Laissez-le ainsi : les jeux saccaderont moins au prochain lancement.</p></li>
-</ul>
+<ul class="sets" data-gpu="mali-v9 mali-v10"><li data-gpu="mali-v9 mali-v10"><span class="set" translate="no">GPU driver</span><div class="v" data-gpu="mali-v9 mali-v10"><div class="val">Ajoutez le fichier ZIP de PanVK, touchez Install, puis choisissez-le</div><div class="st" data-gpu="mali-v10"><div class="badge b-ok">Vérifié par moi</div><div class="by" translate="no">Google Pixel 7 (Mali-G710)</div></div><div class="st" data-gpu="mali-v9"><div class="badge b-try">Pas encore testé</div><div class="on">Autres puces</div></div></div><p>Il vous le faut. Avec le pilote d'origine de mon Pixel 7, l'application indiquait que rien n'est affiché.</p></li><li data-gpu="mali-v9 mali-v10"><span class="set" translate="no">Resolution scale</span><div class="v" data-gpu="mali-v9 mali-v10"><div class="val" translate="no">1x</div><div class="st" data-gpu="mali-v9"><div class="badge b-ok">Vérifié par moi</div><div class="by" translate="no">Retroid Pocket 4 Pro (Mali-G77)</div></div><div class="st" data-gpu="mali-v10"><div class="badge b-try">Pas encore testé</div><div class="on">Autres puces</div></div></div><p>À 0.5x, l'image d'un jeu est devenue blanche et bleue. À 1x, elle était correcte.</p></li><li data-gpu="mali-v9 mali-v10"><span class="set" translate="no">Learn shaders while playing</span><div class="v" data-gpu="mali-v9 mali-v10"><div class="val">Activé</div><div class="st" data-gpu="mali-v9 mali-v10"><div class="badge b-try">Pas encore testé</div></div></div><p>Il est activé dès le départ. Laissez-le ainsi : les jeux saccaderont moins au prochain lancement.</p></li></ul>
 <p class="proof">Le pilote a été vérifié sur le Google Pixel 7 (Mali-G710) avec Peanuts Native 0.1.8 le 2026-12-03, la résolution sur la Retroid Pocket 4 Pro (Mali-G77) avec PanVK 2.1.0 bêta 11 le 2026-12-21. Les versions plus récentes de PanVK ne sont pas encore testées ici.</p>
+<p class="nochip">Pas encore de réglages pour cette puce.</p>
 </article>
 
-<article class="card emu" id="swap2-native">
+<article class="card emu" id="swap2-native" data-gpu="mali-v9 mali-v10">
 <h3><span translate="no">Swap2-Native</span></h3>
 <p class="for">Jeux Switch 2. Lu dans la version 0.2.7 bêta.</p>
-<ul class="sets">
-<li><span class="set" translate="no">GPU driver</span><span class="val">Installez le fichier ZIP de PanVK, puis choisissez-le</span><span class="badge b-part">Signalé par des joueurs</span></li>
-<li><span class="set" translate="no">Upscaler</span><span class="val" translate="no">FSR 1</span><span class="badge b-part">Signalé par des joueurs</span>
-<p>Avec d'autres modes de mise à l'échelle, ce joueur avait une image fausse.</p></li>
-<li><span class="set" translate="no">Game resolution</span><span class="val" translate="no">540p</span><span class="badge b-part">Signalé par des joueurs</span>
-<p>En 720p, l'image restait noire chez ce joueur.</p></li>
-<li><span class="set" translate="no">RAM saver (uses storage)</span><span class="val">Activé, si l'application se ferme toute seule</span><span class="badge b-try">Pas encore testé</span>
-<p>Il faut de l'espace libre, et beaucoup de données y sont écrites.</p></li>
-<li><span class="set" translate="no">Texture detail</span><span class="val">Softer, si l'application se ferme toute seule</span><span class="badge b-try">Pas encore testé</span>
-<p>Cela économise de la mémoire. Les grandes textures sont un peu plus douces.</p></li>
-<li><span class="set" translate="no">GPU memory sharing</span><span class="val">L'autre choix, si l'application se ferme au chargement d'une scène</span><span class="badge b-try">Pas encore testé</span></li>
-</ul>
+<ul class="sets" data-gpu="mali-v9 mali-v10"><li data-gpu="mali-v9 mali-v10"><span class="set" translate="no">GPU driver</span><div class="v" data-gpu="mali-v9 mali-v10"><div class="val">Installez le fichier ZIP de PanVK, puis choisissez-le</div><div class="st" data-gpu="mali-v10"><div class="badge b-part">Signalé par des joueurs</div><div class="on" translate="no">Mali-G310, G610, G615, G710, G715, G720+</div></div><div class="st" data-gpu="mali-v9"><div class="badge b-try">Pas encore testé</div><div class="on">Autres puces</div></div></div></li><li data-gpu="mali-v9 mali-v10"><span class="set" translate="no">Upscaler</span><div class="v" data-gpu="mali-v9 mali-v10"><div class="val" translate="no">FSR 1</div><div class="st" data-gpu="mali-v10"><div class="badge b-part">Signalé par des joueurs</div><div class="on" translate="no">Mali-G310, G610, G615, G710, G715, G720+</div></div><div class="st" data-gpu="mali-v9"><div class="badge b-try">Pas encore testé</div><div class="on">Autres puces</div></div></div><p>Avec d'autres modes de mise à l'échelle, ce joueur avait une image fausse.</p></li><li data-gpu="mali-v9 mali-v10"><span class="set" translate="no">Game resolution</span><div class="v" data-gpu="mali-v9 mali-v10"><div class="val" translate="no">540p</div><div class="st" data-gpu="mali-v10"><div class="badge b-part">Signalé par des joueurs</div><div class="on" translate="no">Mali-G310, G610, G615, G710, G715, G720+</div></div><div class="st" data-gpu="mali-v9"><div class="badge b-try">Pas encore testé</div><div class="on">Autres puces</div></div></div><p>En 720p, l'image restait noire chez ce joueur.</p></li></ul>
+<details class="more" data-gpu="mali-v9 mali-v10"><summary>Plus de réglages</summary><ul class="sets" data-gpu="mali-v9 mali-v10"><li data-gpu="mali-v9 mali-v10"><span class="set" translate="no">RAM saver (uses storage)</span><div class="v" data-gpu="mali-v9 mali-v10"><div class="val">Activé, si l'application se ferme toute seule</div><div class="st" data-gpu="mali-v9 mali-v10"><div class="badge b-try">Pas encore testé</div></div></div><p>Il faut de l'espace libre, et beaucoup de données y sont écrites.</p></li><li data-gpu="mali-v9 mali-v10"><span class="set" translate="no">Texture detail</span><div class="v" data-gpu="mali-v9 mali-v10"><div class="val">Softer, si l'application se ferme toute seule</div><div class="st" data-gpu="mali-v9 mali-v10"><div class="badge b-try">Pas encore testé</div></div></div><p>Cela économise de la mémoire. Les grandes textures sont un peu plus douces.</p></li><li data-gpu="mali-v9 mali-v10"><span class="set" translate="no">GPU memory sharing</span><div class="v" data-gpu="mali-v9 mali-v10"><div class="val">L'autre choix, si l'application se ferme au chargement d'une scène</div><div class="st" data-gpu="mali-v9 mali-v10"><div class="badge b-try">Pas encore testé</div></div></div></li></ul></details>
 <p class="proof">Les trois retours viennent d'un seul joueur sur Discord, avec un seul jeu, sur un POCO X7 Pro (Mali-G720) avec Swap2-Native 0.2.7 et PanVK 2.1.0 bêta 16. Les versions plus récentes de PanVK ne sont pas encore testées ici.</p>
+<p class="nochip">Pas encore de réglages pour cette puce.</p>
 </article>
+<!-- /settings:apps -->
 
 <h2 id="trouble">Si l'image a un problème</h2>
 <div class="try">

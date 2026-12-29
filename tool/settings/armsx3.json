@@ -1,0 +1,37 @@
+{
+  "id": "armsx3",
+  "order": 50,
+  "name": "ARMSX3",
+  "intro": "PlayStation 3 games.",
+  "tiers": [
+    "mali-v7",
+    "mali-v9",
+    "mali-v10"
+  ],
+  "tests": [],
+  "settings": [
+    {
+      "group": "",
+      "name": "VRAM Allocation Limit",
+      "path": "",
+      "default": "",
+      "main": true,
+      "values": [
+        {
+          "do": "3072 or 4096",
+          "tiers": [
+            "mali-v7",
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "Only if a game stays black after it starts. It helped in God of War Collection on a device with Adreno graphics. Nobody has tried it with PanVK.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    }
+  ],
+  "notes": []
+}

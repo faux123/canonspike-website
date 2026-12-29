@@ -1,0 +1,103 @@
+{
+  "id": "bannerlator",
+  "order": 30,
+  "name": "Bannerlator",
+  "intro": "Windows games. Read in version 3.5.0.",
+  "tiers": [
+    "mali-v7",
+    "mali-v9",
+    "mali-v10"
+  ],
+  "tests": [],
+  "settings": [
+    {
+      "group": "",
+      "name": "Mali (PanVK) mode",
+      "path": "",
+      "default": "",
+      "main": true,
+      "values": [
+        {
+          "do": "Off",
+          "tiers": [
+            "mali-v7",
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "This mode is made for another developer's PanVK driver. With mine it can cause flicker or tearing.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
+    {
+      "group": "",
+      "name": "BCn Emulation",
+      "path": "",
+      "default": "",
+      "main": true,
+      "values": [
+        {
+          "value": "none",
+          "tiers": [
+            "mali-v7",
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "Check this right after you turn the mode off, because the app may switch it back. Bannerlator warns that converting textures can freeze the phone.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
+    {
+      "group": "",
+      "name": "DXVK Version",
+      "path": "",
+      "default": "",
+      "main": true,
+      "values": [
+        {
+          "do": "2.7.1 or newer",
+          "tiers": [
+            "mali-v7",
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
+    {
+      "group": "",
+      "name": "VKD3D Version",
+      "path": "",
+      "default": "",
+      "main": false,
+      "values": [
+        {
+          "do": "3.0 or newer",
+          "tiers": [
+            "mali-v7",
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "Only for DirectX 12 games.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    }
+  ],
+  "notes": []
+}

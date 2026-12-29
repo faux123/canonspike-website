@@ -1,0 +1,103 @@
+{
+  "id": "peanuts-native",
+  "order": 100,
+  "name": "Peanuts Native",
+  "intro": "Switch games. Read in version 0.2.3.",
+  "tiers": [
+    "mali-v9",
+    "mali-v10"
+  ],
+  "tests": [
+    {
+      "id": "t1",
+      "tier": "mali-v10",
+      "device": "Google Pixel 7",
+      "gpu": "Mali-G710",
+      "what": "driver",
+      "legacy": true
+    },
+    {
+      "id": "t2",
+      "tier": "mali-v9",
+      "device": "Retroid Pocket 4 Pro",
+      "gpu": "Mali-G77",
+      "what": "resolution scale",
+      "legacy": true
+    }
+  ],
+  "settings": [
+    {
+      "group": "",
+      "name": "GPU driver",
+      "path": "",
+      "default": "",
+      "main": true,
+      "values": [
+        {
+          "do": "Add the PanVK ZIP file, tap Install, then choose it",
+          "tiers": [
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": [
+            "t1"
+          ]
+        }
+      ],
+      "why": "You need it. With my Pixel 7's own driver, the app said that nothing is drawn.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
+    {
+      "group": "",
+      "name": "Resolution scale",
+      "path": "",
+      "default": "",
+      "main": true,
+      "values": [
+        {
+          "value": "1x",
+          "tiers": [
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": [
+            "t2"
+          ]
+        }
+      ],
+      "why": "At 0.5x, the picture of one game turned white and blue. At 1x it was right.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
+    {
+      "group": "",
+      "name": "Learn shaders while playing",
+      "path": "",
+      "default": "",
+      "main": true,
+      "values": [
+        {
+          "do": "On",
+          "tiers": [
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "It is on from the start. Leave it on, so games stutter less the next time you start them.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    }
+  ],
+  "notes": [
+    {
+      "kind": "proof",
+      "html": "The driver was checked on the Google Pixel 7 (Mali-G710) with Peanuts Native 0.1.8 on 2026-12-03, the resolution on the Retroid Pocket 4 Pro (Mali-G77) with PanVK 2.1.0 beta 11 on 2026-12-21. Newer versions of PanVK are not tested here yet."
+    }
+  ]
+}

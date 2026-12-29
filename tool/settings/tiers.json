@@ -1,0 +1,8 @@
+[
+  {"id": "mali-v7", "label": "Mali-G31, G51, G52, G76", "driver": "panvk", "lab": ["Anbernic RG DS (Mali-G52)"]},
+  {"id": "mali-v9", "label": "Mali-G57, G68, G77, G78", "driver": "panvk", "lab": ["Anbernic RG556 (Mali-G57)", "Retroid Pocket 4 Pro (Mali-G77)"]},
+  {"id": "mali-v10", "label": "Mali-G310, G610, G615, G710, G715, G720+", "driver": "panvk", "lab": ["GameForce Ace (Mali-G610)", "Google Pixel 7 (Mali-G710)", "Anbernic RG557 (Mali-G615)", "POCO X7 Pro (Mali-G720)"]},
+  {"id": "adreno-6", "label": "Adreno 6xx", "driver": "turnip", "lab": ["Samsung Galaxy S20+ 5G (Adreno 650)"]},
+  {"id": "adreno-7", "label": "Adreno 7xx", "driver": "turnip", "lab": ["Retroid Pocket Duo (Adreno 722)"]},
+  {"id": "adreno-8", "label": "Adreno 8xx", "driver": "turnip", "lab": ["AYN Odin 3 (Adreno 830)"]}
+]

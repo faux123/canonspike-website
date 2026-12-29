@@ -1,0 +1,35 @@
+{
+  "id": "hakux",
+  "order": 80,
+  "name": "hakuX",
+  "intro": "Games for the first Xbox.",
+  "tiers": [
+    "mali-v9",
+    "mali-v10"
+  ],
+  "tests": [],
+  "settings": [
+    {
+      "group": "",
+      "name": "GPU driver",
+      "path": "",
+      "default": "",
+      "main": true,
+      "values": [
+        {
+          "do": "Add a driver, then choose the PanVK ZIP file",
+          "tiers": [
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "It takes effect the next time you start a game. Leave the rest as it is.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    }
+  ],
+  "notes": []
+}

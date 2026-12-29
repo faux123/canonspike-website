@@ -1,0 +1,129 @@
+{
+  "id": "gamenative",
+  "order": 10,
+  "name": "GameNative",
+  "intro": "Windows games. Use version 1.4.3 or newer.",
+  "tiers": [
+    "mali-v7",
+    "mali-v9",
+    "mali-v10"
+  ],
+  "tests": [
+    {
+      "id": "t1",
+      "tier": "mali-v10",
+      "device": "Anbernic RG557",
+      "gpu": "Mali-G615",
+      "what": "test programs",
+      "legacy": true
+    }
+  ],
+  "settings": [
+    {
+      "group": "",
+      "name": "Driver Manager",
+      "path": "",
+      "default": "",
+      "main": true,
+      "values": [
+        {
+          "do": "Import the PanVK ZIP file, then choose it in the game's settings",
+          "tiers": [
+            "mali-v7",
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": [
+            "t1"
+          ]
+        }
+      ],
+      "why": "",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
+    {
+      "group": "",
+      "name": "DXVK Version",
+      "path": "",
+      "default": "",
+      "main": true,
+      "values": [
+        {
+          "value": "3.2.1",
+          "tiers": [
+            "mali-v7",
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": [
+            "t1"
+          ]
+        }
+      ],
+      "why": "For DirectX 8 to 11 games.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
+    {
+      "group": "",
+      "name": "VKD3D Version",
+      "path": "",
+      "default": "",
+      "main": true,
+      "values": [
+        {
+          "value": "3.2",
+          "tiers": [
+            "mali-v7",
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": [
+            "t1"
+          ]
+        }
+      ],
+      "why": "For DirectX 12 games.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
+    {
+      "group": "",
+      "name": "BCn Emulation",
+      "path": "",
+      "default": "",
+      "main": false,
+      "values": [
+        {
+          "value": "auto",
+          "tiers": [
+            "mali-v7",
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": [
+            "t1"
+          ]
+        }
+      ],
+      "why": "PanVK reads these compressed textures by itself, so nothing has to be converted.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    }
+  ],
+  "notes": [
+    {
+      "kind": "proof",
+      "html": "Checked on the Anbernic RG557 (Mali-G615) with test programs, GameNative 1.4.3 prerelease, and a PanVK test build from 2026-12-26. Real games and other Mali chips are not tested yet."
+    },
+    {
+      "kind": "tip",
+      "html": "Did you set up a game with an older GameNative? It keeps its old versions. Open its settings and choose the two versions above."
+    }
+  ]
+}

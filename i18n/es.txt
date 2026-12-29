@@ -121,15 +121,18 @@ Para Android y iPhone
 <span class="soonbadge"><img src="/drivers/img/google-play.webp" width="161" height="48" alt="Próximamente en Google Play: Face Trend" loading="lazy"><span>Próximamente</span></span><span class="soonbadge"><img src="/drivers/img/app-store.svg" width="144" height="48" alt="Próximamente en App Store: Face Trend" loading="lazy"><span>Próximamente</span></span>
 Drivers de faux123 (Paul Reioux). Los resultados por dispositivo vienen de <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>, a fecha de 2026-10-15.
 <a href="/">canonspike.com</a>
-Ajustes de PanVK: qué elegir en cada emulador
-Qué ajustes elegir en GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, Eden, Peanuts Native, Swap2-Native, la familia XenDroid y hakuX cuando usas el driver PanVK para Mali. En cada uno se indica quién lo ha comprobado.
+Ajustes del driver: qué elegir en cada emulador
+Qué ajustes elegir en GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, Eden, Peanuts Native, Swap2-Native, la familia XenDroid y hakuX cuando usas el driver PanVK o Turnip. En cada uno se indica quién lo ha comprobado.
 <a class="skip" href="#main">Saltar al contenido</a>
 Emuladores
 Problemas
-PanVK, <span class="grad">bien configurado</span>
-Los pocos ajustes que importan cuando usas el driver PanVK para Mali en un emulador. Cada línea dice quién lo ha comprobado.
+Tu driver, <span class="grad">bien configurado</span>
+Los pocos ajustes que importan cuando usas el driver PanVK o Turnip en un emulador. Cada línea dice quién lo ha comprobado.
+¿Qué chip gráfico tienes?
+<span>Todos los chips</span>
+¿No lo sabes? En la <a href="/drivers/">página de drivers</a> aparecen muchos dispositivos con su chip.
 Empieza aquí
-<b>Añade el driver.</b> Consigue el archivo ZIP en la <a href="/drivers/#panvk">descarga de PanVK</a> y elígelo en tu emulador. No lo descomprimas.
+<b>Añade el driver.</b> Consigue el archivo ZIP en la <a href="/drivers/">página de drivers</a> y elígelo en tu emulador. No lo descomprimas.
 <b>Cambia solo lo que dice la lista de tu emulador.</b> Deja todo lo demás como está.
 <b>Prueba tu juego.</b> Si algo se ve mal, cambia una sola cosa cada vez, así sabrás qué ha ayudado.
 Elige tu emulador
@@ -139,51 +142,57 @@ Lo he probado en un dispositivo mío. Se indican el dispositivo y las versiones.
 Me lo contó un jugador. Yo no lo he comprobado.
 Debería ayudar, por cómo funciona la app. Nadie lo ha confirmado.
 Juegos de Windows. Usa la versión 1.4.3 o posterior.
-<span class="val">Importa el archivo ZIP de PanVK y luego elígelo en los ajustes del juego</span><span class="badge b-ok">Comprobado por mí</span>
+Importa el archivo ZIP de PanVK y luego elígelo en los ajustes del juego
+Comprobado por mí
+Sin probar aún
+Otros chips
 Para juegos con DirectX 8 a 11.
 Para juegos con DirectX 12.
+Más ajustes
 PanVK lee por sí mismo estas texturas comprimidas, así que no hay que convertir nada.
 Comprobado en la Anbernic RG557 (Mali-G615) con programas de prueba, la versión preliminar de GameNative 1.4.3 y una compilación de prueba de PanVK del 2026-12-26. Los juegos reales y otros chips Mali aún no se han probado.
 ¿Configuraste un juego con un GameNative anterior? Conserva sus versiones antiguas. Abre sus ajustes y elige las dos versiones de arriba.
+Todavía no hay ajustes para este chip.
 Juegos de Windows. Para la versión 11.
-<span class="val">2.7.1 o posterior</span><span class="badge b-try">Sin probar aún</span>
+2.7.1 o posterior
 Winlator puede elegir la antigua 1.10.3 porque se fija en el driver propio de tu móvil, no en PanVK.
-<span class="val">3.0 o posterior</span><span class="badge b-try">Sin probar aún</span>
+3.0 o posterior
 Solo para juegos con DirectX 12.
 Juegos de Windows. Leído en la versión 3.5.0.
-<span class="val">Desactivado</span><span class="badge b-try">Sin probar aún</span>
+Desactivado
 Este modo está hecho para el driver PanVK de otro desarrollador. Con el mío puede causar parpadeos o cortes en la imagen.
 Compruébalo justo después de desactivar el modo, porque la app puede volver a cambiarlo. Bannerlator avisa de que convertir texturas puede bloquear el móvil.
 Juegos de PlayStation 2.
 No lo dejes en Auto. Auto puede elegir OpenGL, y entonces PanVK no se usa en absoluto.
-<span class="val">Activado, como prueba</span><span class="badge b-try">Sin probar aún</span>
+Activado, como prueba
 Solo para móviles MediaTek y el Mali-G57. Puede acelerar los juegos lentos. Si las texturas se ven negras o desaparecen, vuelve a desactivarlo.
 Auto eligió OpenGL en la GameForce Ace (Mali-G610) con ARMSX2 2.9.1 el 2026-11-03.
 Juegos de PlayStation 3.
-<span class="val">3072 o 4096</span><span class="badge b-try">Sin probar aún</span>
+3072 o 4096
 Solo si un juego se queda en negro después de arrancar. Ayudó en God of War Collection en un dispositivo con gráficos Adreno. Nadie lo ha probado con PanVK.
 Juegos de Xbox 360.
-<span class="val">Activado</span><span class="badge b-try">Sin probar aún</span>
+Activado
 Viene activado desde el principio. Déjalo así, porque la otra forma da más trabajo a un chip Mali.
 Solo en Xendroid Plus. PanVK no tiene esta función.
 Un jugador consiguió que Far Cry Classic funcionara con PanVK 1.1.8 en un Mali-G77, donde el driver propio del móvil se cerraba: <a href="https://github.com/phforner0/Xendroid-Plus/issues/143" rel="noopener">informe del jugador</a>. Problema conocido: a un jugador le faltan menús y texto con PanVK 1.1.9 en el mismo chip: <a href="https://github.com/phforner0/Xendroid-Plus/issues/168" rel="noopener">informe del jugador</a>.
 Añade el driver y deja el resto como está. No conozco ningún ajuste que ayude a PanVK aquí.
 Juegos de la primera Xbox.
-<span class="val">Añade un driver y luego elige el archivo ZIP de PanVK</span><span class="badge b-try">Sin probar aún</span>
+Añade un driver y luego elige el archivo ZIP de PanVK
 Se aplica la próxima vez que inicies un juego. Deja el resto como está.
 Juegos de Switch. Nombres leídos en el código público de la app.
-<span class="val">Instala el archivo ZIP de PanVK y luego elígelo</span><span class="badge b-part">Lo dicen jugadores</span>
+Instala el archivo ZIP de PanVK y luego elígelo
+Lo dicen jugadores
 Dos jugadores lo usan, en un Mali-G615 y en un Immortalis-G925. Ambos todavía tienen problemas en algunos juegos.
-<span class="val">Fast. Accurate si faltan efectos</span><span class="badge b-try">Sin probar aún</span>
+Fast. Accurate si faltan efectos
 Según la app, Fast basta para la mayoría de los juegos.
-<span class="val">Default. Balanced si hay objetos que parpadean</span><span class="badge b-try">Sin probar aún</span>
-Según la app, Balanced puede arreglar algunos juegos.
 La app guarda los shaders ya preparados, así los juegos dan menos tirones.
-<span class="val">Desactivado. Activado si un juego da muchos tirones</span><span class="badge b-try">Sin probar aún</span>
+Default. Balanced si hay objetos que parpadean
+Según la app, Balanced puede arreglar algunos juegos.
+Desactivado. Activado si un juego da muchos tirones
 Puede reducir los tirones, pero la app avisa de errores en la imagen.
 Yo no he probado Eden con PanVK.
 Juegos de Switch. Leído en la versión 0.2.3.
-<span class="val">Añade el archivo ZIP de PanVK, toca Install y luego elígelo</span><span class="badge b-ok">Comprobado por mí</span>
+Añade el archivo ZIP de PanVK, toca Install y luego elígelo
 Lo necesitas. Con el driver propio de mi Pixel 7, la app avisó de que no se dibuja nada.
 Con 0.5x, la imagen de un juego se volvió blanca y azul. Con 1x se veía bien.
 Viene activado desde el principio. Déjalo así, y los juegos darán menos tirones la próxima vez que los abras.
@@ -191,11 +200,11 @@ El driver se comprobó en el Google Pixel 7 (Mali-G710) con Peanuts Native 0.1.8
 Juegos de Switch 2. Leído en la versión 0.2.7 beta.
 Con otros escaladores, este jugador veía mal la imagen.
 A 720p, a este jugador la imagen se le quedaba en negro.
-<span class="val">Activado, si la app se cierra sola</span><span class="badge b-try">Sin probar aún</span>
+Activado, si la app se cierra sola
 Necesita espacio libre y escribe mucho en el almacenamiento.
-<span class="val">Softer, si la app se cierra sola</span><span class="badge b-try">Sin probar aún</span>
+Softer, si la app se cierra sola
 Ahorra memoria. Las texturas grandes se ven un poco más suaves.
-<span class="val">La otra opción, si la app se cierra al cargar una escena</span><span class="badge b-try">Sin probar aún</span>
+La otra opción, si la app se cierra al cargar una escena
 Los tres avisos son de un solo jugador en Discord, con un solo juego, en un POCO X7 Pro (Mali-G720) con Swap2-Native 0.2.7 y PanVK 2.1.0 beta 16. Las versiones más nuevas de PanVK aún no se han probado aquí.
 Si algo se ve mal
 Pantalla negra
