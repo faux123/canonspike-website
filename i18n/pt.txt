@@ -52,18 +52,18 @@ O DroidDeck roda o cliente Steam para Linux no Android e precisa de dois drivers
 <a class="btn" href="https://github.com/faux123/turnip-faux123-droiddeck/releases" rel="noopener">Baixar para DroidDeck</a><span class="ver" hidden>Última versão pública
 PanVK · Mali
 PanVK para Mali
-Para aparelhos Arm Mali. Feito em sete aparelhos que eu tenho: o Google Pixel 7 (Mali-G710), o GameForce Ace (Mali-G610), o Retroid Pocket 4 Pro (Mali-G77), o Anbernic RG556 (Mali-G57), o Anbernic RG557 (Mali-G615), o Anbernic RG DS (Mali-G52) e o POCO X7 Pro (Mali-G720).
+Para aparelhos Arm Mali. Feito em sete aparelhos que eu tenho: o POCO X7 Pro (Mali-G720), o Google Pixel 7 (Mali-G710), o GameForce Ace (Mali-G610), o Retroid Pocket 4 Pro (Mali-G77), o Anbernic RG556 (Mali-G57), o Anbernic RG557 (Mali-G615) e o Anbernic RG DS (Mali-G52).
 <a class="btn" href="https://github.com/faux123/panvk-faux123-driver-ace/releases" rel="noopener">Baixar</a><span class="ver" hidden>Última versão pública
-Um só arquivo para cada chip Mali que ele conhece. Ele detecta o chip em que roda e liga só as correções de que esse chip precisa, e eu testo cada versão nos meus sete aparelhos. Jogadores também já o rodaram em chips que eu não tenho, como o Mali-G715 do Pixel 8a e do Pixel 9. Um chip igual é um bom sinal, não uma promessa. Os resultados de jogadores abaixo vêm dos downloads por chip de antes da v1.0.0.
+Um só arquivo para cada chip Mali que ele conhece. Ele detecta o chip em que roda e liga só as correções de que esse chip precisa, e eu testo cada versão nos meus sete aparelhos. Jogadores também já o rodaram em chips que eu não tenho, como o Mali-G715 do Pixel 8a e do Pixel 9 Um chip igual é um bom sinal, não uma promessa. Os resultados de jogadores abaixo vêm dos downloads por chip de antes da v1.0.0.
 <span class="badge b-home">Desenvolvido em</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1060">Resultado do teste</a></span>
 <span class="badge b-home">Desenvolvido em</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1059">Resultado do teste</a></span>
 <span class="badge b-home">Desenvolvido em</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1061">Resultado do teste</a></span>
 <span class="badge b-home">Desenvolvido em</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1062">Resultado do teste</a></span>
 <span class="badge b-home">Desenvolvido em</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/2425">Resultado do teste</a></span>
 <span class="badge b-home">Desenvolvido em</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/2691">Teste de velocidade</a></span>
+<span class="badge b-home">Desenvolvido em</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/4322">Teste de velocidade</a></span>
 <span class="badge b-ok">Funciona</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/744">Resultado do teste</a></span>
 <span class="badge b-ok">Funciona</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/560">Resultado do teste</a></span>
-<span class="badge b-ok">Funciona</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/227">Resultado do teste</a></span>
 <span class="badge b-ok">Funciona</span><span class="src"><a href="https://github.com/faux123/panvk-faux123-driver-rg556/issues/1" rel="noopener">Relato de um jogador</a></span>
 Jogou Friday Night Funkin' e um mod exigente pelo Winlator, sem root.
 <span class="badge b-part">Funciona em parte</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/542">Resultado do teste</a></span>
