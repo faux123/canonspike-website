@@ -1,6 +1,7 @@
 faux123 繪圖驅動程式：各自能在哪些圖形晶片上執行
 faux123 的兩款 Android 自訂圖形驅動程式（適用 Adreno 的 Turnip、適用 Mali 的 PanVK）。查看每款驅動程式適用哪些圖形晶片，以及已在哪些晶片上執行過。
 <a class="brand" href="/drivers/">faux123 <b>drivers</b></a>
+主導覽
 驅動程式
 應用程式
 FauxVkDB
@@ -29,7 +30,7 @@ Turnip 適用於搭載高通 Snapdragon 晶片（Adreno 圖形）的手機和掌
 Turnip · Adreno
 適用 Adreno 600、700、800 系列的 Turnip
 適用於高通 Snapdragon 裝置。在我擁有的七台裝置上開發：AYN Odin 3（Adreno 830）、Retroid Pocket Duo（Adreno 722），以及五支三星 Galaxy 手機：S23（Adreno 740）、S22（Adreno 730）、S21+（Adreno 660）、S20+（Adreno 650）和 S10（Adreno 640）。
-<a class="btn" href="https://github.com/faux123/turnip-faux123-driver/releases" rel="noopener">下載</a><span class="ver" hidden>最新公開版本
+<a class="btn" href="https://github.com/faux123/turnip-faux123-driver/releases" rel="noopener">下載</a><a class="btn alt" href="/drivers/settings/">各款模擬器的設定</a><span class="ver" hidden>最新公開版本
 這款涵蓋範圍最廣。Turnip 與每一代現代 Adreno 晶片溝通的方式都相同，所以同一個檔案已經在五代 Snapdragon 圖形晶片上跑過，從 2021 年的 Galaxy 手機到最新的掌機都有。
 已確認可執行的圖形晶片
 裝置
@@ -79,7 +80,7 @@ Pixel 8、Pixel 8 Pro 和 Pixel 9 Pro（與 Pixel 8a、Pixel 9 屬於同一晶�
 執行原廠系統的 RG556（我的那台跑的是自訂核心）
 使用方式
 下載驅動程式。它是一個 ZIP 檔，不要解壓縮。
-開啟支援載入自訂驅動程式的模擬器或遊戲啟動器（例如 Winlator、GameNative 或 Eden），找到圖形驅動程式的設定，選擇這個 ZIP 檔。在 DroidDeck 中，請使用 DroidDeck 版下載：開啟 Components，點 Import .zip，選擇這個檔案。使用 PanVK 時，請看<a href="/drivers/settings/">該選哪些設定</a>。
+開啟支援載入自訂驅動程式的模擬器或遊戲啟動器（例如 Winlator、GameNative 或 Eden），找到圖形驅動程式的設定，選擇這個 ZIP 檔。在 DroidDeck 中，請使用 DroidDeck 版下載：開啟 Components，點 Import .zip，選擇這個檔案。使用 PanVK 或 Turnip 時，請看<a href="/drivers/settings/">該選哪些設定</a>。
 想先檢查一下，或想把你的裝置加進本頁？請在 <a href="https://play.google.com/store/apps/details?id=com.faux.vktest" rel="noopener">FauxVkTest</a> 中執行驅動程式檢測，並把結果上傳到 <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>。
 這些驅動程式不提供技術支援。同一款驅動程式可能在某個遊戲裡比裝置內建的驅動程式更好，在另一個遊戲裡更差。裝置內建的驅動程式仍然保留，其他應用程式會繼續使用它。
 同一位開發者的其他應用程式

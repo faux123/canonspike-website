@@ -50,7 +50,7 @@ EXTRA = json.loads((SITE / "i18n" / "extra.json").read_text(encoding="utf-8"))
 INLINE = {"a", "abbr", "b", "code", "em", "i", "img", "kbd", "small", "span", "strong", "sub", "sup", "time"}
 VOID = {"br", "img", "meta", "link", "input", "hr", "source"}
 SKIP = {"script", "style", "pre"}
-ATTRS = (("meta", "content"), ("img", "alt"))
+ATTRS = (("meta", "content"), ("img", "alt"), ("nav", "aria-label"))
 META_NAMES = {"description", "og:title", "og:description", "og:site_name", "og:image:alt", "twitter:title", "twitter:description"}
 ALT_OPEN, ALT_CLOSE = "<!-- i18n:alternates -->", "<!-- /i18n:alternates -->"
 LIST_OPEN, LIST_CLOSE = "<!-- i18n:languages -->", "<!-- /i18n:languages -->"
@@ -162,7 +162,7 @@ def segments(text: str) -> list[tuple[int, int]]:
 
     # Text held in attributes, where no visible piece already covers it.
     for kind, tag, pos, attrs in toks:
-        if kind != "start" or any(a <= pos < b for a, b in spans):
+        if kind != "start" or any(a <= pos < b for a, b in spans) or attrs.get("translate") == "no":
             continue
         for want_tag, attr in ATTRS:
             if tag != want_tag or not attrs.get(attr):
@@ -214,7 +214,7 @@ def language_list(page: str, current: str) -> str:
         f'<a href="{page_url(p, page)}" lang="{code}"' + (' aria-current="true"' if p == current else "") + f">{name}</a>"
         for p, code, name in items
     )
-    return f'{LIST_OPEN}<nav class="langs" translate="no" aria-label="Languages">{links}</nav>{LIST_CLOSE}'
+    return f'{LIST_OPEN}<nav class="langs" translate="no" aria-label="{EXTRA.get(current, {}).get('language', 'Language')}">{links}</nav>{LIST_CLOSE}'
 
 
 def language_menu(page: str, current: str) -> str:

@@ -1,6 +1,7 @@
 Pilotes graphiques de faux123 : sur quelles puces graphiques fonctionne chacun
 Deux pilotes graphiques Android personnalisés de faux123 (Turnip pour Adreno, PanVK pour Mali). Découvrez les puces graphiques visées par chacun et toutes celles sur lesquelles il a déjà tourné.
 <a class="brand" href="/drivers/">faux123 <b>drivers</b></a>
+Principal
 Pilotes
 Apps
 FauxVkDB
@@ -29,7 +30,7 @@ Depuis la v1.0.0, PanVK est un seul pilote avec un seul nom : le même fichier p
 Turnip · Adreno
 Turnip pour la série Adreno 600, 700 et 800
 Pour les appareils Qualcomm Snapdragon. Développé sur sept appareils que je possède : l'AYN Odin 3 (Adreno 830), la Retroid Pocket Duo (Adreno 722) et cinq téléphones Samsung Galaxy : les S23 (Adreno 740), S22 (Adreno 730), S21+ (Adreno 660), S20+ (Adreno 650) et S10 (Adreno 640).
-<a class="btn" href="https://github.com/faux123/turnip-faux123-driver/releases" rel="noopener">Télécharger</a><span class="ver" hidden>Dernière version publique
+<a class="btn" href="https://github.com/faux123/turnip-faux123-driver/releases" rel="noopener">Télécharger</a><a class="btn alt" href="/drivers/settings/">Réglages pour votre émulateur</a><span class="ver" hidden>Dernière version publique
 C'est celui qui couvre le plus d'appareils. Turnip fonctionne de la même façon avec toutes les puces Adreno récentes : le même fichier a tourné sur cinq générations de graphismes Snapdragon, des téléphones Galaxy de 2021 aux consoles portables les plus récentes.
 Puces graphiques sur lesquelles il a tourné
 Appareils
@@ -79,7 +80,7 @@ Autres appareils Unisoc T820
 Une RG556 avec son logiciel d'origine (la mienne tourne sous un kernel custom)
 Comment en utiliser un
 Téléchargez le pilote. C'est un simple fichier ZIP. Ne le décompressez pas.
-Ouvrez un émulateur ou un lanceur de jeux capable de charger des pilotes personnalisés (par exemple Winlator, GameNative ou Eden), trouvez son réglage de pilote graphique et choisissez le fichier ZIP. Dans DroidDeck, utilisez le téléchargement pour DroidDeck : ouvrez Components, touchez Import .zip et choisissez le fichier. Pour PanVK, voyez <a href="/drivers/settings/">quels réglages choisir</a>.
+Ouvrez un émulateur ou un lanceur de jeux capable de charger des pilotes personnalisés (par exemple Winlator, GameNative ou Eden), trouvez son réglage de pilote graphique et choisissez le fichier ZIP. Dans DroidDeck, utilisez le téléchargement pour DroidDeck : ouvrez Components, touchez Import .zip et choisissez le fichier. Pour PanVK et Turnip, voyez <a href="/drivers/settings/">quels réglages choisir</a>.
 Envie de vérifier d'abord, ou d'ajouter votre appareil à cette page ? Lancez une vérification du pilote dans <a href="https://play.google.com/store/apps/details?id=com.faux.vktest" rel="noopener">FauxVkTest</a> et envoyez le résultat à <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>.
 Ces pilotes sont fournis sans support. Un pilote peut faire mieux que celui de votre appareil dans un jeu et moins bien dans un autre. Le pilote de votre appareil reste installé et toutes les autres applications continuent de l'utiliser.
 Applications du même développeur

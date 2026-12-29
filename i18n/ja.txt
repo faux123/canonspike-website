@@ -1,6 +1,7 @@
 faux123のグラフィックドライバー：どのグラフィックチップで動くか
 faux123による2つのAndroid向けカスタムグラフィックドライバー（Adreno向けTurnip、Mali向けPanVK）。それぞれが対象とするグラフィックチップと、これまでに動作が確認されたすべてのチップを紹介します。
 <a class="brand" href="/drivers/">faux123 <b>drivers</b></a>
+メイン
 ドライバー
 アプリ
 FauxVkDB
@@ -29,7 +30,7 @@ v1.0.0から、PanVKは1つの名前を持つ1つのドライバーになりま�
 Turnip · Adreno
 Adreno 600・700・800シリーズ向けTurnip
 Qualcomm Snapdragon搭載デバイス向けです。私が持っている7台のデバイスで開発しました：AYN Odin 3（Adreno 830）、Retroid Pocket Duo（Adreno 722）、Samsung Galaxyの5機種、S23（Adreno 740）、S22（Adreno 730）、S21+（Adreno 660）、S20+（Adreno 650）、S10（Adreno 640）。
-<a class="btn" href="https://github.com/faux123/turnip-faux123-driver/releases" rel="noopener">ダウンロード</a><span class="ver" hidden>最新の公開版
+<a class="btn" href="https://github.com/faux123/turnip-faux123-driver/releases" rel="noopener">ダウンロード</a><a class="btn alt" href="/drivers/settings/">エミュレーター別の設定</a><span class="ver" hidden>最新の公開版
 最も幅広く使えるドライバーです。Turnipは最近のどのAdrenoチップにも同じ方法でやり取りするため、同じファイルが、2021年のGalaxyスマートフォンから最新のゲーム機まで、5世代のSnapdragonグラフィックで動いています。
 動作が確認されたグラフィックチップ
 デバイス
@@ -79,7 +80,7 @@ Mali-G77グラフィックを搭載したその他のデバイス（MediaTek Dim
 標準ソフトウェアのままのRG556（私のものはカスタムカーネルで動かしています）
 使い方
 ドライバーをダウンロードします。ZIPファイル1つで、解凍は不要です。
-カスタムドライバーを読み込めるエミュレーターやゲームランチャー（Winlator、GameNative、Edenなど）を開き、グラフィックドライバーの設定を探して、ZIPファイルを選びます。DroidDeckでは、DroidDeck用のダウンロードを使います。Componentsを開き、Import .zipをタップして、ファイルを選びます。PanVKについては、<a href="/drivers/settings/">選ぶべき設定</a>をご覧ください。
+カスタムドライバーを読み込めるエミュレーターやゲームランチャー（Winlator、GameNative、Edenなど）を開き、グラフィックドライバーの設定を探して、ZIPファイルを選びます。DroidDeckでは、DroidDeck用のダウンロードを使います。Componentsを開き、Import .zipをタップして、ファイルを選びます。PanVKとTurnipについては、<a href="/drivers/settings/">選ぶべき設定</a>をご覧ください。
 先に確認したい場合や、お使いのデバイスをこのページに載せたい場合は、<a href="https://play.google.com/store/apps/details?id=com.faux.vktest" rel="noopener">FauxVkTest</a>でドライバーチェックを実行し、結果を<a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>にアップロードしてください。
 これらのドライバーにサポートはありません。ゲームによっては、デバイス標準のドライバーより良くなることも、悪くなることもあります。デバイス標準のドライバーはそのまま残り、ほかのアプリは引き続きそれを使います。
 同じ開発者のアプリ

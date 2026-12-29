@@ -9,6 +9,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 python3 tool/settings.py check
 python3 tool/i18n.py check
+python3 tool/lint.py
 if ! git diff --quiet HEAD -- drivers; then
   echo "FAILED: drivers/ has uncommitted changes; commit them first (the deploy uploads HEAD)" >&2
   exit 1

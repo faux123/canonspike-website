@@ -72,6 +72,7 @@ python3 -m http.server 8000
 - `/drivers/settings/` says which settings to choose in each emulator, per graphics chip. The cards, the emulator links, and the chip chooser are generated: edit `tool/settings/<app>.json` (copy `_example.json`), never the page between the `settings:` markers. A note can have `tiers`, then it shows only for those chips.
 - **Checked by me** is computed from the tests in the file and counts only for the chip group of the test. Nobody types it. A player report shows as **Players report it**, everything else as **Not tested yet**. This repository is public: evidence paths and tester names stay out of these files, and `build` refuses local paths.
 - After a change: `python3 tool/settings.py build`, `python3 tool/i18n.py sync`, translate the lines that start with `!!` in every `i18n/<lang>.txt`, `python3 tool/i18n.py build`. Tests: `python3 tool/test_settings.py` and `python3 tool/test_i18n_sync.py`.
+- `python3 tool/lint.py` looks for private words, local paths, lab builds, dashes, English text left in a translated page, and broken links. `tool/deploy.sh` runs it. The private words are in `~/.config/canonspike/private-words.txt`, never in this public repository. Test: `python3 tool/test_lint.py`.
 - `tool/deploy.sh` adds `?v=<hash>` to every stylesheet and script address in the uploaded copy
   (`tool/stamp.py`), because browsers keep those files for four hours. The sources stay without it.
   Test: `python3 tool/test_stamp.py`.

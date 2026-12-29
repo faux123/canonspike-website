@@ -1,6 +1,7 @@
 تعريفات الرسومات من faux123: معالجات الرسومات التي يعمل عليها كل تعريف
 تعريفان مخصّصان للرسومات على Android من faux123: تعريف Turnip لمعالجات Adreno، وتعريف PanVK لمعالجات Mali. اعرف معالجات الرسومات التي صُمّم لها كل تعريف، وكل معالج ثبت أنه يعمل عليه.
 <a class="brand" href="/drivers/">تعريفات <b>faux123</b></a>
+الرئيسية
 التعريفات
 التطبيقات
 FauxVkDB
@@ -29,7 +30,7 @@ FauxVkDB
 Turnip · Adreno
 Turnip لسلاسل Adreno 600 و700 و800
 لأجهزة Qualcomm Snapdragon. طوّرته على سبعة أجهزة أملكها: جهاز AYN Odin 3 (Adreno 830)، وجهاز Retroid Pocket Duo (Adreno 722)، وخمسة هواتف Samsung Galaxy هي: S23 (Adreno 740)، وS22 (Adreno 730)، وS21+ (Adreno 660)، وS20+ (Adreno 650)، وS10 (Adreno 640).
-<a class="btn" href="https://github.com/faux123/turnip-faux123-driver/releases" rel="noopener">تنزيل</a><span class="ver" hidden>أحدث إصدار منشور
+<a class="btn" href="https://github.com/faux123/turnip-faux123-driver/releases" rel="noopener">تنزيل</a><a class="btn alt" href="/drivers/settings/">إعدادات المحاكي الذي تستخدمه</a><span class="ver" hidden>أحدث إصدار منشور
 يعمل هذا التعريف على أوسع مجموعة من الأجهزة. يخاطب Turnip كل معالجات Adreno الحديثة باللغة نفسها، لذلك عمل الملف نفسه على خمسة أجيال من رسومات Snapdragon، من هواتف Galaxy لعام 2021 إلى أحدث أجهزة الألعاب المحمولة.
 معالجات الرسومات التي عمل عليها
 الأجهزة
@@ -79,7 +80,7 @@ PanVK لمعالجات Mali
 جهاز RG556 بنظامه الأصلي (جهازي يعمل بكيرنل مخصّص)
 طريقة الاستخدام
 نزّل التعريف. هو ملف ZIP واحد، فلا تفكّ ضغطه.
-افتح محاكيًا أو مشغّل ألعاب يدعم التعريفات المخصّصة (مثل Winlator أو GameNative أو Eden)، وابحث في إعداداته عن خيار تعريف الرسومات، ثم اختر ملف ZIP. في DroidDeck، استخدم تنزيل DroidDeck: افتح "Components" (المكوّنات)، واضغط على "Import .zip" (استيراد ملف ZIP)، ثم اختر الملف. إذا كنت تستخدم PanVK، فراجع <a href="/drivers/settings/">الإعدادات التي تختارها</a>.
+افتح محاكيًا أو مشغّل ألعاب يدعم التعريفات المخصّصة (مثل Winlator أو GameNative أو Eden)، وابحث في إعداداته عن خيار تعريف الرسومات، ثم اختر ملف ZIP. في DroidDeck، استخدم تنزيل DroidDeck: افتح "Components" (المكوّنات)، واضغط على "Import .zip" (استيراد ملف ZIP)، ثم اختر الملف. إذا كنت تستخدم PanVK أو Turnip، فراجع <a href="/drivers/settings/">الإعدادات التي تختارها</a>.
 هل تريد فحص التعريف أولًا، أو إضافة جهازك إلى هذه الصفحة؟ شغّل فحص التعريف في <a href="https://play.google.com/store/apps/details?id=com.faux.vktest" rel="noopener">FauxVkTest</a> وارفع النتيجة إلى <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>.
 تأتي هذه التعريفات من دون دعم. قد يكون أداء التعريف أفضل من التعريف الأصلي لجهازك في لعبة، وأسوأ منه في أخرى. يبقى التعريف الأصلي مثبّتًا، وتستمر كل التطبيقات الأخرى في استخدامه.
 تطبيقات أخرى من المطوّر نفسه
