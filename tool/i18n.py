@@ -194,7 +194,7 @@ def signature(piece: str) -> list[str]:
 
 
 def page_url(prefix: str, page: str) -> str:
-    stem = "" if page == "index.html" else page.removesuffix(".html")
+    stem = page.removesuffix("index.html").removesuffix(".html")
     return f"{BASE}/{prefix}/{stem}" if prefix else f"{BASE}/{stem}"
 
 

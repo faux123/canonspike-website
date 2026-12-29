@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<meta name="text-scale" content="scale">
+<title>Pengaturan PanVK: apa yang dipilih di setiap emulator</title>
+<meta name="description" content="Pengaturan yang perlu dipilih di GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, keluarga XenDroid, dan hakuX saat memakai driver PanVK untuk Mali. Di setiap pengaturan tertulis siapa yang sudah memeriksanya.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pengaturan PanVK: apa yang dipilih di setiap emulator">
+<meta property="og:description" content="Pengaturan yang perlu dipilih di GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, keluarga XenDroid, dan hakuX saat memakai driver PanVK untuk Mali. Di setiap pengaturan tertulis siapa yang sudah memeriksanya.">
+<meta property="og:url" content="https://canonspike.com/drivers/id/settings/">
+<meta name="theme-color" content="#0B1620">
+<link rel="canonical" href="https://canonspike.com/drivers/id/settings/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="stylesheet" href="/drivers/drivers.css">
+<script type="module" src="/topbar.js"></script>
+<!-- i18n:alternates -->
+<link rel="alternate" hreflang="en" href="https://canonspike.com/drivers/settings/">
+<link rel="alternate" hreflang="es" href="https://canonspike.com/drivers/es/settings/">
+<link rel="alternate" hreflang="it" href="https://canonspike.com/drivers/it/settings/">
+<link rel="alternate" hreflang="fr" href="https://canonspike.com/drivers/fr/settings/">
+<link rel="alternate" hreflang="de" href="https://canonspike.com/drivers/de/settings/">
+<link rel="alternate" hreflang="ja" href="https://canonspike.com/drivers/ja/settings/">
+<link rel="alternate" hreflang="pt-BR" href="https://canonspike.com/drivers/pt/settings/">
+<link rel="alternate" hreflang="zh-Hans" href="https://canonspike.com/drivers/zh-cn/settings/">
+<link rel="alternate" hreflang="zh-Hant" href="https://canonspike.com/drivers/zh-tw/settings/">
+<link rel="alternate" hreflang="id" href="https://canonspike.com/drivers/id/settings/">
+<link rel="alternate" hreflang="ar" href="https://canonspike.com/drivers/ar/settings/">
+<link rel="alternate" hreflang="x-default" href="https://canonspike.com/drivers/settings/">
+<!-- /i18n:alternates -->
+</head>
+<body>
+<a class="skip" href="#main">Langsung ke konten</a>
+<header class="site topbar"><div class="wrap">
+<a class="brand" href="/drivers/id/">faux123 <b>drivers</b></a>
+<nav aria-label="Main">
+<a href="/drivers/id/">Driver</a>
+<a href="#apps">Emulator</a>
+<a href="#trouble">Masalah</a>
+</nav>
+<!-- i18n:menu --><details class="langmenu" translate="no"><summary aria-label="Bahasa: Bahasa Indonesia"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.5 3.9 5.5 3.9 9s-1.3 6.5-3.9 9c-2.6-2.5-3.9-5.5-3.9-9s1.3-6.5 3.9-9z"/></svg><span lang="id">Bahasa Indonesia</span></summary><ul><li><a href="/drivers/settings/" hreflang="en" lang="en">English</a></li><li><a href="/drivers/es/settings/" hreflang="es" lang="es">Español</a></li><li><a href="/drivers/it/settings/" hreflang="it" lang="it">Italiano</a></li><li><a href="/drivers/fr/settings/" hreflang="fr" lang="fr">Français</a></li><li><a href="/drivers/de/settings/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/drivers/ja/settings/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/drivers/pt/settings/" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="/drivers/zh-cn/settings/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/drivers/zh-tw/settings/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/drivers/id/settings/" hreflang="id" lang="id" aria-current="true">Bahasa Indonesia</a></li><li><a href="/drivers/ar/settings/" hreflang="ar" lang="ar">العربية</a></li></ul></details><!-- /i18n:menu --></div></header>
+
+<main class="fam-mali" id="main"><div class="wrap">
+
+<section class="hero"><div class="aurora" aria-hidden="true"></div>
+<h1>PanVK, <span class="grad">diatur dengan benar</span></h1>
+<p class="sub">Beberapa pengaturan yang penting saat Anda memakai driver PanVK untuk Mali di emulator. Setiap baris menyebutkan siapa yang sudah memeriksanya.</p>
+</section>
+
+<h2 id="start">Mulai di sini</h2>
+<ol class="steps">
+<li class="card"><p><b>Tambahkan driver.</b> Ambil file ZIP dari <a href="/drivers/id/#panvk">unduhan PanVK</a> lalu pilih file itu di emulator Anda. Jangan diekstrak.</p></li>
+<li class="card"><p><b>Atur hanya yang ada di daftar emulator Anda.</b> Biarkan yang lain apa adanya.</p></li>
+<li class="card"><p><b>Coba game Anda.</b> Jika ada yang terlihat salah, ubah satu hal setiap kali, supaya Anda tahu apa yang membantu.</p></li>
+</ol>
+
+<h2 id="apps">Pilih emulator Anda</h2>
+<nav class="jump" aria-labelledby="apps" translate="no">
+<a href="#gamenative">GameNative</a>
+<a href="#winlator">Winlator</a>
+<a href="#bannerlator">Bannerlator</a>
+<a href="#armsx2">ARMSX2</a>
+<a href="#armsx3">ARMSX3</a>
+<a href="#xendroid">XenDroid</a>
+<a href="#kiwi360">Kiwi360</a>
+<a href="#hakux">hakuX</a>
+</nav>
+<ul class="legend card">
+<li><span class="badge b-ok">Sudah saya periksa</span><p>Saya menjalankannya di perangkat milik saya. Perangkat dan versinya disebutkan.</p></li>
+<li><span class="badge b-try">Belum diuji</span><p>Seharusnya membantu, melihat cara kerja aplikasinya. Belum ada yang memastikannya.</p></li>
+</ul>
+
+<article class="card emu" id="gamenative">
+<h3><span translate="no">GameNative</span></h3>
+<p class="for">Game Windows. Gunakan versi 1.4.3 atau yang lebih baru.</p>
+<ul class="sets">
+<li><span class="set" translate="no">Driver Manager</span><span class="val">Impor file ZIP PanVK, lalu pilih di pengaturan game</span><span class="badge b-ok">Sudah saya periksa</span></li>
+<li><span class="set" translate="no">DXVK Version</span><span class="val" translate="no">3.2.1</span><span class="badge b-ok">Sudah saya periksa</span>
+<p>Untuk game DirectX 8 sampai 11.</p></li>
+<li><span class="set" translate="no">VKD3D Version</span><span class="val" translate="no">3.2</span><span class="badge b-ok">Sudah saya periksa</span>
+<p>Untuk game DirectX 12.</p></li>
+<li><span class="set" translate="no">BCn Emulation</span><span class="val" translate="no">auto</span><span class="badge b-ok">Sudah saya periksa</span>
+<p>PanVK membaca sendiri tekstur terkompresi ini, jadi tidak ada yang perlu dikonversi.</p></li>
+</ul>
+<p class="proof">Diperiksa di Anbernic RG557 (Mali-G615) dengan program uji, prarilis GameNative 1.4.3, dan build uji PanVK dari 2026-12-26. Game sungguhan dan chip Mali lain belum diuji.</p>
+<p class="tip">Pernah menyiapkan game dengan GameNative yang lebih lama? Game itu tetap memakai versi lamanya. Buka pengaturannya dan pilih kedua versi di atas.</p>
+</article>
+
+<article class="card emu" id="winlator">
+<h3><span translate="no">Winlator</span></h3>
+<p class="for">Game Windows. Untuk versi 11.</p>
+<ul class="sets">
+<li><span class="set" translate="no">DXVK</span><span class="val">2.7.1 atau yang lebih baru</span><span class="badge b-try">Belum diuji</span>
+<p>Winlator bisa memilih versi lama 1.10.3 karena yang dilihatnya adalah driver bawaan ponsel, bukan PanVK.</p></li>
+<li><span class="set" translate="no">VKD3D</span><span class="val">3.0 atau yang lebih baru</span><span class="badge b-try">Belum diuji</span>
+<p>Hanya untuk game DirectX 12.</p></li>
+</ul>
+</article>
+
+<article class="card emu" id="bannerlator">
+<h3><span translate="no">Bannerlator</span></h3>
+<p class="for">Game Windows. Dibaca di versi 3.5.0.</p>
+<ul class="sets">
+<li><span class="set" translate="no">Mali (PanVK) mode</span><span class="val">Mati</span><span class="badge b-try">Belum diuji</span>
+<p>Mode ini dibuat untuk driver PanVK dari pengembang lain. Dengan driver saya, mode ini bisa menyebabkan kedipan atau gambar terpotong.</p></li>
+<li><span class="set" translate="no">BCn Emulation</span><span class="val" translate="no">none</span><span class="badge b-try">Belum diuji</span>
+<p>Periksa ini segera setelah mode dimatikan, karena aplikasi mungkin mengubahnya kembali. Bannerlator memperingatkan bahwa mengonversi tekstur bisa membuat ponsel macet.</p></li>
+<li><span class="set" translate="no">DXVK Version</span><span class="val">2.7.1 atau yang lebih baru</span><span class="badge b-try">Belum diuji</span></li>
+<li><span class="set" translate="no">VKD3D Version</span><span class="val">3.0 atau yang lebih baru</span><span class="badge b-try">Belum diuji</span>
+<p>Hanya untuk game DirectX 12.</p></li>
+</ul>
+</article>
+
+<article class="card emu" id="armsx2">
+<h3><span translate="no">ARMSX2</span></h3>
+<p class="for">Game PlayStation 2.</p>
+<ul class="sets">
+<li><span class="set" translate="no">Graphics API</span><span class="val" translate="no">Vulkan</span><span class="badge b-ok">Sudah saya periksa</span>
+<p>Jangan biarkan di Auto. Auto bisa memilih OpenGL, dan PanVK jadi tidak dipakai sama sekali.</p></li>
+<li><span class="set" translate="no">Force Framebuffer Fetch (MediaTek Mali)</span><span class="val">Nyala, sebagai percobaan</span><span class="badge b-try">Belum diuji</span>
+<p>Hanya untuk ponsel MediaTek dan Mali-G57. Ini bisa mempercepat game yang lambat. Jika tekstur menjadi hitam atau hilang, matikan lagi.</p></li>
+</ul>
+<p class="proof">Auto memilih OpenGL di GameForce Ace (Mali-G610) dengan ARMSX2 2.9.1 pada 2026-11-03.</p>
+</article>
+
+<article class="card emu" id="armsx3">
+<h3><span translate="no">ARMSX3</span></h3>
+<p class="for">Game PlayStation 3.</p>
+<ul class="sets">
+<li><span class="set" translate="no">VRAM Allocation Limit</span><span class="val">3072 atau 4096</span><span class="badge b-try">Belum diuji</span>
+<p>Hanya jika game tetap hitam setelah dibuka. Ini membantu di God of War Collection pada perangkat dengan grafis Adreno. Belum ada yang mencobanya dengan PanVK.</p></li>
+</ul>
+</article>
+
+<article class="card emu" id="xendroid">
+<h3><span translate="no">XenDroid, Xendroid Plus</span></h3>
+<p class="for">Game Xbox 360.</p>
+<ul class="sets">
+<li><span class="set" translate="no">Avoid geometry shaders</span><span class="val">Nyala</span><span class="badge b-try">Belum diuji</span>
+<p>Sejak awal sudah nyala. Biarkan begitu, karena cara lainnya memberi chip Mali lebih banyak kerja.</p></li>
+<li><span class="set" translate="no">Vulkan shader objects (EXT)</span><span class="val">Mati</span><span class="badge b-try">Belum diuji</span>
+<p>Hanya di Xendroid Plus. PanVK tidak punya fitur ini.</p></li>
+</ul>
+<p class="proof">Seorang pemain berhasil menjalankan Far Cry Classic dengan PanVK 1.1.8 di Mali-G77, sedangkan driver bawaan ponselnya crash: <a href="https://github.com/phforner0/Xendroid-Plus/issues/143" rel="noopener">laporan pemain</a>. Masalah yang diketahui: di chip yang sama, seorang pemain kehilangan menu dan teks dengan PanVK 1.1.9: <a href="https://github.com/phforner0/Xendroid-Plus/issues/168" rel="noopener">laporan pemain</a>.</p>
+</article>
+
+<article class="card emu" id="kiwi360">
+<h3><span translate="no">Kiwi360</span></h3>
+<p class="for">Game Xbox 360.</p>
+<p class="none">Tambahkan driver dan biarkan yang lain apa adanya. Saya tidak tahu ada pengaturan yang membantu PanVK di sini.</p>
+</article>
+
+<article class="card emu" id="hakux">
+<h3><span translate="no">hakuX</span></h3>
+<p class="for">Game untuk Xbox pertama.</p>
+<ul class="sets">
+<li><span class="set" translate="no">GPU driver</span><span class="val">Tambahkan driver, lalu pilih file ZIP PanVK</span><span class="badge b-try">Belum diuji</span>
+<p>Berlaku saat Anda memulai game berikutnya. Biarkan yang lain apa adanya.</p></li>
+</ul>
+</article>
+
+<h2 id="trouble">Jika ada yang terlihat salah</h2>
+<div class="try">
+<div><h3>Layar hitam</h3><p>Tutup game, buka lagi, dan tunggu satu menit. Masih hitam? Kembali ke driver bawaan perangkat dan coba game itu sekali lagi. Jika di sana juga hitam, penyebabnya bukan driver.</p></div>
+<div><h3>Kotak hitam atau tekstur hilang</h3><p>Lihat pengaturan tekstur emulator Anda di atas. PanVK tidak memerlukan tekstur yang dikonversi.</p></div>
+<div><h3>Game tertutup sendiri</h3><p>Pilih driver bawaan perangkat di emulator. PanVK tidak pernah menggantikannya, jadi Anda selalu bisa kembali.</p></div>
+</div>
+<p class="sub after">Ada pengaturan yang membantu di ponsel Anda? Beri tahu saya di <a href="https://discord.gg/2gEkPPxzh3" rel="noopener">Discord FauxApps</a>, dengan menyebutkan ponsel, emulator, dan versi drivernya.</p>
+
+</div></main>
+
+<footer class="site"><div class="wrap">
+<p>Pengaturan dibaca di aplikasi pada 2026-12-28. Aplikasi berubah, jadi namanya bisa berbeda di versi Anda.</p>
+<p><a href="/drivers/id/">Semua driver oleh faux123 (Paul Reioux)</a></p>
+<!-- i18n:languages --><nav class="langs" translate="no" aria-label="Languages"><a href="/drivers/settings/" lang="en">English</a><a href="/drivers/es/settings/" lang="es">Español</a><a href="/drivers/it/settings/" lang="it">Italiano</a><a href="/drivers/fr/settings/" lang="fr">Français</a><a href="/drivers/de/settings/" lang="de">Deutsch</a><a href="/drivers/ja/settings/" lang="ja">日本語</a><a href="/drivers/pt/settings/" lang="pt-BR">Português</a><a href="/drivers/zh-cn/settings/" lang="zh-Hans">简体中文</a><a href="/drivers/zh-tw/settings/" lang="zh-Hant">繁體中文</a><a href="/drivers/id/settings/" lang="id" aria-current="true">Bahasa Indonesia</a><a href="/drivers/ar/settings/" lang="ar">العربية</a></nav><!-- /i18n:languages --></div></footer>
+</body>
+</html>

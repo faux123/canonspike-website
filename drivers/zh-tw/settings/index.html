@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<meta name="text-scale" content="scale">
+<title>PanVK 設定：每款模擬器該怎麼選</title>
+<meta name="description" content="使用 Mali 版 PanVK 驅動程式時，在 GameNative、Winlator、Bannerlator、ARMSX2、ARMSX3、XenDroid 系列和 hakuX 中該選哪些設定。每一項都註明由誰驗證過。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PanVK 設定：每款模擬器該怎麼選">
+<meta property="og:description" content="使用 Mali 版 PanVK 驅動程式時，在 GameNative、Winlator、Bannerlator、ARMSX2、ARMSX3、XenDroid 系列和 hakuX 中該選哪些設定。每一項都註明由誰驗證過。">
+<meta property="og:url" content="https://canonspike.com/drivers/zh-tw/settings/">
+<meta name="theme-color" content="#0B1620">
+<link rel="canonical" href="https://canonspike.com/drivers/zh-tw/settings/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="stylesheet" href="/drivers/drivers.css">
+<script type="module" src="/topbar.js"></script>
+<!-- i18n:alternates -->
+<link rel="alternate" hreflang="en" href="https://canonspike.com/drivers/settings/">
+<link rel="alternate" hreflang="es" href="https://canonspike.com/drivers/es/settings/">
+<link rel="alternate" hreflang="it" href="https://canonspike.com/drivers/it/settings/">
+<link rel="alternate" hreflang="fr" href="https://canonspike.com/drivers/fr/settings/">
+<link rel="alternate" hreflang="de" href="https://canonspike.com/drivers/de/settings/">
+<link rel="alternate" hreflang="ja" href="https://canonspike.com/drivers/ja/settings/">
+<link rel="alternate" hreflang="pt-BR" href="https://canonspike.com/drivers/pt/settings/">
+<link rel="alternate" hreflang="zh-Hans" href="https://canonspike.com/drivers/zh-cn/settings/">
+<link rel="alternate" hreflang="zh-Hant" href="https://canonspike.com/drivers/zh-tw/settings/">
+<link rel="alternate" hreflang="id" href="https://canonspike.com/drivers/id/settings/">
+<link rel="alternate" hreflang="ar" href="https://canonspike.com/drivers/ar/settings/">
+<link rel="alternate" hreflang="x-default" href="https://canonspike.com/drivers/settings/">
+<!-- /i18n:alternates -->
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="site topbar"><div class="wrap">
+<a class="brand" href="/drivers/zh-tw/">faux123 <b>drivers</b></a>
+<nav aria-label="Main">
+<a href="/drivers/zh-tw/">驅動程式</a>
+<a href="#apps">模擬器</a>
+<a href="#trouble">遇到問題</a>
+</nav>
+<!-- i18n:menu --><details class="langmenu" translate="no"><summary aria-label="語言: 繁體中文"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.5 3.9 5.5 3.9 9s-1.3 6.5-3.9 9c-2.6-2.5-3.9-5.5-3.9-9s1.3-6.5 3.9-9z"/></svg><span lang="zh-Hant">繁體中文</span></summary><ul><li><a href="/drivers/settings/" hreflang="en" lang="en">English</a></li><li><a href="/drivers/es/settings/" hreflang="es" lang="es">Español</a></li><li><a href="/drivers/it/settings/" hreflang="it" lang="it">Italiano</a></li><li><a href="/drivers/fr/settings/" hreflang="fr" lang="fr">Français</a></li><li><a href="/drivers/de/settings/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/drivers/ja/settings/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/drivers/pt/settings/" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="/drivers/zh-cn/settings/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/drivers/zh-tw/settings/" hreflang="zh-Hant" lang="zh-Hant" aria-current="true">繁體中文</a></li><li><a href="/drivers/id/settings/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/drivers/ar/settings/" hreflang="ar" lang="ar">العربية</a></li></ul></details><!-- /i18n:menu --></div></header>
+
+<main class="fam-mali" id="main"><div class="wrap">
+
+<section class="hero"><div class="aurora" aria-hidden="true"></div>
+<h1>PanVK，<span class="grad">這樣設定才對</span></h1>
+<p class="sub">在模擬器中使用 Mali 版 PanVK 驅動程式時，真正重要的幾項設定。每一行都註明由誰驗證過。</p>
+</section>
+
+<h2 id="start">從這裡開始</h2>
+<ol class="steps">
+<li class="card"><p><b>加入驅動程式。</b>從 <a href="/drivers/zh-tw/#panvk">PanVK 下載處</a>取得 ZIP 檔，然後在模擬器中選擇它。不要解壓縮。</p></li>
+<li class="card"><p><b>只改你的模擬器清單裡寫到的設定。</b>其他的都維持原樣。</p></li>
+<li class="card"><p><b>試試你的遊戲。</b>如果畫面不對，每次只改一項，這樣才知道是哪一項有效。</p></li>
+</ol>
+
+<h2 id="apps">選擇你的模擬器</h2>
+<nav class="jump" aria-labelledby="apps" translate="no">
+<a href="#gamenative">GameNative</a>
+<a href="#winlator">Winlator</a>
+<a href="#bannerlator">Bannerlator</a>
+<a href="#armsx2">ARMSX2</a>
+<a href="#armsx3">ARMSX3</a>
+<a href="#xendroid">XenDroid</a>
+<a href="#kiwi360">Kiwi360</a>
+<a href="#hakux">hakuX</a>
+</nav>
+<ul class="legend card">
+<li><span class="badge b-ok">我已驗證</span><p>我在自己的裝置上執行過，並註明了裝置和版本。</p></li>
+<li><span class="badge b-try">尚未測試</span><p>從應用程式的運作方式來看應該有用，但還沒有人確認。</p></li>
+</ul>
+
+<article class="card emu" id="gamenative">
+<h3><span translate="no">GameNative</span></h3>
+<p class="for">Windows 遊戲。請使用 1.4.3 或更新版本。</p>
+<ul class="sets">
+<li><span class="set" translate="no">Driver Manager</span><span class="val">匯入 PanVK 的 ZIP 檔，然後在遊戲設定中選擇它</span><span class="badge b-ok">我已驗證</span></li>
+<li><span class="set" translate="no">DXVK Version</span><span class="val" translate="no">3.2.1</span><span class="badge b-ok">我已驗證</span>
+<p>用於 DirectX 8 到 11 的遊戲。</p></li>
+<li><span class="set" translate="no">VKD3D Version</span><span class="val" translate="no">3.2</span><span class="badge b-ok">我已驗證</span>
+<p>用於 DirectX 12 的遊戲。</p></li>
+<li><span class="set" translate="no">BCn Emulation</span><span class="val" translate="no">auto</span><span class="badge b-ok">我已驗證</span>
+<p>PanVK 能直接讀取這些壓縮材質，所以不需要任何轉換。</p></li>
+</ul>
+<p class="proof">在 Anbernic RG557（Mali-G615）上用測試程式、GameNative 1.4.3 預先發行版和 2026-12-26 的 PanVK 測試版驗證。實際遊戲和其他 Mali 晶片尚未測試。</p>
+<p class="tip">你是用舊版 GameNative 設定遊戲的嗎？它會保留舊的版本。請開啟該遊戲的設定，選擇上面的兩個版本。</p>
+</article>
+
+<article class="card emu" id="winlator">
+<h3><span translate="no">Winlator</span></h3>
+<p class="for">Windows 遊戲。適用於版本 11。</p>
+<ul class="sets">
+<li><span class="set" translate="no">DXVK</span><span class="val">2.7.1 或更新版本</span><span class="badge b-try">尚未測試</span>
+<p>Winlator 可能會選擇舊的 1.10.3，因為它看的是手機內建的驅動程式，而不是 PanVK。</p></li>
+<li><span class="set" translate="no">VKD3D</span><span class="val">3.0 或更新版本</span><span class="badge b-try">尚未測試</span>
+<p>僅用於 DirectX 12 的遊戲。</p></li>
+</ul>
+</article>
+
+<article class="card emu" id="bannerlator">
+<h3><span translate="no">Bannerlator</span></h3>
+<p class="for">Windows 遊戲。設定取自版本 3.5.0。</p>
+<ul class="sets">
+<li><span class="set" translate="no">Mali (PanVK) mode</span><span class="val">關閉</span><span class="badge b-try">尚未測試</span>
+<p>這個模式是為另一位開發者的 PanVK 驅動程式設計的。用我的驅動程式時，它可能導致畫面閃爍或撕裂。</p></li>
+<li><span class="set" translate="no">BCn Emulation</span><span class="val" translate="no">none</span><span class="badge b-try">尚未測試</span>
+<p>關閉該模式後請馬上檢查這一項，因為應用程式可能會把它改回去。Bannerlator 提醒，轉換材質可能會讓手機當機。</p></li>
+<li><span class="set" translate="no">DXVK Version</span><span class="val">2.7.1 或更新版本</span><span class="badge b-try">尚未測試</span></li>
+<li><span class="set" translate="no">VKD3D Version</span><span class="val">3.0 或更新版本</span><span class="badge b-try">尚未測試</span>
+<p>僅用於 DirectX 12 的遊戲。</p></li>
+</ul>
+</article>
+
+<article class="card emu" id="armsx2">
+<h3><span translate="no">ARMSX2</span></h3>
+<p class="for">PlayStation 2 遊戲。</p>
+<ul class="sets">
+<li><span class="set" translate="no">Graphics API</span><span class="val" translate="no">Vulkan</span><span class="badge b-ok">我已驗證</span>
+<p>不要留在 Auto。Auto 可能會選擇 OpenGL，那樣就完全不會用到 PanVK。</p></li>
+<li><span class="set" translate="no">Force Framebuffer Fetch (MediaTek Mali)</span><span class="val">開啟，先試試</span><span class="badge b-try">尚未測試</span>
+<p>僅適用於聯發科手機和 Mali-G57。它可能讓慢的遊戲變快。如果材質變黑或消失，請重新關閉。</p></li>
+</ul>
+<p class="proof">2026-11-03 在 GameForce Ace（Mali-G610）上，ARMSX2 2.9.1 的 Auto 選擇了 OpenGL。</p>
+</article>
+
+<article class="card emu" id="armsx3">
+<h3><span translate="no">ARMSX3</span></h3>
+<p class="for">PlayStation 3 遊戲。</p>
+<ul class="sets">
+<li><span class="set" translate="no">VRAM Allocation Limit</span><span class="val">3072 或 4096</span><span class="badge b-try">尚未測試</span>
+<p>僅在遊戲啟動後一直黑屏時才需要。在一台 Adreno 圖形的裝置上，它對 God of War Collection 有幫助。還沒有人在 PanVK 上試過。</p></li>
+</ul>
+</article>
+
+<article class="card emu" id="xendroid">
+<h3><span translate="no">XenDroid, Xendroid Plus</span></h3>
+<p class="for">Xbox 360 遊戲。</p>
+<ul class="sets">
+<li><span class="set" translate="no">Avoid geometry shaders</span><span class="val">開啟</span><span class="badge b-try">尚未測試</span>
+<p>它預設就是開啟的。請維持開啟，因為另一種方式會增加 Mali 晶片的負擔。</p></li>
+<li><span class="set" translate="no">Vulkan shader objects (EXT)</span><span class="val">關閉</span><span class="badge b-try">尚未測試</span>
+<p>僅 Xendroid Plus 有此項。PanVK 沒有這個功能。</p></li>
+</ul>
+<p class="proof">有玩家在 Mali-G77 上用 PanVK 1.1.8 成功執行了 Far Cry Classic，而手機內建的驅動程式會當掉：<a href="https://github.com/phforner0/Xendroid-Plus/issues/143" rel="noopener">玩家回報</a>。已知問題：在同款晶片上，有玩家使用 PanVK 1.1.9 時看不到選單和文字：<a href="https://github.com/phforner0/Xendroid-Plus/issues/168" rel="noopener">玩家回報</a>。</p>
+</article>
+
+<article class="card emu" id="kiwi360">
+<h3><span translate="no">Kiwi360</span></h3>
+<p class="for">Xbox 360 遊戲。</p>
+<p class="none">加入驅動程式，其他維持原樣。據我所知，這裡沒有對 PanVK 有幫助的設定。</p>
+</article>
+
+<article class="card emu" id="hakux">
+<h3><span translate="no">hakuX</span></h3>
+<p class="for">初代 Xbox 遊戲。</p>
+<ul class="sets">
+<li><span class="set" translate="no">GPU driver</span><span class="val">加入驅動程式，然後選擇 PanVK 的 ZIP 檔</span><span class="badge b-try">尚未測試</span>
+<p>下次啟動遊戲時生效。其他維持原樣。</p></li>
+</ul>
+</article>
+
+<h2 id="trouble">如果畫面不對</h2>
+<div class="try">
+<div><h3>黑屏</h3><p>關閉遊戲，重新啟動，等一分鐘。還是黑屏？換回裝置內建的驅動程式，再試一次。如果那樣也黑屏，就不是驅動程式的問題。</p></div>
+<div><h3>黑色方塊或材質缺失</h3><p>請看上面你的模擬器的材質設定。PanVK 不需要轉換材質。</p></div>
+<div><h3>遊戲閃退</h3><p>在模擬器中選擇裝置內建的驅動程式。PanVK 從不取代它，所以你隨時可以換回去。</p></div>
+</div>
+<p class="sub after">有哪項設定在你的手機上有效嗎？請到 <a href="https://discord.gg/2gEkPPxzh3" rel="noopener">FauxApps Discord</a> 告訴我，並註明手機、模擬器和驅動程式版本。</p>
+
+</div></main>
+
+<footer class="site"><div class="wrap">
+<p>設定於 2026-12-28 在各應用程式中查看。應用程式會更新，所以在你的版本中名稱可能不同。</p>
+<p><a href="/drivers/zh-tw/">faux123（Paul Reioux）的所有驅動程式</a></p>
+<!-- i18n:languages --><nav class="langs" translate="no" aria-label="Languages"><a href="/drivers/settings/" lang="en">English</a><a href="/drivers/es/settings/" lang="es">Español</a><a href="/drivers/it/settings/" lang="it">Italiano</a><a href="/drivers/fr/settings/" lang="fr">Français</a><a href="/drivers/de/settings/" lang="de">Deutsch</a><a href="/drivers/ja/settings/" lang="ja">日本語</a><a href="/drivers/pt/settings/" lang="pt-BR">Português</a><a href="/drivers/zh-cn/settings/" lang="zh-Hans">简体中文</a><a href="/drivers/zh-tw/settings/" lang="zh-Hant" aria-current="true">繁體中文</a><a href="/drivers/id/settings/" lang="id">Bahasa Indonesia</a><a href="/drivers/ar/settings/" lang="ar">العربية</a></nav><!-- /i18n:languages --></div></footer>
+</body>
+</html>

@@ -53,7 +53,7 @@ DroidDeck 在 Android 上运行 Linux 版 Steam 客户端，需要两个驱动�
 PanVK · Mali
 面向 Mali 的 PanVK
 适用于 Arm Mali 设备。在我拥有的七台设备上打造：POCO X7 Pro（Mali-G720）、Google Pixel 7（Mali-G710）、GameForce Ace（Mali-G610）、Retroid Pocket 4 Pro（Mali-G77）、Anbernic RG556（Mali-G57）、Anbernic RG557（Mali-G615）和 Anbernic RG DS（Mali-G52）。
-<a class="btn" href="https://github.com/faux123/panvk-faux123-driver-ace/releases" rel="noopener">下载</a><span class="ver" hidden>最新公开版本
+<a class="btn" href="https://github.com/faux123/panvk-faux123-driver-ace/releases" rel="noopener">下载</a><a class="btn alt" href="/drivers/settings/">各模拟器的设置</a><span class="ver" hidden>最新公开版本
 一个文件对应它认识的每一款 Mali 芯片。它会识别所运行的芯片，只开启该芯片需要的修复，每次发布我都会在自己的七台设备上测试。玩家也在我没有的芯片上运行过它，例如 Pixel 8a 和 Pixel 9 的 Mali-G715。芯片相同是好兆头，但不是保证。下方的玩家结果来自 v1.0.0 之前按芯片区分的下载。
 <span class="badge b-home">开发机</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1060">测试结果</a></span>
 <span class="badge b-home">开发机</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1059">测试结果</a></span>
@@ -79,7 +79,7 @@ Pixel 8、Pixel 8 Pro 和 Pixel 9 Pro（与 Pixel 8a、Pixel 9 同属一个芯�
 运行原厂系统的 RG556（我的那台运行的是自定义内核）
 使用方法
 下载驱动。它是一个 ZIP 文件，不要解压。
-打开支持加载第三方驱动的模拟器或游戏启动器（例如 Winlator、GameNative 或 Eden），找到图形驱动设置，选择这个 ZIP 文件。在 DroidDeck 中，请使用 DroidDeck 版下载：打开 Components，点 Import .zip，选择这个文件。
+打开支持加载第三方驱动的模拟器或游戏启动器（例如 Winlator、GameNative 或 Eden），找到图形驱动设置，选择这个 ZIP 文件。在 DroidDeck 中，请使用 DroidDeck 版下载：打开 Components，点 Import .zip，选择这个文件。使用 PanVK 时，请看<a href="/drivers/settings/">该选哪些设置</a>。
 想先检查一下，或想把你的设备加到本页？请在 <a href="https://play.google.com/store/apps/details?id=com.faux.vktest" rel="noopener">FauxVkTest</a> 中运行驱动检测，并把结果上传到 <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>。
 这些驱动不提供技术支持。一款驱动可能在某个游戏里比设备自带的驱动更好，在另一个游戏里更差。设备自带的驱动仍然保留，其他应用继续使用它。
 同一开发者的其他应用
@@ -121,3 +121,61 @@ Face Trend
 <span class="soonbadge"><img src="/drivers/img/google-play.webp" width="161" height="48" alt="即将登陆Google Play：Face Trend" loading="lazy"><span>即将推出</span></span><span class="soonbadge"><img src="/drivers/img/app-store.svg" width="144" height="48" alt="即将登陆App Store：Face Trend" loading="lazy"><span>即将推出</span></span>
 faux123（Paul Reioux）制作的驱动。设备结果来自 <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>，截至 2026-10-15。
 <a href="/">canonspike.com</a>
+PanVK 设置：每款模拟器该怎么选
+使用 Mali 版 PanVK 驱动时，在 GameNative、Winlator、Bannerlator、ARMSX2、ARMSX3、XenDroid 系列和 hakuX 中该选哪些设置。每一项都注明由谁验证过。
+<a class="skip" href="#main">跳到正文</a>
+模拟器
+遇到问题
+PanVK，<span class="grad">这样设置才对</span>
+在模拟器中使用 Mali 版 PanVK 驱动时，真正重要的几项设置。每一行都注明由谁验证过。
+从这里开始
+<b>添加驱动。</b>从 <a href="/drivers/#panvk">PanVK 下载页</a>获取 ZIP 文件，然后在模拟器中选择它。不要解压。
+<b>只改你的模拟器列表里写到的设置。</b>其他的都保持原样。
+<b>试试你的游戏。</b>如果画面不对，每次只改一项，这样才知道是哪一项起了作用。
+选择你的模拟器
+<span class="badge b-ok">我已验证</span>
+我在自己的设备上运行过，并注明了设备和版本。
+从应用的工作方式来看应该有用，但还没有人确认。
+Windows 游戏。请使用 1.4.3 或更新版本。
+<span class="val">导入 PanVK 的 ZIP 文件，然后在游戏设置中选择它</span><span class="badge b-ok">我已验证</span>
+用于 DirectX 8 到 11 的游戏。
+用于 DirectX 12 的游戏。
+PanVK 能直接读取这些压缩纹理，所以不需要任何转换。
+在 Anbernic RG557（Mali-G615）上用测试程序、GameNative 1.4.3 预发布版和 2026-12-26 的 PanVK 测试版验证。真实游戏和其他 Mali 芯片尚未测试。
+你是用旧版 GameNative 设置的游戏吗？它会保留旧的版本。请打开该游戏的设置，选择上面的两个版本。
+Windows 游戏。适用于版本 11。
+<span class="val">2.7.1 或更新版本</span><span class="badge b-try">尚未测试</span>
+Winlator 可能会选择旧的 1.10.3，因为它看的是手机自带的驱动，而不是 PanVK。
+<span class="val">3.0 或更新版本</span><span class="badge b-try">尚未测试</span>
+仅用于 DirectX 12 的游戏。
+Windows 游戏。设置取自版本 3.5.0。
+<span class="val">关闭</span><span class="badge b-try">尚未测试</span>
+这个模式是为另一位开发者的 PanVK 驱动设计的。用我的驱动时，它可能导致画面闪烁或撕裂。
+关闭该模式后请马上检查这一项，因为应用可能会把它改回去。Bannerlator 提醒，转换纹理可能会让手机死机。
+PlayStation 2 游戏。
+不要留在 Auto。Auto 可能会选择 OpenGL，那样就完全不会用到 PanVK。
+<span class="val">开启，先试试</span><span class="badge b-try">尚未测试</span>
+仅适用于联发科手机和 Mali-G57。它可能让慢的游戏变快。如果纹理变黑或消失，请重新关闭。
+2026-11-03 在 GameForce Ace（Mali-G610）上，ARMSX2 2.9.1 的 Auto 选择了 OpenGL。
+PlayStation 3 游戏。
+<span class="val">3072 或 4096</span><span class="badge b-try">尚未测试</span>
+仅当游戏启动后一直黑屏时才需要。在一台 Adreno 图形的设备上，它对 God of War Collection 有帮助。还没有人在 PanVK 上试过。
+Xbox 360 游戏。
+<span class="val">开启</span><span class="badge b-try">尚未测试</span>
+它默认就是开启的。请保持开启，因为另一种方式会增加 Mali 芯片的负担。
+仅 Xendroid Plus 有此项。PanVK 没有这个功能。
+有玩家在 Mali-G77 上用 PanVK 1.1.8 成功运行了 Far Cry Classic，而手机自带的驱动会崩溃：<a href="https://github.com/phforner0/Xendroid-Plus/issues/143" rel="noopener">玩家反馈</a>。已知问题：在同款芯片上，有玩家使用 PanVK 1.1.9 时看不到菜单和文字：<a href="https://github.com/phforner0/Xendroid-Plus/issues/168" rel="noopener">玩家反馈</a>。
+添加驱动，其他保持原样。据我所知，这里没有对 PanVK 有帮助的设置。
+初代 Xbox 游戏。
+<span class="val">添加驱动，然后选择 PanVK 的 ZIP 文件</span><span class="badge b-try">尚未测试</span>
+下次启动游戏时生效。其他保持原样。
+如果画面不对
+黑屏
+关闭游戏，重新启动，等一分钟。还是黑屏？换回设备自带的驱动，再试一次。如果那样也黑屏，就不是驱动的问题。
+黑色方块或纹理缺失
+请看上面你的模拟器的纹理设置。PanVK 不需要转换纹理。
+游戏闪退
+在模拟器中选择设备自带的驱动。PanVK 从不替换它，所以你随时可以换回去。
+有哪项设置在你的手机上起作用了吗？请到 <a href="https://discord.gg/2gEkPPxzh3" rel="noopener">FauxApps Discord</a> 告诉我，并注明手机、模拟器和驱动版本。
+设置于 2026-12-28 在各应用中查看。应用会更新，所以在你的版本中名称可能不同。
+<a href="/drivers/">faux123（Paul Reioux）的所有驱动</a>

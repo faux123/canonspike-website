@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<meta name="text-scale" content="scale">
+<title>Réglages PanVK : que choisir dans chaque émulateur</title>
+<meta name="description" content="Quels réglages choisir dans GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, la famille XenDroid et hakuX avec le pilote PanVK pour Mali. Pour chacun, vous voyez qui l'a vérifié.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Réglages PanVK : que choisir dans chaque émulateur">
+<meta property="og:description" content="Quels réglages choisir dans GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, la famille XenDroid et hakuX avec le pilote PanVK pour Mali. Pour chacun, vous voyez qui l'a vérifié.">
+<meta property="og:url" content="https://canonspike.com/drivers/fr/settings/">
+<meta name="theme-color" content="#0B1620">
+<link rel="canonical" href="https://canonspike.com/drivers/fr/settings/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="stylesheet" href="/drivers/drivers.css">
+<script type="module" src="/topbar.js"></script>
+<!-- i18n:alternates -->
+<link rel="alternate" hreflang="en" href="https://canonspike.com/drivers/settings/">
+<link rel="alternate" hreflang="es" href="https://canonspike.com/drivers/es/settings/">
+<link rel="alternate" hreflang="it" href="https://canonspike.com/drivers/it/settings/">
+<link rel="alternate" hreflang="fr" href="https://canonspike.com/drivers/fr/settings/">
+<link rel="alternate" hreflang="de" href="https://canonspike.com/drivers/de/settings/">
+<link rel="alternate" hreflang="ja" href="https://canonspike.com/drivers/ja/settings/">
+<link rel="alternate" hreflang="pt-BR" href="https://canonspike.com/drivers/pt/settings/">
+<link rel="alternate" hreflang="zh-Hans" href="https://canonspike.com/drivers/zh-cn/settings/">
+<link rel="alternate" hreflang="zh-Hant" href="https://canonspike.com/drivers/zh-tw/settings/">
+<link rel="alternate" hreflang="id" href="https://canonspike.com/drivers/id/settings/">
+<link rel="alternate" hreflang="ar" href="https://canonspike.com/drivers/ar/settings/">
+<link rel="alternate" hreflang="x-default" href="https://canonspike.com/drivers/settings/">
+<!-- /i18n:alternates -->
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site topbar"><div class="wrap">
+<a class="brand" href="/drivers/fr/">faux123 <b>drivers</b></a>
+<nav aria-label="Main">
+<a href="/drivers/fr/">Pilotes</a>
+<a href="#apps">Émulateurs</a>
+<a href="#trouble">Problèmes</a>
+</nav>
+<!-- i18n:menu --><details class="langmenu" translate="no"><summary aria-label="Langue: Français"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.5 3.9 5.5 3.9 9s-1.3 6.5-3.9 9c-2.6-2.5-3.9-5.5-3.9-9s1.3-6.5 3.9-9z"/></svg><span lang="fr">Français</span></summary><ul><li><a href="/drivers/settings/" hreflang="en" lang="en">English</a></li><li><a href="/drivers/es/settings/" hreflang="es" lang="es">Español</a></li><li><a href="/drivers/it/settings/" hreflang="it" lang="it">Italiano</a></li><li><a href="/drivers/fr/settings/" hreflang="fr" lang="fr" aria-current="true">Français</a></li><li><a href="/drivers/de/settings/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/drivers/ja/settings/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/drivers/pt/settings/" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="/drivers/zh-cn/settings/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/drivers/zh-tw/settings/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/drivers/id/settings/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/drivers/ar/settings/" hreflang="ar" lang="ar">العربية</a></li></ul></details><!-- /i18n:menu --></div></header>
+
+<main class="fam-mali" id="main"><div class="wrap">
+
+<section class="hero"><div class="aurora" aria-hidden="true"></div>
+<h1>PanVK, <span class="grad">bien réglé</span></h1>
+<p class="sub">Les quelques réglages qui comptent quand vous utilisez le pilote PanVK pour Mali dans un émulateur. Chaque ligne indique qui l'a vérifié.</p>
+</section>
+
+<h2 id="start">Commencez ici</h2>
+<ol class="steps">
+<li class="card"><p><b>Ajoutez le pilote.</b> Récupérez le fichier ZIP depuis le <a href="/drivers/fr/#panvk">téléchargement de PanVK</a> et choisissez-le dans votre émulateur. Ne le décompressez pas.</p></li>
+<li class="card"><p><b>Ne réglez que ce qui figure dans la liste de votre émulateur.</b> Laissez tout le reste tel quel.</p></li>
+<li class="card"><p><b>Essayez votre jeu.</b> Si l'image a un problème, changez une seule chose à la fois : vous saurez ce qui a aidé.</p></li>
+</ol>
+
+<h2 id="apps">Choisissez votre émulateur</h2>
+<nav class="jump" aria-labelledby="apps" translate="no">
+<a href="#gamenative">GameNative</a>
+<a href="#winlator">Winlator</a>
+<a href="#bannerlator">Bannerlator</a>
+<a href="#armsx2">ARMSX2</a>
+<a href="#armsx3">ARMSX3</a>
+<a href="#xendroid">XenDroid</a>
+<a href="#kiwi360">Kiwi360</a>
+<a href="#hakux">hakuX</a>
+</nav>
+<ul class="legend card">
+<li><span class="badge b-ok">Vérifié par moi</span><p>Je l'ai fait tourner sur un appareil que je possède. L'appareil et les versions sont indiqués.</p></li>
+<li><span class="badge b-try">Pas encore testé</span><p>Cela devrait aider, vu le fonctionnement de l'application. Personne ne l'a confirmé.</p></li>
+</ul>
+
+<article class="card emu" id="gamenative">
+<h3><span translate="no">GameNative</span></h3>
+<p class="for">Jeux Windows. Utilisez la version 1.4.3 ou une plus récente.</p>
+<ul class="sets">
+<li><span class="set" translate="no">Driver Manager</span><span class="val">Importez le fichier ZIP de PanVK, puis choisissez-le dans les réglages du jeu</span><span class="badge b-ok">Vérifié par moi</span></li>
+<li><span class="set" translate="no">DXVK Version</span><span class="val" translate="no">3.2.1</span><span class="badge b-ok">Vérifié par moi</span>
+<p>Pour les jeux DirectX 8 à 11.</p></li>
+<li><span class="set" translate="no">VKD3D Version</span><span class="val" translate="no">3.2</span><span class="badge b-ok">Vérifié par moi</span>
+<p>Pour les jeux DirectX 12.</p></li>
+<li><span class="set" translate="no">BCn Emulation</span><span class="val" translate="no">auto</span><span class="badge b-ok">Vérifié par moi</span>
+<p>PanVK lit lui-même ces textures compressées, il n'y a donc rien à convertir.</p></li>
+</ul>
+<p class="proof">Vérifié sur l'Anbernic RG557 (Mali-G615) avec des programmes de test, la préversion de GameNative 1.4.3 et une version de test de PanVK du 2026-12-26. Les vrais jeux et les autres puces Mali ne sont pas encore testés.</p>
+<p class="tip">Vous avez configuré un jeu avec un GameNative plus ancien ? Il garde ses anciennes versions. Ouvrez ses réglages et choisissez les deux versions ci-dessus.</p>
+</article>
+
+<article class="card emu" id="winlator">
+<h3><span translate="no">Winlator</span></h3>
+<p class="for">Jeux Windows. Pour la version 11.</p>
+<ul class="sets">
+<li><span class="set" translate="no">DXVK</span><span class="val">2.7.1 ou plus récent</span><span class="badge b-try">Pas encore testé</span>
+<p>Winlator peut choisir l'ancienne version 1.10.3, car il regarde le pilote d'origine de votre téléphone, pas PanVK.</p></li>
+<li><span class="set" translate="no">VKD3D</span><span class="val">3.0 ou plus récent</span><span class="badge b-try">Pas encore testé</span>
+<p>Seulement pour les jeux DirectX 12.</p></li>
+</ul>
+</article>
+
+<article class="card emu" id="bannerlator">
+<h3><span translate="no">Bannerlator</span></h3>
+<p class="for">Jeux Windows. Lu dans la version 3.5.0.</p>
+<ul class="sets">
+<li><span class="set" translate="no">Mali (PanVK) mode</span><span class="val">Désactivé</span><span class="badge b-try">Pas encore testé</span>
+<p>Ce mode est fait pour le pilote PanVK d'un autre développeur. Avec le mien, il peut provoquer des scintillements ou des déchirures de l'image.</p></li>
+<li><span class="set" translate="no">BCn Emulation</span><span class="val" translate="no">none</span><span class="badge b-try">Pas encore testé</span>
+<p>Vérifiez ce réglage juste après avoir désactivé le mode, car l'application peut le changer de nouveau. Bannerlator avertit que la conversion des textures peut bloquer le téléphone.</p></li>
+<li><span class="set" translate="no">DXVK Version</span><span class="val">2.7.1 ou plus récent</span><span class="badge b-try">Pas encore testé</span></li>
+<li><span class="set" translate="no">VKD3D Version</span><span class="val">3.0 ou plus récent</span><span class="badge b-try">Pas encore testé</span>
+<p>Seulement pour les jeux DirectX 12.</p></li>
+</ul>
+</article>
+
+<article class="card emu" id="armsx2">
+<h3><span translate="no">ARMSX2</span></h3>
+<p class="for">Jeux PlayStation 2.</p>
+<ul class="sets">
+<li><span class="set" translate="no">Graphics API</span><span class="val" translate="no">Vulkan</span><span class="badge b-ok">Vérifié par moi</span>
+<p>Ne laissez pas Auto. Auto peut choisir OpenGL, et PanVK n'est alors pas utilisé du tout.</p></li>
+<li><span class="set" translate="no">Force Framebuffer Fetch (MediaTek Mali)</span><span class="val">Activé, pour essayer</span><span class="badge b-try">Pas encore testé</span>
+<p>Seulement pour les téléphones MediaTek et le Mali-G57. Cela peut accélérer les jeux lents. Si des textures deviennent noires ou disparaissent, désactivez-le.</p></li>
+</ul>
+<p class="proof">Auto a choisi OpenGL sur la GameForce Ace (Mali-G610) avec ARMSX2 2.9.1 le 2026-11-03.</p>
+</article>
+
+<article class="card emu" id="armsx3">
+<h3><span translate="no">ARMSX3</span></h3>
+<p class="for">Jeux PlayStation 3.</p>
+<ul class="sets">
+<li><span class="set" translate="no">VRAM Allocation Limit</span><span class="val">3072 ou 4096</span><span class="badge b-try">Pas encore testé</span>
+<p>Seulement si un jeu reste noir après son lancement. Cela a aidé dans God of War Collection sur un appareil à graphismes Adreno. Personne ne l'a essayé avec PanVK.</p></li>
+</ul>
+</article>
+
+<article class="card emu" id="xendroid">
+<h3><span translate="no">XenDroid, Xendroid Plus</span></h3>
+<p class="for">Jeux Xbox 360.</p>
+<ul class="sets">
+<li><span class="set" translate="no">Avoid geometry shaders</span><span class="val">Activé</span><span class="badge b-try">Pas encore testé</span>
+<p>Il est activé dès le départ. Laissez-le ainsi, car l'autre méthode donne plus de travail à une puce Mali.</p></li>
+<li><span class="set" translate="no">Vulkan shader objects (EXT)</span><span class="val">Désactivé</span><span class="badge b-try">Pas encore testé</span>
+<p>Seulement dans Xendroid Plus. PanVK n'a pas cette fonction.</p></li>
+</ul>
+<p class="proof">Un joueur a fait tourner Far Cry Classic avec PanVK 1.1.8 sur un Mali-G77, là où le pilote d'origine du téléphone plantait : <a href="https://github.com/phforner0/Xendroid-Plus/issues/143" rel="noopener">retour du joueur</a>. Problème connu : sur la même puce, il manque des menus et du texte à un joueur avec PanVK 1.1.9 : <a href="https://github.com/phforner0/Xendroid-Plus/issues/168" rel="noopener">retour du joueur</a>.</p>
+</article>
+
+<article class="card emu" id="kiwi360">
+<h3><span translate="no">Kiwi360</span></h3>
+<p class="for">Jeux Xbox 360.</p>
+<p class="none">Ajoutez le pilote et laissez le reste tel quel. Je ne connais aucun réglage qui aide PanVK ici.</p>
+</article>
+
+<article class="card emu" id="hakux">
+<h3><span translate="no">hakuX</span></h3>
+<p class="for">Jeux de la première Xbox.</p>
+<ul class="sets">
+<li><span class="set" translate="no">GPU driver</span><span class="val">Ajoutez un pilote, puis choisissez le fichier ZIP de PanVK</span><span class="badge b-try">Pas encore testé</span>
+<p>Le changement s'applique au prochain lancement d'un jeu. Laissez le reste tel quel.</p></li>
+</ul>
+</article>
+
+<h2 id="trouble">Si l'image a un problème</h2>
+<div class="try">
+<div><h3>Écran noir</h3><p>Fermez le jeu, relancez-le et attendez une minute. Toujours noir ? Revenez au pilote d'origine de votre appareil et réessayez le jeu. S'il reste noir là aussi, le pilote n'est pas en cause.</p></div>
+<div><h3>Carrés noirs ou textures manquantes</h3><p>Regardez plus haut le réglage des textures de votre émulateur. PanVK n'a pas besoin de textures converties.</p></div>
+<div><h3>Le jeu se ferme</h3><p>Choisissez le pilote d'origine de votre appareil dans l'émulateur. PanVK ne le remplace jamais, vous pouvez donc toujours revenir en arrière.</p></div>
+</div>
+<p class="sub after">Un réglage a aidé sur votre téléphone ? Dites-le-moi sur le <a href="https://discord.gg/2gEkPPxzh3" rel="noopener">Discord FauxApps</a>, avec votre téléphone, l'émulateur et la version du pilote.</p>
+
+</div></main>
+
+<footer class="site"><div class="wrap">
+<p>Réglages lus dans les applications le 2026-12-28. Les applications changent, un nom peut donc être différent dans votre version.</p>
+<p><a href="/drivers/fr/">Tous les pilotes de faux123 (Paul Reioux)</a></p>
+<!-- i18n:languages --><nav class="langs" translate="no" aria-label="Languages"><a href="/drivers/settings/" lang="en">English</a><a href="/drivers/es/settings/" lang="es">Español</a><a href="/drivers/it/settings/" lang="it">Italiano</a><a href="/drivers/fr/settings/" lang="fr" aria-current="true">Français</a><a href="/drivers/de/settings/" lang="de">Deutsch</a><a href="/drivers/ja/settings/" lang="ja">日本語</a><a href="/drivers/pt/settings/" lang="pt-BR">Português</a><a href="/drivers/zh-cn/settings/" lang="zh-Hans">简体中文</a><a href="/drivers/zh-tw/settings/" lang="zh-Hant">繁體中文</a><a href="/drivers/id/settings/" lang="id">Bahasa Indonesia</a><a href="/drivers/ar/settings/" lang="ar">العربية</a></nav><!-- /i18n:languages --></div></footer>
+</body>
+</html>

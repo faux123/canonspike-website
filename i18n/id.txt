@@ -53,8 +53,8 @@ DroidDeck menjalankan klien Steam untuk Linux di Android dan butuh dua driver: s
 PanVK · Mali
 PanVK untuk Mali
 Untuk perangkat Arm Mali. Dibuat di tujuh perangkat yang saya miliki: POCO X7 Pro (Mali-G720), Google Pixel 7 (Mali-G710), GameForce Ace (Mali-G610), Retroid Pocket 4 Pro (Mali-G77), Anbernic RG556 (Mali-G57), Anbernic RG557 (Mali-G615), dan Anbernic RG DS (Mali-G52).
-<a class="btn" href="https://github.com/faux123/panvk-faux123-driver-ace/releases" rel="noopener">Unduh</a><span class="ver" hidden>Rilis publik terbaru
-Satu file untuk setiap chip Mali yang dikenalnya. Driver ini mengenali chip tempatnya berjalan dan hanya menyalakan perbaikan yang dibutuhkan chip itu, dan saya menguji setiap rilis di ketujuh perangkat saya. Pemain juga sudah menjalankannya di chip yang tidak saya miliki, seperti Mali-G715 di Pixel 8a dan Pixel 9 Chip yang sama adalah pertanda baik, bukan janji. Hasil pemain di bawah berasal dari unduhan per chip sebelum v1.0.0.
+<a class="btn" href="https://github.com/faux123/panvk-faux123-driver-ace/releases" rel="noopener">Unduh</a><a class="btn alt" href="/drivers/settings/">Pengaturan untuk emulator Anda</a><span class="ver" hidden>Rilis publik terbaru
+Satu file untuk setiap chip Mali yang dikenalnya. Driver ini mengenali chip tempatnya berjalan dan hanya menyalakan perbaikan yang dibutuhkan chip itu, dan saya menguji setiap rilis di ketujuh perangkat saya. Pemain juga sudah menjalankannya di chip yang tidak saya miliki, seperti Mali-G715 di Pixel 8a dan Pixel 9. Chip yang sama adalah pertanda baik, bukan janji. Hasil pemain di bawah berasal dari unduhan per chip sebelum v1.0.0.
 <span class="badge b-home">Dikembangkan di</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1060">Hasil tes</a></span>
 <span class="badge b-home">Dikembangkan di</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1059">Hasil tes</a></span>
 <span class="badge b-home">Dikembangkan di</span><span class="src"><a href="https://fauxvkdb.canonspike.com/report/1061">Hasil tes</a></span>
@@ -79,7 +79,7 @@ Perangkat Unisoc T820 lainnya
 RG556 dengan software bawaan (punya saya memakai kernel kustom)
 Cara memakai
 Unduh drivernya. Berupa satu file ZIP. Jangan diekstrak.
-Buka emulator atau launcher game yang bisa memuat driver kustom (misalnya Winlator, GameNative, atau Eden), cari pengaturan driver grafisnya, lalu pilih file ZIP tersebut. Di DroidDeck, pakai unduhan untuk DroidDeck: buka Components, ketuk Import .zip, lalu pilih file tersebut.
+Buka emulator atau launcher game yang bisa memuat driver kustom (misalnya Winlator, GameNative, atau Eden), cari pengaturan driver grafisnya, lalu pilih file ZIP tersebut. Di DroidDeck, pakai unduhan untuk DroidDeck: buka Components, ketuk Import .zip, lalu pilih file tersebut. Untuk PanVK, lihat <a href="/drivers/settings/">pengaturan mana yang perlu dipilih</a>.
 Ingin memeriksanya dulu, atau menambahkan perangkat Anda ke halaman ini? Jalankan cek driver di <a href="https://play.google.com/store/apps/details?id=com.faux.vktest" rel="noopener">FauxVkTest</a> lalu unggah hasilnya ke <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>.
 Driver-driver ini tanpa dukungan. Sebuah driver bisa lebih baik daripada driver bawaan perangkat Anda di satu game dan lebih buruk di game lain. Driver bawaan perangkat Anda tetap terpasang, dan semua aplikasi lain tetap memakainya.
 Aplikasi dari pengembang yang sama
@@ -121,3 +121,61 @@ Untuk Android dan iPhone
 <span class="soonbadge"><img src="/drivers/img/google-play.webp" width="161" height="48" alt="Segera hadir di Google Play: Face Trend" loading="lazy"><span>Segera hadir</span></span><span class="soonbadge"><img src="/drivers/img/app-store.svg" width="144" height="48" alt="Segera hadir di App Store: Face Trend" loading="lazy"><span>Segera hadir</span></span>
 Driver oleh faux123 (Paul Reioux). Hasil perangkat berasal dari <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>, per 2026-10-15.
 <a href="/">canonspike.com</a>
+Pengaturan PanVK: apa yang dipilih di setiap emulator
+Pengaturan yang perlu dipilih di GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, keluarga XenDroid, dan hakuX saat memakai driver PanVK untuk Mali. Di setiap pengaturan tertulis siapa yang sudah memeriksanya.
+<a class="skip" href="#main">Langsung ke konten</a>
+Emulator
+Masalah
+PanVK, <span class="grad">diatur dengan benar</span>
+Beberapa pengaturan yang penting saat Anda memakai driver PanVK untuk Mali di emulator. Setiap baris menyebutkan siapa yang sudah memeriksanya.
+Mulai di sini
+<b>Tambahkan driver.</b> Ambil file ZIP dari <a href="/drivers/#panvk">unduhan PanVK</a> lalu pilih file itu di emulator Anda. Jangan diekstrak.
+<b>Atur hanya yang ada di daftar emulator Anda.</b> Biarkan yang lain apa adanya.
+<b>Coba game Anda.</b> Jika ada yang terlihat salah, ubah satu hal setiap kali, supaya Anda tahu apa yang membantu.
+Pilih emulator Anda
+<span class="badge b-ok">Sudah saya periksa</span>
+Saya menjalankannya di perangkat milik saya. Perangkat dan versinya disebutkan.
+Seharusnya membantu, melihat cara kerja aplikasinya. Belum ada yang memastikannya.
+Game Windows. Gunakan versi 1.4.3 atau yang lebih baru.
+<span class="val">Impor file ZIP PanVK, lalu pilih di pengaturan game</span><span class="badge b-ok">Sudah saya periksa</span>
+Untuk game DirectX 8 sampai 11.
+Untuk game DirectX 12.
+PanVK membaca sendiri tekstur terkompresi ini, jadi tidak ada yang perlu dikonversi.
+Diperiksa di Anbernic RG557 (Mali-G615) dengan program uji, prarilis GameNative 1.4.3, dan build uji PanVK dari 2026-12-26. Game sungguhan dan chip Mali lain belum diuji.
+Pernah menyiapkan game dengan GameNative yang lebih lama? Game itu tetap memakai versi lamanya. Buka pengaturannya dan pilih kedua versi di atas.
+Game Windows. Untuk versi 11.
+<span class="val">2.7.1 atau yang lebih baru</span><span class="badge b-try">Belum diuji</span>
+Winlator bisa memilih versi lama 1.10.3 karena yang dilihatnya adalah driver bawaan ponsel, bukan PanVK.
+<span class="val">3.0 atau yang lebih baru</span><span class="badge b-try">Belum diuji</span>
+Hanya untuk game DirectX 12.
+Game Windows. Dibaca di versi 3.5.0.
+<span class="val">Mati</span><span class="badge b-try">Belum diuji</span>
+Mode ini dibuat untuk driver PanVK dari pengembang lain. Dengan driver saya, mode ini bisa menyebabkan kedipan atau gambar terpotong.
+Periksa ini segera setelah mode dimatikan, karena aplikasi mungkin mengubahnya kembali. Bannerlator memperingatkan bahwa mengonversi tekstur bisa membuat ponsel macet.
+Game PlayStation 2.
+Jangan biarkan di Auto. Auto bisa memilih OpenGL, dan PanVK jadi tidak dipakai sama sekali.
+<span class="val">Nyala, sebagai percobaan</span><span class="badge b-try">Belum diuji</span>
+Hanya untuk ponsel MediaTek dan Mali-G57. Ini bisa mempercepat game yang lambat. Jika tekstur menjadi hitam atau hilang, matikan lagi.
+Auto memilih OpenGL di GameForce Ace (Mali-G610) dengan ARMSX2 2.9.1 pada 2026-11-03.
+Game PlayStation 3.
+<span class="val">3072 atau 4096</span><span class="badge b-try">Belum diuji</span>
+Hanya jika game tetap hitam setelah dibuka. Ini membantu di God of War Collection pada perangkat dengan grafis Adreno. Belum ada yang mencobanya dengan PanVK.
+Game Xbox 360.
+<span class="val">Nyala</span><span class="badge b-try">Belum diuji</span>
+Sejak awal sudah nyala. Biarkan begitu, karena cara lainnya memberi chip Mali lebih banyak kerja.
+Hanya di Xendroid Plus. PanVK tidak punya fitur ini.
+Seorang pemain berhasil menjalankan Far Cry Classic dengan PanVK 1.1.8 di Mali-G77, sedangkan driver bawaan ponselnya crash: <a href="https://github.com/phforner0/Xendroid-Plus/issues/143" rel="noopener">laporan pemain</a>. Masalah yang diketahui: di chip yang sama, seorang pemain kehilangan menu dan teks dengan PanVK 1.1.9: <a href="https://github.com/phforner0/Xendroid-Plus/issues/168" rel="noopener">laporan pemain</a>.
+Tambahkan driver dan biarkan yang lain apa adanya. Saya tidak tahu ada pengaturan yang membantu PanVK di sini.
+Game untuk Xbox pertama.
+<span class="val">Tambahkan driver, lalu pilih file ZIP PanVK</span><span class="badge b-try">Belum diuji</span>
+Berlaku saat Anda memulai game berikutnya. Biarkan yang lain apa adanya.
+Jika ada yang terlihat salah
+Layar hitam
+Tutup game, buka lagi, dan tunggu satu menit. Masih hitam? Kembali ke driver bawaan perangkat dan coba game itu sekali lagi. Jika di sana juga hitam, penyebabnya bukan driver.
+Kotak hitam atau tekstur hilang
+Lihat pengaturan tekstur emulator Anda di atas. PanVK tidak memerlukan tekstur yang dikonversi.
+Game tertutup sendiri
+Pilih driver bawaan perangkat di emulator. PanVK tidak pernah menggantikannya, jadi Anda selalu bisa kembali.
+Ada pengaturan yang membantu di ponsel Anda? Beri tahu saya di <a href="https://discord.gg/2gEkPPxzh3" rel="noopener">Discord FauxApps</a>, dengan menyebutkan ponsel, emulator, dan versi drivernya.
+Pengaturan dibaca di aplikasi pada 2026-12-28. Aplikasi berubah, jadi namanya bisa berbeda di versi Anda.
+<a href="/drivers/">Semua driver oleh faux123 (Paul Reioux)</a>
