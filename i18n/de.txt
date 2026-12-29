@@ -122,7 +122,7 @@ Für Android und iPhone
 Treiber von faux123 (Paul Reioux). Die Geräteergebnisse stammen aus <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>, Stand 2026-10-15.
 <a href="/">canonspike.com</a>
 PanVK-Einstellungen: was du in jedem Emulator wählst
-Welche Einstellungen du in GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, der XenDroid-Familie und hakuX wählst, wenn du den PanVK-Treiber für Mali nutzt. Bei jeder steht, wer sie geprüft hat.
+Welche Einstellungen du in GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, Eden, Peanuts Native, Swap2-Native, der XenDroid-Familie und hakuX wählst, wenn du den PanVK-Treiber für Mali nutzt. Bei jeder steht, wer sie geprüft hat.
 <a class="skip" href="#main">Zum Inhalt springen</a>
 Emulatoren
 Probleme
@@ -135,6 +135,8 @@ So fängst du an
 Wähle deinen Emulator
 <span class="badge b-ok">Von mir geprüft</span>
 Ich habe es auf einem Gerät ausgeführt, das ich besitze. Gerät und Versionen stehen dabei.
+<span class="badge b-part">Von Spielern gemeldet</span>
+Ein Spieler hat es mir berichtet. Ich habe es nicht selbst geprüft.
 So wie die App arbeitet, sollte es helfen. Bestätigt hat es noch niemand.
 Windows-Spiele. Nimm Version 1.4.3 oder neuer.
 <span class="val">Importiere die PanVK-ZIP-Datei und wähle sie dann in den Einstellungen des Spiels aus</span><span class="badge b-ok">Von mir geprüft</span>
@@ -169,6 +171,32 @@ Füge den Treiber hinzu und lass den Rest, wie er ist. Ich kenne hier keine Eins
 Spiele für die erste Xbox.
 <span class="val">Füge einen Treiber hinzu und wähle dann die PanVK-ZIP-Datei</span><span class="badge b-try">Noch nicht getestet</span>
 Es gilt ab dem nächsten Start eines Spiels. Lass den Rest, wie er ist.
+Switch-Spiele. Namen aus dem öffentlichen Quellcode der App.
+<span class="val">Installiere die PanVK-ZIP-Datei und wähle sie dann aus</span><span class="badge b-part">Von Spielern gemeldet</span>
+Ein Spieler hat es mit PanVK 2.1.0 Beta 1 auf einem Mali-G615 benutzt. Zwei weitere nutzen es auf anderen Mali-Smartphones und haben noch Probleme.
+<span class="val">Fast. Accurate, wenn Effekte fehlen</span><span class="badge b-try">Noch nicht getestet</span>
+Laut App reicht Fast für die meisten Spiele.
+<span class="val">Default. Balanced, wenn Objekte flackern</span><span class="badge b-try">Noch nicht getestet</span>
+Laut App kann Balanced manche Spiele reparieren.
+Die App speichert fertige Shader, dadurch ruckeln Spiele weniger.
+<span class="val">Aus. An, wenn ein Spiel stark ruckelt</span><span class="badge b-try">Noch nicht getestet</span>
+Es kann Ruckeln verringern, aber die App warnt vor Bildfehlern.
+Neuere Versionen von PanVK sind hier noch nicht getestet.
+Switch-Spiele. Gelesen in Version 0.2.3.
+<span class="val">Füge die PanVK-ZIP-Datei hinzu, tippe auf Install und wähle sie dann aus</span><span class="badge b-ok">Von mir geprüft</span>
+Du brauchst ihn. Mit dem eigenen Treiber meines Pixel 7 meldete die App, dass nichts gezeichnet wird.
+Bei 0.5x wurde das Bild eines Spiels weiß und blau. Bei 1x stimmte es.
+Es ist von Anfang an eingeschaltet. Lass es an, dann ruckeln Spiele beim nächsten Start weniger.
+Der Treiber wurde am 2026-12-03 auf dem Google Pixel 7 (Mali-G710) mit Peanuts Native 0.1.8 geprüft, die Auflösung am 2026-12-21 auf dem Retroid Pocket 4 Pro (Mali-G77) mit PanVK 2.1.0 Beta 11. Neuere Versionen von PanVK sind hier noch nicht getestet.
+Switch-2-Spiele. Gelesen in Version 0.2.7 Beta.
+Andere Upscaler zeigten bei diesem Spieler ein falsches Bild.
+Bei 720p blieb das Bild bei diesem Spieler schwarz.
+<span class="val">An, wenn sich die App von selbst schließt</span><span class="badge b-try">Noch nicht getestet</span>
+Es braucht freien Speicherplatz und schreibt viel darauf.
+<span class="val">Softer, wenn sich die App von selbst schließt</span><span class="badge b-try">Noch nicht getestet</span>
+Es spart Arbeitsspeicher. Große Texturen sehen etwas weicher aus.
+<span class="val">Die andere Auswahl, wenn sich die App beim Laden einer Szene schließt</span><span class="badge b-try">Noch nicht getestet</span>
+Alle drei Meldungen stammen von einem Spieler auf Discord, mit einem Spiel, auf einem POCO X7 Pro (Mali-G720) mit Swap2-Native 0.2.7 und PanVK 2.1.0 Beta 16. Neuere Versionen von PanVK sind hier noch nicht getestet.
 Wenn etwas falsch aussieht
 Schwarzer Bildschirm
 Beende das Spiel, starte es noch einmal und warte eine Minute. Immer noch schwarz? Wechsle zurück zum eigenen Treiber deines Geräts und probier das Spiel noch einmal. Bleibt es auch dort schwarz, liegt es nicht am Treiber.

@@ -6,10 +6,10 @@
 <meta name="color-scheme" content="dark light">
 <meta name="text-scale" content="scale">
 <title>PanVK settings: what to choose in each emulator</title>
-<meta name="description" content="Which settings to choose in GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, the XenDroid family, and hakuX when you use the PanVK driver for Mali. Each one says who has checked it.">
+<meta name="description" content="Which settings to choose in GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, Eden, Peanuts Native, Swap2-Native, the XenDroid family, and hakuX when you use the PanVK driver for Mali. Each one says who has checked it.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="PanVK settings: what to choose in each emulator">
-<meta property="og:description" content="Which settings to choose in GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, the XenDroid family, and hakuX when you use the PanVK driver for Mali. Each one says who has checked it.">
+<meta property="og:description" content="Which settings to choose in GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, Eden, Peanuts Native, Swap2-Native, the XenDroid family, and hakuX when you use the PanVK driver for Mali. Each one says who has checked it.">
 <meta property="og:url" content="https://canonspike.com/drivers/settings/">
 <meta name="theme-color" content="#0B1620">
 <link rel="canonical" href="https://canonspike.com/drivers/settings/">
@@ -68,9 +68,13 @@
 <a href="#xendroid">XenDroid</a>
 <a href="#kiwi360">Kiwi360</a>
 <a href="#hakux">hakuX</a>
+<a href="#eden">Eden</a>
+<a href="#peanuts-native">Peanuts Native</a>
+<a href="#swap2-native">Swap2-Native</a>
 </nav>
 <ul class="legend card">
 <li><span class="badge b-ok">Checked by me</span><p>I ran it on a device I own. The line names the device and the versions.</p></li>
+<li><span class="badge b-part">Players report it</span><p>A player told me so. I have not checked it myself.</p></li>
 <li><span class="badge b-try">Not tested yet</span><p>It should help, going by how the app works. Nobody has confirmed it.</p></li>
 </ul>
 
@@ -161,6 +165,56 @@
 <li><span class="set" translate="no">GPU driver</span><span class="val">Add a driver, then choose the PanVK ZIP file</span><span class="badge b-try">Not tested yet</span>
 <p>It takes effect the next time you start a game. Leave the rest as it is.</p></li>
 </ul>
+</article>
+
+<article class="card emu" id="eden">
+<h3><span translate="no">Eden</span></h3>
+<p class="for">Switch games. Names read in the app's public source.</p>
+<ul class="sets">
+<li><span class="set" translate="no">GPU driver manager</span><span class="val">Install the PanVK ZIP file, then choose it</span><span class="badge b-part">Players report it</span>
+<p>One player ran it with PanVK 2.1.0 beta 1 on a Mali-G615. Two more use it on other Mali phones and still have problems.</p></li>
+<li><span class="set" translate="no">GPU Mode</span><span class="val">Fast. Accurate if effects are missing</span><span class="badge b-try">Not tested yet</span>
+<p>The app says that Fast is fine for most games.</p></li>
+<li><span class="set" translate="no">GPU Fence Behavior</span><span class="val">Default. Balanced if objects flicker</span><span class="badge b-try">Not tested yet</span>
+<p>The app says that Balanced may fix some games.</p></li>
+<li><span class="set" translate="no">Disk shader cache</span><span class="val">On</span><span class="badge b-try">Not tested yet</span>
+<p>The app saves finished shaders, so games stutter less.</p></li>
+<li><span class="set" translate="no">Use asynchronous shaders</span><span class="val">Off. On if a game stutters a lot</span><span class="badge b-try">Not tested yet</span>
+<p>It can cut stutter, but the app warns of picture errors.</p></li>
+</ul>
+<p class="proof">Newer versions of PanVK are not tested here yet.</p>
+</article>
+
+<article class="card emu" id="peanuts-native">
+<h3><span translate="no">Peanuts Native</span></h3>
+<p class="for">Switch games. Read in version 0.2.3.</p>
+<ul class="sets">
+<li><span class="set" translate="no">GPU driver</span><span class="val">Add the PanVK ZIP file, tap Install, then choose it</span><span class="badge b-ok">Checked by me</span>
+<p>You need it. With my Pixel 7's own driver, the app said that nothing is drawn.</p></li>
+<li><span class="set" translate="no">Resolution scale</span><span class="val" translate="no">1x</span><span class="badge b-ok">Checked by me</span>
+<p>At 0.5x, the picture of one game turned white and blue. At 1x it was right.</p></li>
+<li><span class="set" translate="no">Learn shaders while playing</span><span class="val">On</span><span class="badge b-try">Not tested yet</span>
+<p>It is on from the start. Leave it on, so games stutter less the next time you start them.</p></li>
+</ul>
+<p class="proof">The driver was checked on the Google Pixel 7 (Mali-G710) with Peanuts Native 0.1.8 on 2026-12-03, the resolution on the Retroid Pocket 4 Pro (Mali-G77) with PanVK 2.1.0 beta 11 on 2026-12-21. Newer versions of PanVK are not tested here yet.</p>
+</article>
+
+<article class="card emu" id="swap2-native">
+<h3><span translate="no">Swap2-Native</span></h3>
+<p class="for">Switch 2 games. Read in version 0.2.7 beta.</p>
+<ul class="sets">
+<li><span class="set" translate="no">GPU driver</span><span class="val">Install the PanVK ZIP file, then choose it</span><span class="badge b-part">Players report it</span></li>
+<li><span class="set" translate="no">Upscaler</span><span class="val" translate="no">FSR 1</span><span class="badge b-part">Players report it</span>
+<p>Other upscalers gave this player a wrong picture.</p></li>
+<li><span class="set" translate="no">Game resolution</span><span class="val" translate="no">540p</span><span class="badge b-part">Players report it</span>
+<p>At 720p the picture stayed black for this player.</p></li>
+<li><span class="set" translate="no">RAM saver (uses storage)</span><span class="val">On, if the app closes by itself</span><span class="badge b-try">Not tested yet</span>
+<p>It needs free storage and writes a lot to it.</p></li>
+<li><span class="set" translate="no">Texture detail</span><span class="val">Softer, if the app closes by itself</span><span class="badge b-try">Not tested yet</span>
+<p>It saves memory. Large textures look a little softer.</p></li>
+<li><span class="set" translate="no">GPU memory sharing</span><span class="val">The other choice, if the app closes when a scene loads</span><span class="badge b-try">Not tested yet</span></li>
+</ul>
+<p class="proof">All three reports come from one player on Discord, with one game, on a POCO X7 Pro (Mali-G720) with Swap2-Native 0.2.7 and PanVK 2.1.0 beta 16. Newer versions of PanVK are not tested here yet.</p>
 </article>
 
 <h2 id="trouble">If something looks wrong</h2>

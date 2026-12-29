@@ -122,7 +122,7 @@ Pour Android et iPhone
 Pilotes de faux123 (Paul Reioux). Les résultats par appareil proviennent de <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>, état au 2026-10-15.
 <a href="/">canonspike.com</a>
 Réglages PanVK : que choisir dans chaque émulateur
-Quels réglages choisir dans GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, la famille XenDroid et hakuX avec le pilote PanVK pour Mali. Pour chacun, vous voyez qui l'a vérifié.
+Quels réglages choisir dans GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, Eden, Peanuts Native, Swap2-Native, la famille XenDroid et hakuX avec le pilote PanVK pour Mali. Pour chacun, vous voyez qui l'a vérifié.
 <a class="skip" href="#main">Aller au contenu</a>
 Émulateurs
 Problèmes
@@ -135,6 +135,8 @@ Commencez ici
 Choisissez votre émulateur
 <span class="badge b-ok">Vérifié par moi</span>
 Je l'ai fait tourner sur un appareil que je possède. L'appareil et les versions sont indiqués.
+<span class="badge b-part">Signalé par des joueurs</span>
+Un joueur me l'a dit. Je ne l'ai pas vérifié moi-même.
 Cela devrait aider, vu le fonctionnement de l'application. Personne ne l'a confirmé.
 Jeux Windows. Utilisez la version 1.4.3 ou une plus récente.
 <span class="val">Importez le fichier ZIP de PanVK, puis choisissez-le dans les réglages du jeu</span><span class="badge b-ok">Vérifié par moi</span>
@@ -169,6 +171,32 @@ Ajoutez le pilote et laissez le reste tel quel. Je ne connais aucun réglage qui
 Jeux de la première Xbox.
 <span class="val">Ajoutez un pilote, puis choisissez le fichier ZIP de PanVK</span><span class="badge b-try">Pas encore testé</span>
 Le changement s'applique au prochain lancement d'un jeu. Laissez le reste tel quel.
+Jeux Switch. Noms lus dans le code source public de l'application.
+<span class="val">Installez le fichier ZIP de PanVK, puis choisissez-le</span><span class="badge b-part">Signalé par des joueurs</span>
+Un joueur l'a utilisé avec PanVK 2.1.0 bêta 1 sur un Mali-G615. Deux autres l'utilisent sur d'autres téléphones Mali et ont encore des problèmes.
+<span class="val">Fast. Accurate s'il manque des effets</span><span class="badge b-try">Pas encore testé</span>
+Selon l'application, Fast suffit pour la plupart des jeux.
+<span class="val">Default. Balanced si des objets clignotent</span><span class="badge b-try">Pas encore testé</span>
+Selon l'application, Balanced peut corriger certains jeux.
+L'application garde les shaders déjà préparés, les jeux saccadent donc moins.
+<span class="val">Désactivé. Activé si un jeu saccade beaucoup</span><span class="badge b-try">Pas encore testé</span>
+Cela peut réduire les saccades, mais l'application prévient d'erreurs d'image.
+Les versions plus récentes de PanVK ne sont pas encore testées ici.
+Jeux Switch. Lu dans la version 0.2.3.
+<span class="val">Ajoutez le fichier ZIP de PanVK, touchez Install, puis choisissez-le</span><span class="badge b-ok">Vérifié par moi</span>
+Il vous le faut. Avec le pilote d'origine de mon Pixel 7, l'application indiquait que rien n'est affiché.
+À 0.5x, l'image d'un jeu est devenue blanche et bleue. À 1x, elle était correcte.
+Il est activé dès le départ. Laissez-le ainsi : les jeux saccaderont moins au prochain lancement.
+Le pilote a été vérifié sur le Google Pixel 7 (Mali-G710) avec Peanuts Native 0.1.8 le 2026-12-03, la résolution sur la Retroid Pocket 4 Pro (Mali-G77) avec PanVK 2.1.0 bêta 11 le 2026-12-21. Les versions plus récentes de PanVK ne sont pas encore testées ici.
+Jeux Switch 2. Lu dans la version 0.2.7 bêta.
+Avec d'autres modes de mise à l'échelle, ce joueur avait une image fausse.
+En 720p, l'image restait noire chez ce joueur.
+<span class="val">Activé, si l'application se ferme toute seule</span><span class="badge b-try">Pas encore testé</span>
+Il faut de l'espace libre, et beaucoup de données y sont écrites.
+<span class="val">Softer, si l'application se ferme toute seule</span><span class="badge b-try">Pas encore testé</span>
+Cela économise de la mémoire. Les grandes textures sont un peu plus douces.
+<span class="val">L'autre choix, si l'application se ferme au chargement d'une scène</span><span class="badge b-try">Pas encore testé</span>
+Les trois retours viennent d'un seul joueur sur Discord, avec un seul jeu, sur un POCO X7 Pro (Mali-G720) avec Swap2-Native 0.2.7 et PanVK 2.1.0 bêta 16. Les versions plus récentes de PanVK ne sont pas encore testées ici.
 Si l'image a un problème
 Écran noir
 Fermez le jeu, relancez-le et attendez une minute. Toujours noir ? Revenez au pilote d'origine de votre appareil et réessayez le jeu. S'il reste noir là aussi, le pilote n'est pas en cause.

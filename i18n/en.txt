@@ -122,7 +122,7 @@ For Android and iPhone
 Drivers by faux123 (Paul Reioux). Device results come from <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>, as of 2026-10-15.
 <a href="/">canonspike.com</a>
 PanVK settings: what to choose in each emulator
-Which settings to choose in GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, the XenDroid family, and hakuX when you use the PanVK driver for Mali. Each one says who has checked it.
+Which settings to choose in GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, Eden, Peanuts Native, Swap2-Native, the XenDroid family, and hakuX when you use the PanVK driver for Mali. Each one says who has checked it.
 <a class="skip" href="#main">Skip to content</a>
 Emulators
 Trouble
@@ -135,6 +135,8 @@ Start here
 Choose your emulator
 <span class="badge b-ok">Checked by me</span>
 I ran it on a device I own. The line names the device and the versions.
+<span class="badge b-part">Players report it</span>
+A player told me so. I have not checked it myself.
 It should help, going by how the app works. Nobody has confirmed it.
 Windows games. Use version 1.4.3 or newer.
 <span class="val">Import the PanVK ZIP file, then choose it in the game's settings</span><span class="badge b-ok">Checked by me</span>
@@ -169,6 +171,32 @@ Add the driver and leave the rest as it is. I know of no setting that helps PanV
 Games for the first Xbox.
 <span class="val">Add a driver, then choose the PanVK ZIP file</span><span class="badge b-try">Not tested yet</span>
 It takes effect the next time you start a game. Leave the rest as it is.
+Switch games. Names read in the app's public source.
+<span class="val">Install the PanVK ZIP file, then choose it</span><span class="badge b-part">Players report it</span>
+One player ran it with PanVK 2.1.0 beta 1 on a Mali-G615. Two more use it on other Mali phones and still have problems.
+<span class="val">Fast. Accurate if effects are missing</span><span class="badge b-try">Not tested yet</span>
+The app says that Fast is fine for most games.
+<span class="val">Default. Balanced if objects flicker</span><span class="badge b-try">Not tested yet</span>
+The app says that Balanced may fix some games.
+The app saves finished shaders, so games stutter less.
+<span class="val">Off. On if a game stutters a lot</span><span class="badge b-try">Not tested yet</span>
+It can cut stutter, but the app warns of picture errors.
+Newer versions of PanVK are not tested here yet.
+Switch games. Read in version 0.2.3.
+<span class="val">Add the PanVK ZIP file, tap Install, then choose it</span><span class="badge b-ok">Checked by me</span>
+You need it. With my Pixel 7's own driver, the app said that nothing is drawn.
+At 0.5x, the picture of one game turned white and blue. At 1x it was right.
+It is on from the start. Leave it on, so games stutter less the next time you start them.
+The driver was checked on the Google Pixel 7 (Mali-G710) with Peanuts Native 0.1.8 on 2026-12-03, the resolution on the Retroid Pocket 4 Pro (Mali-G77) with PanVK 2.1.0 beta 11 on 2026-12-21. Newer versions of PanVK are not tested here yet.
+Switch 2 games. Read in version 0.2.7 beta.
+Other upscalers gave this player a wrong picture.
+At 720p the picture stayed black for this player.
+<span class="val">On, if the app closes by itself</span><span class="badge b-try">Not tested yet</span>
+It needs free storage and writes a lot to it.
+<span class="val">Softer, if the app closes by itself</span><span class="badge b-try">Not tested yet</span>
+It saves memory. Large textures look a little softer.
+<span class="val">The other choice, if the app closes when a scene loads</span><span class="badge b-try">Not tested yet</span>
+All three reports come from one player on Discord, with one game, on a POCO X7 Pro (Mali-G720) with Swap2-Native 0.2.7 and PanVK 2.1.0 beta 16. Newer versions of PanVK are not tested here yet.
 If something looks wrong
 Black screen
 Close the game, start it again, and wait a minute. Still black? Go back to your device's own driver and try the game once more. If it is black there too, the driver is not the cause.

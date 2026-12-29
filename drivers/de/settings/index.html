@@ -6,10 +6,10 @@
 <meta name="color-scheme" content="dark light">
 <meta name="text-scale" content="scale">
 <title>PanVK-Einstellungen: was du in jedem Emulator wählst</title>
-<meta name="description" content="Welche Einstellungen du in GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, der XenDroid-Familie und hakuX wählst, wenn du den PanVK-Treiber für Mali nutzt. Bei jeder steht, wer sie geprüft hat.">
+<meta name="description" content="Welche Einstellungen du in GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, Eden, Peanuts Native, Swap2-Native, der XenDroid-Familie und hakuX wählst, wenn du den PanVK-Treiber für Mali nutzt. Bei jeder steht, wer sie geprüft hat.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="PanVK-Einstellungen: was du in jedem Emulator wählst">
-<meta property="og:description" content="Welche Einstellungen du in GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, der XenDroid-Familie und hakuX wählst, wenn du den PanVK-Treiber für Mali nutzt. Bei jeder steht, wer sie geprüft hat.">
+<meta property="og:description" content="Welche Einstellungen du in GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, Eden, Peanuts Native, Swap2-Native, der XenDroid-Familie und hakuX wählst, wenn du den PanVK-Treiber für Mali nutzt. Bei jeder steht, wer sie geprüft hat.">
 <meta property="og:url" content="https://canonspike.com/drivers/de/settings/">
 <meta name="theme-color" content="#0B1620">
 <link rel="canonical" href="https://canonspike.com/drivers/de/settings/">
@@ -68,9 +68,13 @@
 <a href="#xendroid">XenDroid</a>
 <a href="#kiwi360">Kiwi360</a>
 <a href="#hakux">hakuX</a>
+<a href="#eden">Eden</a>
+<a href="#peanuts-native">Peanuts Native</a>
+<a href="#swap2-native">Swap2-Native</a>
 </nav>
 <ul class="legend card">
 <li><span class="badge b-ok">Von mir geprüft</span><p>Ich habe es auf einem Gerät ausgeführt, das ich besitze. Gerät und Versionen stehen dabei.</p></li>
+<li><span class="badge b-part">Von Spielern gemeldet</span><p>Ein Spieler hat es mir berichtet. Ich habe es nicht selbst geprüft.</p></li>
 <li><span class="badge b-try">Noch nicht getestet</span><p>So wie die App arbeitet, sollte es helfen. Bestätigt hat es noch niemand.</p></li>
 </ul>
 
@@ -161,6 +165,56 @@
 <li><span class="set" translate="no">GPU driver</span><span class="val">Füge einen Treiber hinzu und wähle dann die PanVK-ZIP-Datei</span><span class="badge b-try">Noch nicht getestet</span>
 <p>Es gilt ab dem nächsten Start eines Spiels. Lass den Rest, wie er ist.</p></li>
 </ul>
+</article>
+
+<article class="card emu" id="eden">
+<h3><span translate="no">Eden</span></h3>
+<p class="for">Switch-Spiele. Namen aus dem öffentlichen Quellcode der App.</p>
+<ul class="sets">
+<li><span class="set" translate="no">GPU driver manager</span><span class="val">Installiere die PanVK-ZIP-Datei und wähle sie dann aus</span><span class="badge b-part">Von Spielern gemeldet</span>
+<p>Ein Spieler hat es mit PanVK 2.1.0 Beta 1 auf einem Mali-G615 benutzt. Zwei weitere nutzen es auf anderen Mali-Smartphones und haben noch Probleme.</p></li>
+<li><span class="set" translate="no">GPU Mode</span><span class="val">Fast. Accurate, wenn Effekte fehlen</span><span class="badge b-try">Noch nicht getestet</span>
+<p>Laut App reicht Fast für die meisten Spiele.</p></li>
+<li><span class="set" translate="no">GPU Fence Behavior</span><span class="val">Default. Balanced, wenn Objekte flackern</span><span class="badge b-try">Noch nicht getestet</span>
+<p>Laut App kann Balanced manche Spiele reparieren.</p></li>
+<li><span class="set" translate="no">Disk shader cache</span><span class="val">An</span><span class="badge b-try">Noch nicht getestet</span>
+<p>Die App speichert fertige Shader, dadurch ruckeln Spiele weniger.</p></li>
+<li><span class="set" translate="no">Use asynchronous shaders</span><span class="val">Aus. An, wenn ein Spiel stark ruckelt</span><span class="badge b-try">Noch nicht getestet</span>
+<p>Es kann Ruckeln verringern, aber die App warnt vor Bildfehlern.</p></li>
+</ul>
+<p class="proof">Neuere Versionen von PanVK sind hier noch nicht getestet.</p>
+</article>
+
+<article class="card emu" id="peanuts-native">
+<h3><span translate="no">Peanuts Native</span></h3>
+<p class="for">Switch-Spiele. Gelesen in Version 0.2.3.</p>
+<ul class="sets">
+<li><span class="set" translate="no">GPU driver</span><span class="val">Füge die PanVK-ZIP-Datei hinzu, tippe auf Install und wähle sie dann aus</span><span class="badge b-ok">Von mir geprüft</span>
+<p>Du brauchst ihn. Mit dem eigenen Treiber meines Pixel 7 meldete die App, dass nichts gezeichnet wird.</p></li>
+<li><span class="set" translate="no">Resolution scale</span><span class="val" translate="no">1x</span><span class="badge b-ok">Von mir geprüft</span>
+<p>Bei 0.5x wurde das Bild eines Spiels weiß und blau. Bei 1x stimmte es.</p></li>
+<li><span class="set" translate="no">Learn shaders while playing</span><span class="val">An</span><span class="badge b-try">Noch nicht getestet</span>
+<p>Es ist von Anfang an eingeschaltet. Lass es an, dann ruckeln Spiele beim nächsten Start weniger.</p></li>
+</ul>
+<p class="proof">Der Treiber wurde am 2026-12-03 auf dem Google Pixel 7 (Mali-G710) mit Peanuts Native 0.1.8 geprüft, die Auflösung am 2026-12-21 auf dem Retroid Pocket 4 Pro (Mali-G77) mit PanVK 2.1.0 Beta 11. Neuere Versionen von PanVK sind hier noch nicht getestet.</p>
+</article>
+
+<article class="card emu" id="swap2-native">
+<h3><span translate="no">Swap2-Native</span></h3>
+<p class="for">Switch-2-Spiele. Gelesen in Version 0.2.7 Beta.</p>
+<ul class="sets">
+<li><span class="set" translate="no">GPU driver</span><span class="val">Installiere die PanVK-ZIP-Datei und wähle sie dann aus</span><span class="badge b-part">Von Spielern gemeldet</span></li>
+<li><span class="set" translate="no">Upscaler</span><span class="val" translate="no">FSR 1</span><span class="badge b-part">Von Spielern gemeldet</span>
+<p>Andere Upscaler zeigten bei diesem Spieler ein falsches Bild.</p></li>
+<li><span class="set" translate="no">Game resolution</span><span class="val" translate="no">540p</span><span class="badge b-part">Von Spielern gemeldet</span>
+<p>Bei 720p blieb das Bild bei diesem Spieler schwarz.</p></li>
+<li><span class="set" translate="no">RAM saver (uses storage)</span><span class="val">An, wenn sich die App von selbst schließt</span><span class="badge b-try">Noch nicht getestet</span>
+<p>Es braucht freien Speicherplatz und schreibt viel darauf.</p></li>
+<li><span class="set" translate="no">Texture detail</span><span class="val">Softer, wenn sich die App von selbst schließt</span><span class="badge b-try">Noch nicht getestet</span>
+<p>Es spart Arbeitsspeicher. Große Texturen sehen etwas weicher aus.</p></li>
+<li><span class="set" translate="no">GPU memory sharing</span><span class="val">Die andere Auswahl, wenn sich die App beim Laden einer Szene schließt</span><span class="badge b-try">Noch nicht getestet</span></li>
+</ul>
+<p class="proof">Alle drei Meldungen stammen von einem Spieler auf Discord, mit einem Spiel, auf einem POCO X7 Pro (Mali-G720) mit Swap2-Native 0.2.7 und PanVK 2.1.0 Beta 16. Neuere Versionen von PanVK sind hier noch nicht getestet.</p>
 </article>
 
 <h2 id="trouble">Wenn etwas falsch aussieht</h2>

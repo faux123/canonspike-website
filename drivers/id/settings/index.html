@@ -6,10 +6,10 @@
 <meta name="color-scheme" content="dark light">
 <meta name="text-scale" content="scale">
 <title>Pengaturan PanVK: apa yang dipilih di setiap emulator</title>
-<meta name="description" content="Pengaturan yang perlu dipilih di GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, keluarga XenDroid, dan hakuX saat memakai driver PanVK untuk Mali. Di setiap pengaturan tertulis siapa yang sudah memeriksanya.">
+<meta name="description" content="Pengaturan yang perlu dipilih di GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, Eden, Peanuts Native, Swap2-Native, keluarga XenDroid, dan hakuX saat memakai driver PanVK untuk Mali. Di setiap pengaturan tertulis siapa yang sudah memeriksanya.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Pengaturan PanVK: apa yang dipilih di setiap emulator">
-<meta property="og:description" content="Pengaturan yang perlu dipilih di GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, keluarga XenDroid, dan hakuX saat memakai driver PanVK untuk Mali. Di setiap pengaturan tertulis siapa yang sudah memeriksanya.">
+<meta property="og:description" content="Pengaturan yang perlu dipilih di GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, Eden, Peanuts Native, Swap2-Native, keluarga XenDroid, dan hakuX saat memakai driver PanVK untuk Mali. Di setiap pengaturan tertulis siapa yang sudah memeriksanya.">
 <meta property="og:url" content="https://canonspike.com/drivers/id/settings/">
 <meta name="theme-color" content="#0B1620">
 <link rel="canonical" href="https://canonspike.com/drivers/id/settings/">
@@ -68,9 +68,13 @@
 <a href="#xendroid">XenDroid</a>
 <a href="#kiwi360">Kiwi360</a>
 <a href="#hakux">hakuX</a>
+<a href="#eden">Eden</a>
+<a href="#peanuts-native">Peanuts Native</a>
+<a href="#swap2-native">Swap2-Native</a>
 </nav>
 <ul class="legend card">
 <li><span class="badge b-ok">Sudah saya periksa</span><p>Saya menjalankannya di perangkat milik saya. Perangkat dan versinya disebutkan.</p></li>
+<li><span class="badge b-part">Laporan pemain</span><p>Seorang pemain memberi tahu saya. Saya sendiri belum memeriksanya.</p></li>
 <li><span class="badge b-try">Belum diuji</span><p>Seharusnya membantu, melihat cara kerja aplikasinya. Belum ada yang memastikannya.</p></li>
 </ul>
 
@@ -161,6 +165,56 @@
 <li><span class="set" translate="no">GPU driver</span><span class="val">Tambahkan driver, lalu pilih file ZIP PanVK</span><span class="badge b-try">Belum diuji</span>
 <p>Berlaku saat Anda memulai game berikutnya. Biarkan yang lain apa adanya.</p></li>
 </ul>
+</article>
+
+<article class="card emu" id="eden">
+<h3><span translate="no">Eden</span></h3>
+<p class="for">Game Switch. Nama dibaca di kode sumber publik aplikasinya.</p>
+<ul class="sets">
+<li><span class="set" translate="no">GPU driver manager</span><span class="val">Pasang file ZIP PanVK, lalu pilih file itu</span><span class="badge b-part">Laporan pemain</span>
+<p>Satu pemain memakainya dengan PanVK 2.1.0 beta 1 di Mali-G615. Dua pemain lain memakainya di ponsel Mali lain dan masih punya masalah.</p></li>
+<li><span class="set" translate="no">GPU Mode</span><span class="val">Fast. Accurate jika ada efek yang hilang</span><span class="badge b-try">Belum diuji</span>
+<p>Menurut aplikasinya, Fast cukup untuk sebagian besar game.</p></li>
+<li><span class="set" translate="no">GPU Fence Behavior</span><span class="val">Default. Balanced jika ada objek yang berkedip</span><span class="badge b-try">Belum diuji</span>
+<p>Menurut aplikasinya, Balanced bisa memperbaiki beberapa game.</p></li>
+<li><span class="set" translate="no">Disk shader cache</span><span class="val">Nyala</span><span class="badge b-try">Belum diuji</span>
+<p>Aplikasi menyimpan shader yang sudah jadi, sehingga game lebih jarang tersendat.</p></li>
+<li><span class="set" translate="no">Use asynchronous shaders</span><span class="val">Mati. Nyala jika game sering tersendat</span><span class="badge b-try">Belum diuji</span>
+<p>Ini bisa mengurangi sendatan, tetapi aplikasinya memperingatkan soal kesalahan gambar.</p></li>
+</ul>
+<p class="proof">Versi PanVK yang lebih baru belum diuji di sini.</p>
+</article>
+
+<article class="card emu" id="peanuts-native">
+<h3><span translate="no">Peanuts Native</span></h3>
+<p class="for">Game Switch. Dibaca di versi 0.2.3.</p>
+<ul class="sets">
+<li><span class="set" translate="no">GPU driver</span><span class="val">Tambahkan file ZIP PanVK, ketuk Install, lalu pilih file itu</span><span class="badge b-ok">Sudah saya periksa</span>
+<p>Anda membutuhkannya. Dengan driver bawaan Pixel 7 saya, aplikasi memberi tahu bahwa tidak ada yang digambar.</p></li>
+<li><span class="set" translate="no">Resolution scale</span><span class="val" translate="no">1x</span><span class="badge b-ok">Sudah saya periksa</span>
+<p>Pada 0.5x, gambar satu game menjadi putih dan biru. Pada 1x gambarnya benar.</p></li>
+<li><span class="set" translate="no">Learn shaders while playing</span><span class="val">Nyala</span><span class="badge b-try">Belum diuji</span>
+<p>Sejak awal sudah nyala. Biarkan begitu, supaya game lebih jarang tersendat saat dibuka lagi.</p></li>
+</ul>
+<p class="proof">Driver diperiksa di Google Pixel 7 (Mali-G710) dengan Peanuts Native 0.1.8 pada 2026-12-03, resolusi di Retroid Pocket 4 Pro (Mali-G77) dengan PanVK 2.1.0 beta 11 pada 2026-12-21. Versi PanVK yang lebih baru belum diuji di sini.</p>
+</article>
+
+<article class="card emu" id="swap2-native">
+<h3><span translate="no">Swap2-Native</span></h3>
+<p class="for">Game Switch 2. Dibaca di versi 0.2.7 beta.</p>
+<ul class="sets">
+<li><span class="set" translate="no">GPU driver</span><span class="val">Pasang file ZIP PanVK, lalu pilih file itu</span><span class="badge b-part">Laporan pemain</span></li>
+<li><span class="set" translate="no">Upscaler</span><span class="val" translate="no">FSR 1</span><span class="badge b-part">Laporan pemain</span>
+<p>Dengan upscaler lain, gambarnya salah bagi pemain ini.</p></li>
+<li><span class="set" translate="no">Game resolution</span><span class="val" translate="no">540p</span><span class="badge b-part">Laporan pemain</span>
+<p>Pada 720p, gambarnya tetap hitam bagi pemain ini.</p></li>
+<li><span class="set" translate="no">RAM saver (uses storage)</span><span class="val">Nyala, jika aplikasi tertutup sendiri</span><span class="badge b-try">Belum diuji</span>
+<p>Ini memerlukan ruang penyimpanan kosong dan banyak menulis ke sana.</p></li>
+<li><span class="set" translate="no">Texture detail</span><span class="val">Softer, jika aplikasi tertutup sendiri</span><span class="badge b-try">Belum diuji</span>
+<p>Ini menghemat memori. Tekstur besar terlihat sedikit lebih lembut.</p></li>
+<li><span class="set" translate="no">GPU memory sharing</span><span class="val">Pilihan yang lain, jika aplikasi tertutup saat memuat adegan</span><span class="badge b-try">Belum diuji</span></li>
+</ul>
+<p class="proof">Ketiga laporan berasal dari satu pemain di Discord, dengan satu game, di POCO X7 Pro (Mali-G720) dengan Swap2-Native 0.2.7 dan PanVK 2.1.0 beta 16. Versi PanVK yang lebih baru belum diuji di sini.</p>
 </article>
 
 <h2 id="trouble">Jika ada yang terlihat salah</h2>
