@@ -128,6 +128,46 @@
    "breaks": "",
    "measured": [],
    "reports": []
+  },
+  {
+   "group": "",
+   "name": "FEXCore Preset",
+   "path": "Container settings, Emulation",
+   "default": "Intermediate",
+   "main": false,
+   "values": [
+    {
+     "value": "Intermediate",
+     "tiers": [
+      "mali-v7",
+      "mali-v9",
+      "mali-v10"
+     ],
+     "tests": [
+      "t2"
+     ]
+    }
+   ],
+   "why": "Performance and Extreme gained nothing clear.",
+   "breaks": "Compatibility cut the speed from about 44 to 27 FPS in one game.",
+   "measured": [
+    {
+     "test": "t2",
+     "metric": "fps",
+     "note": "before = Compatibility, after = Intermediate, one median per start, three starts each",
+     "before": [
+      26.27,
+      26.96,
+      27.36
+     ],
+     "after": [
+      43.97,
+      44.3,
+      44.87
+     ]
+    }
+   ],
+   "reports": []
   }
  ],
  "notes": [

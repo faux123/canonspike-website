@@ -152,6 +152,8 @@ For DirectX 8 to 11 games.
 For DirectX 12 games.
 More settings
 PanVK reads these compressed textures by itself, so nothing has to be converted.
+Performance and Extreme gained nothing clear.
+<b>If you change it:</b> Compatibility cut the speed from about 44 to 27 FPS in one game.
 Checked on the Anbernic RG557 (Mali-G615): test programs with GameNative 1.4.3 prerelease and a PanVK test build from 2026-12-26, and one DirectX 11 game. Other Mali chips are not tested yet.
 Did you set up a game with an older GameNative? It keeps its old versions. Open its settings and choose the two versions above.
 No settings for this chip yet.

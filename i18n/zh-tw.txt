@@ -152,6 +152,8 @@ Windows 遊戲。請使用 1.4.3 或更新版本。
 用於 DirectX 12 的遊戲。
 更多設定
 PanVK 能直接讀取這些壓縮材質，所以不需要任何轉換。
+Performance 和 Extreme 沒有帶來明顯提升。
+<b>如果變更：</b>在一款遊戲中，Compatibility 使速度從約 44 FPS 降到 27 FPS。
 在 Anbernic RG557（Mali-G615）上驗證：用 GameNative 1.4.3 預先發行版和 2026-12-26 的 PanVK 測試版執行了測試程式，另外還執行了一款 DirectX 11 遊戲。其他 Mali 晶片尚未測試。
 你是用舊版 GameNative 設定遊戲的嗎？它會保留舊的版本。請開啟該遊戲的設定，選擇上面的兩個版本。
 目前還沒有適用於這款晶片的設定。

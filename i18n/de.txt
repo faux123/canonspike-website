@@ -152,6 +152,8 @@ Für Spiele mit DirectX 8 bis 11.
 Für Spiele mit DirectX 12.
 Weitere Einstellungen
 PanVK liest diese komprimierten Texturen selbst, deshalb muss nichts umgewandelt werden.
+Performance und Extreme brachten keinen klaren Gewinn.
+<b>Wenn du es änderst:</b> Compatibility senkte das Tempo in einem Spiel von etwa 44 auf 27 FPS.
 Geprüft auf dem Anbernic RG557 (Mali-G615): Testprogramme mit der Vorabversion GameNative 1.4.3 und einem PanVK-Testbuild vom 2026-12-26 sowie ein DirectX-11-Spiel. Andere Mali-Chips sind noch nicht getestet.
 Hast du ein Spiel mit einem älteren GameNative eingerichtet? Dann behält es seine alten Versionen. Öffne die Einstellungen des Spiels und wähle die beiden Versionen von oben.
 Für diesen Chip gibt es noch keine Einstellungen.
