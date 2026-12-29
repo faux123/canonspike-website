@@ -268,6 +268,6 @@ code{direction:ltr;unicode-bidi:isolate}
 .emu .none{margin-top:14px;color:var(--text)}
 .try h3{margin:0 0 4px}.try p{margin:0;color:var(--muted)}
 .after{margin-top:20px}
-@media (max-width:720px){.emu{padding:20px 16px 16px}.sets li{display:flex;flex-wrap:wrap;padding:12px 14px}.set,.sets p{flex:1 0 100%}.val{flex:1 1 0;min-width:min-content}}
+@media (max-width:720px){.emu{padding:20px 16px 16px}.sets li{display:flex;flex-wrap:wrap;padding:12px 14px}.set,.sets p{flex:1 0 100%}.val{flex:1 1 auto}}
 .btn.alt{background:var(--card2);color:var(--text);border:1px solid var(--line);white-space:normal;text-align:center;max-width:100%}
 .skip{position:fixed;inset-block-start:8px;inset-inline-start:8px;z-index:30;padding:12px 18px;border-radius:12px;background:var(--card);color:var(--text);border:1px solid var(--line);font-weight:700;translate:0 -300%}.skip:focus{translate:0}
