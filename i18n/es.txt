@@ -150,7 +150,7 @@ Para juegos con DirectX 8 a 11.
 Para juegos con DirectX 12.
 Más ajustes
 PanVK lee por sí mismo estas texturas comprimidas, así que no hay que convertir nada.
-Comprobado en la Anbernic RG557 (Mali-G615) con programas de prueba, la versión preliminar de GameNative 1.4.3 y una compilación de prueba de PanVK del 2026-12-26. Los juegos reales y otros chips Mali aún no se han probado.
+Comprobado en la Anbernic RG557 (Mali-G615): programas de prueba con la versión preliminar de GameNative 1.4.3 y una compilación de prueba de PanVK del 2026-12-26, y un juego de DirectX 11. Otros chips Mali aún no se han probado.
 ¿Configuraste un juego con un GameNative anterior? Conserva sus versiones antiguas. Abre sus ajustes y elige las dos versiones de arriba.
 Todavía no hay ajustes para este chip.
 Juegos de Windows. Para la versión 11.
@@ -179,25 +179,30 @@ Añade el driver y deja el resto como está. No conozco ningún ajuste que ayude
 Juegos de la primera Xbox.
 Añade un driver y luego elige el archivo ZIP de PanVK
 Se aplica la próxima vez que inicies un juego. Deja el resto como está.
-Juegos de Switch. Nombres leídos en el código público de la app.
-Instala el archivo ZIP de PanVK y luego elígelo
+Juegos de Switch.
+Instala el archivo ZIP del driver y luego elígelo
 Lo dicen jugadores
 Dos jugadores lo usan, en un Mali-G615 y en un Immortalis-G925. Ambos todavía tienen problemas en algunos juegos.
-Fast. Accurate si faltan efectos
+Si faltan efectos:
 Según la app, Fast basta para la mayoría de los juegos.
+<b>Si lo cambias:</b> Accurate redujo la velocidad de un juego en torno a una cuarta parte.
 La app guarda los shaders ya preparados, así los juegos dan menos tirones.
-Default. Balanced si hay objetos que parpadean
+Si un juego va demasiado lento:
+El juego dibuja menos píxeles, así que la imagen se ve menos nítida.
+Si un juego tiene problemas gráficos:
 Según la app, Balanced puede arreglar algunos juegos.
 Desactivado. Activado si un juego da muchos tirones
 Puede reducir los tirones, pero la app avisa de errores en la imagen.
-Yo no he probado Eden con PanVK.
+Comprobado con un solo juego. Otros juegos pueden comportarse de otra forma.
 Juegos de Switch. Leído en la versión 0.2.3.
-Añade el archivo ZIP de PanVK, toca Install y luego elígelo
-Lo necesitas. Con el driver propio de mi Pixel 7, la app avisó de que no se dibuja nada.
-Con 0.5x, la imagen de un juego se volvió blanca y azul. Con 1x se veía bien.
+Añade el archivo ZIP del driver, toca Install y luego elígelo
+Con el driver propio de mi Pixel 7, la app avisó de que no se dibuja nada.
+Por debajo de 1x, el chip gráfico trabaja mucho menos y la imagen se ve menos nítida.
+<b>Si lo cambias:</b> Con 0.5x, la imagen de un juego se volvió blanca y azul.
 Viene activado desde el principio. Déjalo así, y los juegos darán menos tirones la próxima vez que los abras.
 El driver se comprobó en el Google Pixel 7 (Mali-G710) con Peanuts Native 0.1.8 el 2026-12-03; la resolución, en la Retroid Pocket 4 Pro (Mali-G77) con PanVK 2.1.0 beta 11 el 2026-12-21. Las versiones más nuevas de PanVK aún no se han probado aquí.
 Juegos de Switch 2. Leído en la versión 0.2.7 beta.
+Instala el archivo ZIP de PanVK y luego elígelo
 Con otros escaladores, este jugador veía mal la imagen.
 A 720p, a este jugador la imagen se le quedaba en negro.
 Activado, si la app se cierra sola

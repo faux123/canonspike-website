@@ -289,11 +289,12 @@ code{direction:ltr;unicode-bidi:isolate}
 .picks span{display:inline-flex;align-items:center;min-height:48px;padding:8px 16px;border-radius:14px;border:1px solid var(--line);background:var(--card2);font-weight:700}
 .picks input:checked+span{background:var(--link);border-color:var(--link);color:var(--bg)}
 .picks input:focus-visible+span{outline:3px solid var(--link);outline-offset:3px}
+.apps{display:flex;flex-direction:column}
 .nochip{display:none}
 html[data-gpu] .emu .on{display:none}
-html[data-gpu="mali-v7"] .emu [data-gpu]:not([data-gpu~="mali-v7"]),html[data-gpu="mali-v7"] .emu:not([data-gpu~="mali-v7"])>:not(h3,.nochip){display:none}html[data-gpu="mali-v7"] .emu:not([data-gpu~="mali-v7"])>.nochip{display:block}
-html[data-gpu="mali-v9"] .emu [data-gpu]:not([data-gpu~="mali-v9"]),html[data-gpu="mali-v9"] .emu:not([data-gpu~="mali-v9"])>:not(h3,.nochip){display:none}html[data-gpu="mali-v9"] .emu:not([data-gpu~="mali-v9"])>.nochip{display:block}
-html[data-gpu="mali-v10"] .emu [data-gpu]:not([data-gpu~="mali-v10"]),html[data-gpu="mali-v10"] .emu:not([data-gpu~="mali-v10"])>:not(h3,.nochip){display:none}html[data-gpu="mali-v10"] .emu:not([data-gpu~="mali-v10"])>.nochip{display:block}
-html[data-gpu="adreno-6"] .emu [data-gpu]:not([data-gpu~="adreno-6"]),html[data-gpu="adreno-6"] .emu:not([data-gpu~="adreno-6"])>:not(h3,.nochip){display:none}html[data-gpu="adreno-6"] .emu:not([data-gpu~="adreno-6"])>.nochip{display:block}
-html[data-gpu="adreno-7"] .emu [data-gpu]:not([data-gpu~="adreno-7"]),html[data-gpu="adreno-7"] .emu:not([data-gpu~="adreno-7"])>:not(h3,.nochip){display:none}html[data-gpu="adreno-7"] .emu:not([data-gpu~="adreno-7"])>.nochip{display:block}
-html[data-gpu="adreno-8"] .emu [data-gpu]:not([data-gpu~="adreno-8"]),html[data-gpu="adreno-8"] .emu:not([data-gpu~="adreno-8"])>:not(h3,.nochip){display:none}html[data-gpu="adreno-8"] .emu:not([data-gpu~="adreno-8"])>.nochip{display:block}
+html[data-gpu="mali-v7"] .emu [data-gpu]:not([data-gpu~="mali-v7"]),html[data-gpu="mali-v7"] .emu:not([data-gpu~="mali-v7"])>:not(h3,.nochip){display:none}html[data-gpu="mali-v7"] .emu:not([data-gpu~="mali-v7"])>.nochip{display:block}html[data-gpu="mali-v7"] .emu:not([data-gpu~="mali-v7"]){order:1}
+html[data-gpu="mali-v9"] .emu [data-gpu]:not([data-gpu~="mali-v9"]),html[data-gpu="mali-v9"] .emu:not([data-gpu~="mali-v9"])>:not(h3,.nochip){display:none}html[data-gpu="mali-v9"] .emu:not([data-gpu~="mali-v9"])>.nochip{display:block}html[data-gpu="mali-v9"] .emu:not([data-gpu~="mali-v9"]){order:1}
+html[data-gpu="mali-v10"] .emu [data-gpu]:not([data-gpu~="mali-v10"]),html[data-gpu="mali-v10"] .emu:not([data-gpu~="mali-v10"])>:not(h3,.nochip){display:none}html[data-gpu="mali-v10"] .emu:not([data-gpu~="mali-v10"])>.nochip{display:block}html[data-gpu="mali-v10"] .emu:not([data-gpu~="mali-v10"]){order:1}
+html[data-gpu="adreno-6"] .emu [data-gpu]:not([data-gpu~="adreno-6"]),html[data-gpu="adreno-6"] .emu:not([data-gpu~="adreno-6"])>:not(h3,.nochip){display:none}html[data-gpu="adreno-6"] .emu:not([data-gpu~="adreno-6"])>.nochip{display:block}html[data-gpu="adreno-6"] .emu:not([data-gpu~="adreno-6"]){order:1}
+html[data-gpu="adreno-7"] .emu [data-gpu]:not([data-gpu~="adreno-7"]),html[data-gpu="adreno-7"] .emu:not([data-gpu~="adreno-7"])>:not(h3,.nochip){display:none}html[data-gpu="adreno-7"] .emu:not([data-gpu~="adreno-7"])>.nochip{display:block}html[data-gpu="adreno-7"] .emu:not([data-gpu~="adreno-7"]){order:1}
+html[data-gpu="adreno-8"] .emu [data-gpu]:not([data-gpu~="adreno-8"]),html[data-gpu="adreno-8"] .emu:not([data-gpu~="adreno-8"])>:not(h3,.nochip){display:none}html[data-gpu="adreno-8"] .emu:not([data-gpu~="adreno-8"])>.nochip{display:block}html[data-gpu="adreno-8"] .emu:not([data-gpu~="adreno-8"]){order:1}

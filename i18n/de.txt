@@ -150,7 +150,7 @@ Für Spiele mit DirectX 8 bis 11.
 Für Spiele mit DirectX 12.
 Weitere Einstellungen
 PanVK liest diese komprimierten Texturen selbst, deshalb muss nichts umgewandelt werden.
-Geprüft auf dem Anbernic RG557 (Mali-G615) mit Testprogrammen, der Vorabversion GameNative 1.4.3 und einem PanVK-Testbuild vom 2026-12-26. Echte Spiele und andere Mali-Chips sind noch nicht getestet.
+Geprüft auf dem Anbernic RG557 (Mali-G615): Testprogramme mit der Vorabversion GameNative 1.4.3 und einem PanVK-Testbuild vom 2026-12-26 sowie ein DirectX-11-Spiel. Andere Mali-Chips sind noch nicht getestet.
 Hast du ein Spiel mit einem älteren GameNative eingerichtet? Dann behält es seine alten Versionen. Öffne die Einstellungen des Spiels und wähle die beiden Versionen von oben.
 Für diesen Chip gibt es noch keine Einstellungen.
 Windows-Spiele. Für Version 11.
@@ -179,25 +179,30 @@ Füge den Treiber hinzu und lass den Rest, wie er ist. Ich kenne hier keine Eins
 Spiele für die erste Xbox.
 Füge einen Treiber hinzu und wähle dann die PanVK-ZIP-Datei
 Es gilt ab dem nächsten Start eines Spiels. Lass den Rest, wie er ist.
-Switch-Spiele. Namen aus dem öffentlichen Quellcode der App.
-Installiere die PanVK-ZIP-Datei und wähle sie dann aus
+Switch-Spiele.
+Installiere die ZIP-Datei des Treibers und wähle ihn dann aus
 Von Spielern gemeldet
 Zwei Spieler nutzen es, auf einem Mali-G615 und auf einem Immortalis-G925. Beide haben in manchen Spielen noch Probleme.
-Fast. Accurate, wenn Effekte fehlen
+Wenn Effekte fehlen:
 Laut App reicht Fast für die meisten Spiele.
+<b>Wenn du es änderst:</b> Accurate kostete in einem Spiel etwa ein Viertel der Geschwindigkeit.
 Die App speichert fertige Shader, dadurch ruckeln Spiele weniger.
-Default. Balanced, wenn Objekte flackern
+Wenn ein Spiel zu langsam ist:
+Das Spiel zeichnet weniger Pixel, das Bild ist deshalb weicher.
+Wenn ein Spiel Grafikfehler hat:
 Laut App kann Balanced manche Spiele reparieren.
 Aus. An, wenn ein Spiel stark ruckelt
 Es kann Ruckeln verringern, aber die App warnt vor Bildfehlern.
-Ich habe Eden mit PanVK nicht selbst getestet.
+Mit einem Spiel geprüft. Andere Spiele können sich anders verhalten.
 Switch-Spiele. Gelesen in Version 0.2.3.
-Füge die PanVK-ZIP-Datei hinzu, tippe auf Install und wähle sie dann aus
-Du brauchst ihn. Mit dem eigenen Treiber meines Pixel 7 meldete die App, dass nichts gezeichnet wird.
-Bei 0.5x wurde das Bild eines Spiels weiß und blau. Bei 1x stimmte es.
+Füge die ZIP-Datei des Treibers hinzu, tippe auf Install und wähle ihn dann aus
+Mit dem eigenen Treiber meines Pixel 7 meldete die App, dass nichts gezeichnet wird.
+Unter 1x hat der Grafikchip viel weniger Arbeit, und das Bild ist weicher.
+<b>Wenn du es änderst:</b> Bei 0.5x wurde das Bild eines Spiels weiß und blau.
 Es ist von Anfang an eingeschaltet. Lass es an, dann ruckeln Spiele beim nächsten Start weniger.
 Der Treiber wurde am 2026-12-03 auf dem Google Pixel 7 (Mali-G710) mit Peanuts Native 0.1.8 geprüft, die Auflösung am 2026-12-21 auf dem Retroid Pocket 4 Pro (Mali-G77) mit PanVK 2.1.0 Beta 11. Neuere Versionen von PanVK sind hier noch nicht getestet.
 Switch-2-Spiele. Gelesen in Version 0.2.7 Beta.
+Installiere die PanVK-ZIP-Datei und wähle sie dann aus
 Andere Upscaler zeigten bei diesem Spieler ein falsches Bild.
 Bei 720p blieb das Bild bei diesem Spieler schwarz.
 An, wenn sich die App von selbst schließt

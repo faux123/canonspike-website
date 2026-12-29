@@ -264,6 +264,25 @@ class Settings(unittest.TestCase):
         text = self.build()
         self.assertIn('<p class="nochip">No settings for this chip yet.</p>', text)
 
+    def test_note_with_tiers_renders_data_gpu(self):
+        app = json.loads(json.dumps(APP))
+        app["notes"][0]["tiers"] = ["t1"]
+        self.write_app(app)
+        text = self.build()
+        self.assertIn('<p class="proof" data-gpu="t1">', text)
+
+    def test_note_with_tier_outside_app_tiers_fails(self):
+        app = json.loads(json.dumps(APP))
+        app["notes"][0]["tiers"] = ["t3"]
+        self.write_app(app)
+        with self.assertRaises(SystemExit) as cm:
+            self.build()
+        self.assertIn("note with a tier that is not in the app's tiers", str(cm.exception))
+
+    def test_apps_region_holds_one_div_apps(self):
+        text = self.build()
+        self.assertEqual(text.count('<div class="apps">'), 1)
+
     def test_running_as_a_program_without_arguments_prints_usage(self):
         result = subprocess.run(
             [sys.executable, "-B", str(Path(settings.__file__))],

@@ -150,7 +150,7 @@ Pour les jeux DirectX 8 à 11.
 Pour les jeux DirectX 12.
 Plus de réglages
 PanVK lit lui-même ces textures compressées, il n'y a donc rien à convertir.
-Vérifié sur l'Anbernic RG557 (Mali-G615) avec des programmes de test, la préversion de GameNative 1.4.3 et une version de test de PanVK du 2026-12-26. Les vrais jeux et les autres puces Mali ne sont pas encore testés.
+Vérifié sur l'Anbernic RG557 (Mali-G615) : des programmes de test avec la préversion de GameNative 1.4.3 et une version de test de PanVK du 2026-12-26, et un jeu DirectX 11. Les autres puces Mali ne sont pas encore testées.
 Vous avez configuré un jeu avec un GameNative plus ancien ? Il garde ses anciennes versions. Ouvrez ses réglages et choisissez les deux versions ci-dessus.
 Pas encore de réglages pour cette puce.
 Jeux Windows. Pour la version 11.
@@ -179,25 +179,30 @@ Ajoutez le pilote et laissez le reste tel quel. Je ne connais aucun réglage qui
 Jeux de la première Xbox.
 Ajoutez un pilote, puis choisissez le fichier ZIP de PanVK
 Le changement s'applique au prochain lancement d'un jeu. Laissez le reste tel quel.
-Jeux Switch. Noms lus dans le code source public de l'application.
-Installez le fichier ZIP de PanVK, puis choisissez-le
+Jeux Switch.
+Installez le fichier ZIP du pilote, puis choisissez-le
 Signalé par des joueurs
 Deux joueurs l'utilisent, sur un Mali-G615 et sur un Immortalis-G925. Tous deux ont encore des problèmes dans certains jeux.
-Fast. Accurate s'il manque des effets
+S'il manque des effets :
 Selon l'application, Fast suffit pour la plupart des jeux.
+<b>Si vous le changez :</b> Accurate a réduit d'environ un quart la vitesse d'un jeu.
 L'application garde les shaders déjà préparés, les jeux saccadent donc moins.
-Default. Balanced si des objets clignotent
+Si un jeu est trop lent :
+Le jeu dessine moins de pixels, l'image est donc moins nette.
+Si un jeu a des problèmes graphiques :
 Selon l'application, Balanced peut corriger certains jeux.
 Désactivé. Activé si un jeu saccade beaucoup
 Cela peut réduire les saccades, mais l'application prévient d'erreurs d'image.
-Je n'ai pas testé Eden avec PanVK moi-même.
+Vérifié avec un seul jeu. D'autres jeux peuvent se comporter différemment.
 Jeux Switch. Lu dans la version 0.2.3.
-Ajoutez le fichier ZIP de PanVK, touchez Install, puis choisissez-le
-Il vous le faut. Avec le pilote d'origine de mon Pixel 7, l'application indiquait que rien n'est affiché.
-À 0.5x, l'image d'un jeu est devenue blanche et bleue. À 1x, elle était correcte.
+Ajoutez le fichier ZIP du pilote, touchez Install, puis choisissez-le
+Avec le pilote d'origine de mon Pixel 7, l'application indiquait que rien n'est affiché.
+En dessous de 1x, la puce graphique a beaucoup moins de travail et l'image est moins nette.
+<b>Si vous le changez :</b> À 0.5x, l'image d'un jeu est devenue blanche et bleue.
 Il est activé dès le départ. Laissez-le ainsi : les jeux saccaderont moins au prochain lancement.
 Le pilote a été vérifié sur le Google Pixel 7 (Mali-G710) avec Peanuts Native 0.1.8 le 2026-12-03, la résolution sur la Retroid Pocket 4 Pro (Mali-G77) avec PanVK 2.1.0 bêta 11 le 2026-12-21. Les versions plus récentes de PanVK ne sont pas encore testées ici.
 Jeux Switch 2. Lu dans la version 0.2.7 bêta.
+Installez le fichier ZIP de PanVK, puis choisissez-le
 Avec d'autres modes de mise à l'échelle, ce joueur avait une image fausse.
 En 720p, l'image restait noire chez ce joueur.
 Activé, si l'application se ferme toute seule

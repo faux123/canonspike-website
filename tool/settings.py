@@ -150,6 +150,8 @@ def validate(app: dict, labels: dict[str, str]) -> None:
         if note.get("kind") not in ("proof", "tip", "none"):
             sys.exit(f"FAILED: {name} has a note with the kind {note.get('kind')}")
         no_dashes(note.get("html", ""), name)
+        if not set(note.get("tiers", [])) <= set(tiers):
+            sys.exit(f"FAILED: {name} has a note with a tier that is not in the app's tiers")
 
 
 def status_of(setting: dict, value: dict, tier: str, tests: dict) -> str:
@@ -231,7 +233,8 @@ def app_article(app: dict, labels: dict[str, str], all_tiers: list[str]) -> str:
     elif rest:
         rows.append(sets(rest, app, tests, labels))
     for note in app.get("notes", []):
-        rows.append(f'<p class="{note["kind"]}">{note["html"]}</p>')
+        only = f' data-gpu="{" ".join(note["tiers"])}"' if note.get("tiers") else ""
+        rows.append(f'<p class="{note["kind"]}"{only}>{note["html"]}</p>')
     visible_tests = [t for t in app.get("tests", []) if not t.get("legacy")]
     if visible_tests:
         rows.append(f'<ul class="tests" translate="no" data-gpu="{" ".join(t["tier"] for t in visible_tests)}">')
@@ -266,7 +269,7 @@ def gpu_region(apps: list[dict], labels: dict[str, str]) -> str:
 def regions(apps: list[dict], labels: dict[str, str]) -> tuple[str, str, str]:
     jump = "\n".join(f'<a href="#{a["id"]}" data-gpu="{" ".join(a["tiers"])}">{html.escape(a["name"])}</a>' for a in apps)
     all_tiers = list(labels.keys())
-    apps_region = "\n\n".join(app_article(a, labels, all_tiers) for a in apps)
+    apps_region = '<div class="apps">\n' + "\n\n".join(app_article(a, labels, all_tiers) for a in apps) + '\n</div>'
     gpu = gpu_region(apps, labels)
     return (JUMP[0] + "\n" + jump + "\n" + JUMP[1],
             APPS[0] + "\n" + apps_region + "\n" + APPS[1],

@@ -1,131 +1,239 @@
 {
-  "id": "eden",
-  "order": 90,
-  "name": "Eden",
-  "intro": "Switch games. Names read in the app's public source.",
-  "tiers": [
-    "mali-v9",
-    "mali-v10"
-  ],
-  "tests": [],
-  "settings": [
+ "id": "eden",
+ "order": 90,
+ "name": "Eden",
+ "intro": "Switch games.",
+ "tiers": [
+  "mali-v9",
+  "mali-v10",
+  "adreno-6",
+  "adreno-7",
+  "adreno-8"
+ ],
+ "tests": [
+  {
+   "id": "eden-rg556-1",
+   "tier": "mali-v9",
+   "device": "Anbernic RG556",
+   "gpu": "Mali-G57",
+   "app": "0.2.1 (1f6734c)",
+   "driver": "PanVK test build from 2026-12-29",
+   "driver_sha256": "4dab9d946eb3",
+   "date": "2026-12-29",
+   "what": "a role-playing game, standing in a city, 3 starts each"
+  }
+ ],
+ "settings": [
+  {
+   "group": "driver",
+   "name": "GPU driver manager",
+   "path": "Settings",
+   "default": "System GPU driver",
+   "main": true,
+   "values": [
     {
-      "group": "",
-      "name": "GPU driver manager",
-      "path": "",
-      "default": "",
-      "main": true,
-      "values": [
-        {
-          "do": "Install the PanVK ZIP file, then choose it",
-          "tiers": [
-            "mali-v9",
-            "mali-v10"
-          ],
-          "tests": []
-        }
-      ],
-      "why": "Two players use it, on a Mali-G615 and on an Immortalis-G925. Both still have problems in some games.",
-      "breaks": "",
-      "measured": [],
-      "reports": [
-        {
-          "tier": "mali-v10",
-          "url": "",
-          "says": "",
-          "legacy": true
-        }
-      ]
-    },
-    {
-      "group": "",
-      "name": "GPU Mode",
-      "path": "",
-      "default": "",
-      "main": true,
-      "values": [
-        {
-          "do": "Fast. Accurate if effects are missing",
-          "tiers": [
-            "mali-v9",
-            "mali-v10"
-          ],
-          "tests": []
-        }
-      ],
-      "why": "The app says that Fast is fine for most games.",
-      "breaks": "",
-      "measured": [],
-      "reports": []
-    },
-    {
-      "group": "",
-      "name": "GPU Fence Behavior",
-      "path": "",
-      "default": "",
-      "main": false,
-      "values": [
-        {
-          "do": "Default. Balanced if objects flicker",
-          "tiers": [
-            "mali-v9",
-            "mali-v10"
-          ],
-          "tests": []
-        }
-      ],
-      "why": "The app says that Balanced may fix some games.",
-      "breaks": "",
-      "measured": [],
-      "reports": []
-    },
-    {
-      "group": "",
-      "name": "Disk shader cache",
-      "path": "",
-      "default": "",
-      "main": true,
-      "values": [
-        {
-          "do": "On",
-          "tiers": [
-            "mali-v9",
-            "mali-v10"
-          ],
-          "tests": []
-        }
-      ],
-      "why": "The app saves finished shaders, so games stutter less.",
-      "breaks": "",
-      "measured": [],
-      "reports": []
-    },
-    {
-      "group": "",
-      "name": "Use asynchronous shaders",
-      "path": "",
-      "default": "",
-      "main": false,
-      "values": [
-        {
-          "do": "Off. On if a game stutters a lot",
-          "tiers": [
-            "mali-v9",
-            "mali-v10"
-          ],
-          "tests": []
-        }
-      ],
-      "why": "It can cut stutter, but the app warns of picture errors.",
-      "breaks": "",
-      "measured": [],
-      "reports": []
+     "do": "Install the driver ZIP file, then choose it",
+     "tiers": [
+      "mali-v9",
+      "mali-v10",
+      "adreno-6",
+      "adreno-7",
+      "adreno-8"
+     ],
+     "tests": [
+      "eden-rg556-1"
+     ]
     }
-  ],
-  "notes": [
+   ],
+   "why": "Two players use it, on a Mali-G615 and on an Immortalis-G925. Both still have problems in some games.",
+   "breaks": "",
+   "measured": [],
+   "reports": [
     {
-      "kind": "proof",
-      "html": "I have not tested Eden with PanVK myself."
+     "tier": "mali-v10",
+     "url": "",
+     "says": "",
+     "legacy": true
     }
-  ]
+   ]
+  },
+  {
+   "group": "accuracy",
+   "name": "GPU Mode",
+   "path": "Graphics, Advanced",
+   "default": "Fast",
+   "main": true,
+   "values": [
+    {
+     "value": "Fast",
+     "tiers": [
+      "mali-v9",
+      "mali-v10",
+      "adreno-6",
+      "adreno-7",
+      "adreno-8"
+     ],
+     "tests": [
+      "eden-rg556-1"
+     ]
+    },
+    {
+     "value": "Accurate",
+     "when": "If effects are missing",
+     "tiers": [
+      "mali-v9",
+      "mali-v10",
+      "adreno-6",
+      "adreno-7",
+      "adreno-8"
+     ],
+     "tests": []
+    }
+   ],
+   "why": "The app says that Fast is fine for most games.",
+   "breaks": "Accurate cost about a quarter of the speed in one game.",
+   "measured": [
+    {
+     "test": "eden-rg556-1",
+     "metric": "fps",
+     "value": "Accurate",
+     "before": [
+      8.88,
+      8.93,
+      8.84
+     ],
+     "after": [
+      6.76,
+      6.83,
+      6.74
+     ]
+    }
+   ],
+   "reports": []
+  },
+  {
+   "group": "resolution",
+   "name": "Resolution (Handheld/Docked)",
+   "path": "Graphics",
+   "default": "1X (720p/1080p)",
+   "main": false,
+   "values": [
+    {
+     "value": "0.75X (540p/810p)",
+     "when": "If a game is too slow",
+     "tiers": [
+      "mali-v9",
+      "mali-v10",
+      "adreno-6",
+      "adreno-7",
+      "adreno-8"
+     ],
+     "tests": [
+      "eden-rg556-1"
+     ]
+    }
+   ],
+   "why": "The game draws fewer pixels, so the picture is softer.",
+   "breaks": "",
+   "measured": [
+    {
+     "test": "eden-rg556-1",
+     "metric": "fps",
+     "before": [
+      8.88,
+      8.93,
+      8.84
+     ],
+     "after": [
+      9.74,
+      9.51,
+      9.43
+     ]
+    }
+   ],
+   "reports": []
+  },
+  {
+   "group": "accuracy",
+   "name": "GPU Fence Behavior",
+   "path": "Graphics, Advanced",
+   "default": "Default",
+   "main": false,
+   "values": [
+    {
+     "value": "Balanced",
+     "when": "If a game has graphics problems",
+     "tiers": [
+      "mali-v9",
+      "mali-v10",
+      "adreno-6",
+      "adreno-7",
+      "adreno-8"
+     ],
+     "tests": []
+    }
+   ],
+   "why": "The app says that Balanced may fix some games.",
+   "breaks": "",
+   "measured": [],
+   "reports": []
+  },
+  {
+   "group": "",
+   "name": "Disk shader cache",
+   "path": "",
+   "default": "",
+   "main": true,
+   "values": [
+    {
+     "do": "On",
+     "tiers": [
+      "mali-v9",
+      "mali-v10",
+      "adreno-6",
+      "adreno-7",
+      "adreno-8"
+     ],
+     "tests": []
+    }
+   ],
+   "why": "The app saves finished shaders, so games stutter less.",
+   "breaks": "",
+   "measured": [],
+   "reports": []
+  },
+  {
+   "group": "",
+   "name": "Use asynchronous shaders",
+   "path": "",
+   "default": "",
+   "main": false,
+   "values": [
+    {
+     "do": "Off. On if a game stutters a lot",
+     "tiers": [
+      "mali-v9",
+      "mali-v10",
+      "adreno-6",
+      "adreno-7",
+      "adreno-8"
+     ],
+     "tests": []
+    }
+   ],
+   "why": "It can cut stutter, but the app warns of picture errors.",
+   "breaks": "",
+   "measured": [],
+   "reports": []
+  }
+ ],
+ "notes": [
+  {
+   "kind": "proof",
+   "html": "Checked with one game. Other games can behave differently.",
+   "tiers": [
+    "mali-v9"
+   ]
+  }
+ ]
 }

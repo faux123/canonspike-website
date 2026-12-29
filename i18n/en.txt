@@ -150,7 +150,7 @@ For DirectX 8 to 11 games.
 For DirectX 12 games.
 More settings
 PanVK reads these compressed textures by itself, so nothing has to be converted.
-Checked on the Anbernic RG557 (Mali-G615) with test programs, GameNative 1.4.3 prerelease, and a PanVK test build from 2026-12-26. Real games and other Mali chips are not tested yet.
+Checked on the Anbernic RG557 (Mali-G615): test programs with GameNative 1.4.3 prerelease and a PanVK test build from 2026-12-26, and one DirectX 11 game. Other Mali chips are not tested yet.
 Did you set up a game with an older GameNative? It keeps its old versions. Open its settings and choose the two versions above.
 No settings for this chip yet.
 Windows games. For version 11.
@@ -179,25 +179,30 @@ Add the driver and leave the rest as it is. I know of no setting that helps PanV
 Games for the first Xbox.
 Add a driver, then choose the PanVK ZIP file
 It takes effect the next time you start a game. Leave the rest as it is.
-Switch games. Names read in the app's public source.
-Install the PanVK ZIP file, then choose it
+Switch games.
+Install the driver ZIP file, then choose it
 Players report it
 Two players use it, on a Mali-G615 and on an Immortalis-G925. Both still have problems in some games.
-Fast. Accurate if effects are missing
+If effects are missing:
 The app says that Fast is fine for most games.
+<b>If you change it:</b> Accurate cost about a quarter of the speed in one game.
 The app saves finished shaders, so games stutter less.
-Default. Balanced if objects flicker
+If a game is too slow:
+The game draws fewer pixels, so the picture is softer.
+If a game has graphics problems:
 The app says that Balanced may fix some games.
 Off. On if a game stutters a lot
 It can cut stutter, but the app warns of picture errors.
-I have not tested Eden with PanVK myself.
+Checked with one game. Other games can behave differently.
 Switch games. Read in version 0.2.3.
-Add the PanVK ZIP file, tap Install, then choose it
-You need it. With my Pixel 7's own driver, the app said that nothing is drawn.
-At 0.5x, the picture of one game turned white and blue. At 1x it was right.
+Add the driver ZIP file, tap Install, then choose it
+With my Pixel 7's own driver, the app said that nothing is drawn.
+Below 1x the graphics chip has much less work, and the picture is softer.
+<b>If you change it:</b> At 0.5x, the picture of one game turned white and blue.
 It is on from the start. Leave it on, so games stutter less the next time you start them.
 The driver was checked on the Google Pixel 7 (Mali-G710) with Peanuts Native 0.1.8 on 2026-12-03, the resolution on the Retroid Pocket 4 Pro (Mali-G77) with PanVK 2.1.0 beta 11 on 2026-12-21. Newer versions of PanVK are not tested here yet.
 Switch 2 games. Read in version 0.2.7 beta.
+Install the PanVK ZIP file, then choose it
 Other upscalers gave this player a wrong picture.
 At 720p the picture stayed black for this player.
 On, if the app closes by itself
