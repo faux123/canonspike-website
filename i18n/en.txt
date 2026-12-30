@@ -218,6 +218,16 @@ Softer, if the app closes by itself
 It saves memory. Large textures look a little softer.
 The other choice, if the app closes when a scene loads
 All three reports come from one player on Discord, with one game, on a POCO X7 Pro (Mali-G720) with Swap2-Native 0.2.7 and PanVK 2.1.0 beta 16. Newer versions of PanVK are not tested here yet.
+3DS games.
+A driver that you install works only with Vulkan. AzaharPlus starts with OpenGLES, which always uses the device's own driver.
+Install the driver ZIP file, then choose it. Close the note that the graphics chip is not an Adreno.
+AzaharPlus then uses the driver for every game.
+If a game stutters when something new appears:
+New shaders are built in the background. Objects can be missing for a moment.
+If a game runs at full speed and you want a sharper picture:
+Every step up gives the graphics chip much more work.
+It calculates like the real console in more cases. It costs speed.
+Some games draw a second picture for the 3D effect, and your screen doesn't show it. In other games this setting makes the picture flicker.
 If something looks wrong
 Black screen
 Close the game, start it again, and wait a minute. Still black? Go back to your device's own driver and try the game once more. If it is black there too, the driver is not the cause.

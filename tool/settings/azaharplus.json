@@ -1,0 +1,174 @@
+{
+ "id": "azaharplus",
+ "order": 130,
+ "name": "AzaharPlus",
+ "intro": "3DS games.",
+ "tiers": [
+  "mali-v7",
+  "mali-v9",
+  "mali-v10",
+  "adreno-6",
+  "adreno-7",
+  "adreno-8"
+ ],
+ "tests": [],
+ "settings": [
+  {
+   "group": "renderer",
+   "name": "Graphics API",
+   "path": "Settings, Graphics",
+   "default": "OpenGLES",
+   "main": true,
+   "values": [
+    {
+     "value": "Vulkan",
+     "tiers": [
+      "mali-v7",
+      "mali-v9",
+      "mali-v10",
+      "adreno-6",
+      "adreno-7",
+      "adreno-8"
+     ],
+     "tests": []
+    }
+   ],
+   "why": "A driver that you install works only with Vulkan. AzaharPlus starts with OpenGLES, which always uses the device's own driver.",
+   "breaks": "",
+   "measured": [],
+   "reports": []
+  },
+  {
+   "group": "driver",
+   "name": "GPU Driver Manager",
+   "path": "Options",
+   "default": "System GPU driver",
+   "main": true,
+   "values": [
+    {
+     "do": "Install the driver ZIP file, then choose it",
+     "tiers": [
+      "adreno-6",
+      "adreno-7",
+      "adreno-8"
+     ],
+     "tests": []
+    },
+    {
+     "do": "Install the driver ZIP file, then choose it. Close the note that the graphics chip is not an Adreno.",
+     "tiers": [
+      "mali-v7",
+      "mali-v9",
+      "mali-v10"
+     ],
+     "tests": []
+    }
+   ],
+   "why": "AzaharPlus then uses the driver for every game.",
+   "breaks": "",
+   "measured": [],
+   "reports": []
+  },
+  {
+   "group": "renderer",
+   "name": "Enable Asynchronous Shader Compilation",
+   "path": "Settings, Graphics",
+   "default": "Off",
+   "values": [
+    {
+     "value": "On",
+     "when": "If a game stutters when something new appears",
+     "tiers": [
+      "mali-v7",
+      "mali-v9",
+      "mali-v10",
+      "adreno-6",
+      "adreno-7",
+      "adreno-8"
+     ],
+     "tests": []
+    }
+   ],
+   "why": "New shaders are built in the background. Objects can be missing for a moment.",
+   "breaks": "",
+   "measured": [],
+   "reports": []
+  },
+  {
+   "group": "resolution",
+   "name": "Internal Resolution",
+   "path": "Settings, Graphics",
+   "default": "Native (400x240)",
+   "values": [
+    {
+     "value": "2x Native (800x480)",
+     "when": "If a game runs at full speed and you want a sharper picture",
+     "tiers": [
+      "mali-v7",
+      "mali-v9",
+      "mali-v10",
+      "adreno-6",
+      "adreno-7",
+      "adreno-8"
+     ],
+     "tests": []
+    }
+   ],
+   "why": "Every step up gives the graphics chip much more work.",
+   "breaks": "",
+   "measured": [],
+   "reports": []
+  },
+  {
+   "group": "accuracy",
+   "name": "Accurate Multiplication",
+   "path": "Settings, Graphics",
+   "default": "Off",
+   "values": [
+    {
+     "value": "On",
+     "when": "If a game has graphics problems",
+     "tiers": [
+      "mali-v7",
+      "mali-v9",
+      "mali-v10",
+      "adreno-6",
+      "adreno-7",
+      "adreno-8"
+     ],
+     "tests": []
+    }
+   ],
+   "why": "It calculates like the real console in more cases. It costs speed.",
+   "breaks": "",
+   "measured": [],
+   "reports": []
+  },
+  {
+   "group": "accuracy",
+   "name": "Disable Right Eye Render",
+   "path": "Settings, Graphics",
+   "default": "Off",
+   "values": [
+    {
+     "value": "On",
+     "when": "If a game is too slow",
+     "tiers": [
+      "mali-v7",
+      "mali-v9",
+      "mali-v10",
+      "adreno-6",
+      "adreno-7",
+      "adreno-8"
+     ],
+     "tests": []
+    }
+   ],
+   "why": "Some games draw a second picture for the 3D effect, and your screen doesn't show it. In other games this setting makes the picture flicker.",
+   "breaks": "",
+   "measured": [],
+   "reports": []
+  }
+ ],
+ "notes": []
+}

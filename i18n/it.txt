@@ -218,6 +218,16 @@ Softer, se l'app si chiude da sola
 Risparmia memoria. Le texture grandi sono un po' più morbide.
 L'altra scelta, se l'app si chiude mentre carica una scena
 Tutte e tre le segnalazioni vengono da un solo giocatore su Discord, con un solo gioco, su un POCO X7 Pro (Mali-G720) con Swap2-Native 0.2.7 e PanVK 2.1.0 beta 16. Le versioni più recenti di PanVK non sono ancora state testate qui.
+Giochi 3DS.
+Un driver installato funziona solo con Vulkan. AzaharPlus parte con OpenGLES, che usa sempre il driver proprio del dispositivo.
+Installa il file ZIP del driver, poi sceglilo. Chiudi l'avviso che il chip grafico non è un Adreno.
+AzaharPlus usa poi il driver per tutti i giochi.
+Se un gioco va a scatti quando appare qualcosa di nuovo:
+I nuovi shader vengono creati in background. Per un momento possono mancare degli oggetti.
+Se un gioco va a piena velocità e vuoi un'immagine più nitida:
+Ogni livello in più dà molto più lavoro al chip grafico.
+Calcola come la console reale in più casi. Costa velocità.
+Alcuni giochi disegnano una seconda immagine per l'effetto 3D, che il tuo schermo non mostra. In altri giochi questa impostazione fa sfarfallare l'immagine.
 Se qualcosa non va
 Schermo nero
 Chiudi il gioco, riavvialo e aspetta un minuto. Ancora nero? Torna al driver originale del dispositivo e prova il gioco un'altra volta. Se resta nero anche lì, la causa non è il driver.

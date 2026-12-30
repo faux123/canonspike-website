@@ -218,6 +218,16 @@ Softer, si l'application se ferme toute seule
 Cela économise de la mémoire. Les grandes textures sont un peu plus douces.
 L'autre choix, si l'application se ferme au chargement d'une scène
 Les trois retours viennent d'un seul joueur sur Discord, avec un seul jeu, sur un POCO X7 Pro (Mali-G720) avec Swap2-Native 0.2.7 et PanVK 2.1.0 bêta 16. Les versions plus récentes de PanVK ne sont pas encore testées ici.
+Jeux 3DS.
+Un pilote installé ne fonctionne qu'avec Vulkan. AzaharPlus démarre avec OpenGLES, qui utilise toujours le pilote propre à l'appareil.
+Installez le fichier ZIP du pilote, puis choisissez-le. Fermez le message qui dit que la puce graphique n'est pas une Adreno.
+AzaharPlus utilise ensuite le pilote pour tous les jeux.
+Si un jeu saccade quand quelque chose de nouveau apparaît :
+Les nouveaux shaders sont créés en arrière-plan. Des objets peuvent manquer un instant.
+Si un jeu tourne à pleine vitesse et que vous voulez une image plus nette :
+Chaque niveau en plus donne beaucoup plus de travail à la puce graphique.
+Les calculs suivent la vraie console dans plus de cas. Cela coûte de la vitesse.
+Certains jeux dessinent une deuxième image pour l'effet 3D, que votre écran n'affiche pas. Dans d'autres jeux, ce réglage fait clignoter l'image.
 Si l'image a un problème
 Écran noir
 Fermez le jeu, relancez-le et attendez une minute. Toujours noir ? Revenez au pilote d'origine de votre appareil et réessayez le jeu. S'il reste noir là aussi, le pilote n'est pas en cause.

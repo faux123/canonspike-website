@@ -218,6 +218,16 @@ Softer, wenn sich die App von selbst schließt
 Es spart Arbeitsspeicher. Große Texturen sehen etwas weicher aus.
 Die andere Auswahl, wenn sich die App beim Laden einer Szene schließt
 Alle drei Meldungen stammen von einem Spieler auf Discord, mit einem Spiel, auf einem POCO X7 Pro (Mali-G720) mit Swap2-Native 0.2.7 und PanVK 2.1.0 Beta 16. Neuere Versionen von PanVK sind hier noch nicht getestet.
+3DS-Spiele.
+Ein installierter Treiber wirkt nur mit Vulkan. AzaharPlus startet mit OpenGLES, und das nutzt immer den eigenen Treiber des Geräts.
+Installiere die ZIP-Datei des Treibers und wähle ihn dann aus. Schließe den Hinweis, dass der Grafikchip kein Adreno ist.
+AzaharPlus nutzt den Treiber dann für jedes Spiel.
+Wenn ein Spiel ruckelt, sobald etwas Neues erscheint:
+Neue Shader entstehen im Hintergrund. Objekte können kurz fehlen.
+Wenn ein Spiel mit voller Geschwindigkeit läuft und du ein schärferes Bild willst:
+Jede Stufe höher macht dem Grafikchip viel mehr Arbeit.
+Die Berechnung entspricht in mehr Fällen der echten Konsole. Das kostet Geschwindigkeit.
+Manche Spiele zeichnen für den 3D-Effekt ein zweites Bild, das dein Bildschirm nicht zeigt. In anderen Spielen flackert das Bild mit dieser Einstellung.
 Wenn etwas falsch aussieht
 Schwarzer Bildschirm
 Beende das Spiel, starte es noch einmal und warte eine Minute. Immer noch schwarz? Wechsle zurück zum eigenen Treiber deines Geräts und probier das Spiel noch einmal. Bleibt es auch dort schwarz, liegt es nicht am Treiber.
