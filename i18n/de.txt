@@ -282,8 +282,11 @@ Dolphin zeichnet Neues erst mit einem allgemeinen Shader und baut den schnellen 
 Installiere die ZIP-Datei des Treibers und wähle ihn dann aus. Schließe den Hinweis, dass der Grafikchip kein Adreno ist
 Mit einem Mali-Chip brauchst du Version 2127.1-A oder neuer.
 Ein installierter Treiber wirkt nur mit Vulkan. AzaharPlus startet mit OpenGLES, und das nutzt immer den eigenen Treiber des Geräts.
+Wenn du zwei Bildschirme hast und beide dasselbe Bild zeigen, drücke im Spiel auf Zurück und tippe einmal auf Swap Screens. AzaharPlus merkt es sich.
+Speichere im Spiel selbst, bevor du AzaharPlus aktualisierst. Schnellspeicherstände aus einer älteren Version lassen sich danach vielleicht nicht mehr laden.
 AzaharPlus nutzt den Treiber dann für jedes Spiel.
 Manche Spiele zeichnen für den 3D-Effekt ein zweites Bild, das dein Bildschirm nicht zeigt. In anderen Spielen flackert das Bild mit dieser Einstellung.
+AzaharPlus zeigt dann dasselbe Bild nicht zweimal. In einem Spiel mit 30 FPS lief es ohne Tempolimit auf dem RG DS etwa 10 Prozent schneller.
 Die Berechnung entspricht in mehr Fällen der echten Konsole. Das kostet Geschwindigkeit.
 Neue Shader entstehen im Hintergrund. Objekte können kurz fehlen.
 Wenn etwas falsch aussieht

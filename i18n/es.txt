@@ -282,8 +282,11 @@ Dolphin dibuja primero lo nuevo con un shader general y prepara el rápido en se
 Instala el archivo ZIP del driver y luego elígelo. Cierra el aviso de que el chip gráfico no es un Adreno
 Con un chip Mali, usa la versión 2127.1-A o posterior.
 Un driver instalado solo funciona con Vulkan. AzaharPlus empieza con OpenGLES, que siempre usa el driver propio del dispositivo.
+Si tienes dos pantallas y las dos muestran la misma imagen, pulsa Atrás durante el juego y toca Swap Screens una vez. AzaharPlus lo recuerda.
+Antes de actualizar AzaharPlus, guarda dentro del juego. Los guardados rápidos de una versión anterior pueden dejar de cargarse.
 AzaharPlus usa entonces el driver en todos los juegos.
 Algunos juegos dibujan una segunda imagen para el efecto 3D que tu pantalla no muestra. En otros juegos, este ajuste hace parpadear la imagen.
+Así AzaharPlus no muestra dos veces la misma imagen. En un juego de 30 FPS sin límite de velocidad, fue alrededor de un 10 % más rápido en la RG DS.
 Calcula como la consola real en más casos. Cuesta velocidad.
 Los shaders nuevos se crean en segundo plano. Pueden faltar objetos por un momento.
 Si algo se ve mal

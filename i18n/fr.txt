@@ -282,8 +282,11 @@ Dolphin dessine d'abord les nouveautés avec un shader général et prépare le 
 Installez le fichier ZIP du pilote, puis choisissez-le. Fermez le message disant que la puce graphique n'est pas une Adreno
 Avec une puce Mali, utilisez la version 2127.1-A ou plus récente.
 Un pilote installé ne fonctionne qu'avec Vulkan. AzaharPlus démarre avec OpenGLES, qui utilise toujours le pilote propre à l'appareil.
+Si vous avez deux écrans et que les deux montrent la même image, appuyez sur Retour pendant le jeu et touchez une fois Swap Screens. AzaharPlus s'en souvient.
+Avant de mettre à jour AzaharPlus, sauvegardez dans le jeu. Les sauvegardes rapides d'une version plus ancienne peuvent ne plus se charger.
 AzaharPlus utilise ensuite le pilote pour tous les jeux.
 Certains jeux dessinent une deuxième image pour l'effet 3D, que votre écran n'affiche pas. Dans d'autres jeux, ce réglage fait clignoter l'image.
+AzaharPlus n'affiche alors plus deux fois la même image. Dans un jeu à 30 FPS sans limite de vitesse, il a été environ 10 % plus rapide sur la RG DS.
 Les calculs suivent la vraie console dans plus de cas. Cela coûte de la vitesse.
 Les nouveaux shaders sont créés en arrière-plan. Des objets peuvent manquer un instant.
 Si l'image a un problème

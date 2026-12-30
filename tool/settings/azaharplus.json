@@ -12,7 +12,19 @@
   "adreno-7",
   "adreno-8"
  ],
- "tests": [],
+ "tests": [
+  {
+   "id": "az-rgds",
+   "tier": "mali-v7",
+   "device": "Anbernic RG DS",
+   "gpu": "Mali-G52",
+   "app": "2127.1-A",
+   "driver": "PanVK 2.1.0 beta 18 test build",
+   "driver_sha256": "13abdfbc32cf",
+   "date": "2026-12-30",
+   "what": "one game, standing still in a room, 3 starts each"
+  }
+ ],
  "settings": [
   {
    "group": "renderer",
@@ -31,7 +43,9 @@
       "adreno-7",
       "adreno-8"
      ],
-     "tests": []
+     "tests": [
+      "az-rgds"
+     ]
     }
    ],
    "why": "A driver that you install works only with Vulkan. AzaharPlus starts with OpenGLES, which always uses the device's own driver.",
@@ -66,7 +80,9 @@
       "mali-v9",
       "mali-v10"
      ],
-     "tests": []
+     "tests": [
+      "az-rgds"
+     ]
     }
    ],
    "why": "AzaharPlus then uses the driver for every game.",
@@ -173,7 +189,43 @@
    "breaks": "",
    "measured": [],
    "reports": []
+  },
+  {
+   "group": "renderer",
+   "name": "Skip Presenting Duplicate Frames",
+   "path": "Options, Settings, Graphics",
+   "default": "Off",
+   "values": [
+    {
+     "value": "On",
+     "when": "If a game is too slow",
+     "tiers": [
+      "mali-v7",
+      "mali-v9",
+      "mali-v10",
+      "adreno-6",
+      "adreno-7",
+      "adreno-8"
+     ],
+     "tests": [
+      "az-rgds"
+     ]
+    }
+   ],
+   "why": "AzaharPlus then doesn't show the same picture twice. In one 30 FPS game without a speed limit it ran about 10 percent faster on the RG DS.",
+   "breaks": "",
+   "measured": [],
+   "reports": []
   }
  ],
- "notes": []
+ "notes": [
+  {
+   "kind": "tip",
+   "html": "If you have two screens and both show the same picture, press Back during a game and tap Swap Screens once. AzaharPlus remembers it."
+  },
+  {
+   "kind": "tip",
+   "html": "Before you update AzaharPlus, save inside the game. Quick saves from an older version may not load any more."
+  }
+ ]
 }
