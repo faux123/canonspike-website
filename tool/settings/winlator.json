@@ -7,7 +7,10 @@
   "tiers": [
     "mali-v7",
     "mali-v9",
-    "mali-v10"
+    "mali-v10",
+    "adreno-6",
+    "adreno-7",
+    "adreno-8"
   ],
   "tests": [],
   "settings": [
@@ -26,6 +29,15 @@
             "mali-v10"
           ],
           "tests": []
+        },
+        {
+          "do": "Change the Vulkan driver from Turnip to Vortek. Tap the install button beside the list, pick the ZIP file, then choose the driver",
+          "tiers": [
+            "adreno-6",
+            "adreno-7",
+            "adreno-8"
+          ],
+          "tests": []
         }
       ],
       "why": "Winlator shows no error for a wrong file, so check that the driver is in the list.",
@@ -38,19 +50,21 @@
       "name": "DXVK",
       "path": "Containers, Edit, DX Wrapper, DXVK Configuration",
       "default": "2.4.1 or 1.10.3",
-      "main": true,
+      "main": false,
       "values": [
         {
-          "do": "2.7.1 or newer",
+          "value": "2.4.1",
+          "when": "If a game has graphics problems",
           "tiers": [
             "mali-v7",
             "mali-v9",
             "mali-v10"
           ],
-          "tests": []
+          "tests": [],
+          "why": "Only if the list shows 1.10.3. Winlator can choose that old version because it looks at your phone's own driver, not at PanVK."
         }
       ],
-      "why": "Winlator can choose the old 1.10.3 because it looks at your phone's own driver, not at PanVK.",
+      "why": "",
       "breaks": "",
       "measured": [],
       "reports": []
@@ -63,7 +77,7 @@
       "main": true,
       "values": [
         {
-          "do": "3.0 or newer",
+          "do": "Tap the install button beside the list, then Download File, and choose 3.0b",
           "tiers": [
             "mali-v7",
             "mali-v9",

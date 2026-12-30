@@ -142,12 +142,11 @@ Jeux 3DS
 Quelle puce graphique avez-vous ?
 Vous ne savez pas ? La <a href="/drivers/">page des pilotes</a> indique la puce de nombreux appareils.
 Télécharger PanVK
-Pas encore de réglages pour cette puce.
+Télécharger Turnip
 Téléchargez le ZIP sans le décompresser
 Ouvrez
 Importez le fichier ZIP
 Choisissez le pilote que vous avez importé. Options se trouve sur la page du jeu
-Utilisez la version 1.4.3 ou une plus récente.
 Réglez ensuite ceci
 Pour les jeux DirectX 8 à 11.
 Pour les jeux DirectX 12.
@@ -155,6 +154,7 @@ Plus de réglages
 PanVK lit lui-même ces textures compressées, il n'y a donc rien à convertir.
 Performance et Extreme n'ont rien apporté de net.
 <span>Mesuré dans un jeu</span> ·
+Utilisez la version 1.4.3 ou une plus récente.
 Vous avez configuré un jeu avec un GameNative plus ancien ? Il garde ses anciennes versions. Ouvrez ses réglages et choisissez les deux versions ci-dessus.
 <span>Pas encore testé sur cette puce</span> <span class="lk">Détails</span>
 Pas encore testé
@@ -170,21 +170,26 @@ Si le jeu ne démarre pas ou si l'image est incorrecte, revenez à la version qu
 C'est plus strict, mais beaucoup plus lent.
 Compatibility a fait passer la vitesse d'environ 44 à 27 FPS dans un jeu.
 Réglez le pilote Vulkan sur Vortek. Touchez le bouton d'installation à côté de la liste, choisissez le fichier ZIP, puis le pilote
+Changez le pilote Vulkan de Turnip à Vortek. Touchez le bouton d'installation à côté de la liste, choisissez le fichier ZIP, puis choisissez le pilote
 Pour la version 11.
-Winlator peut choisir l'ancienne version 1.10.3, car il regarde le pilote d'origine de votre téléphone, pas PanVK.
-<b>2.7.1 ou plus récent</b>
 Seulement pour les jeux DirectX 12.
-<b>3.0 ou plus récent</b>
+<b>Touchez le bouton d'installation à côté de la liste, puis Download File, et choisissez 3.0b</b>
 Winlator n'affiche pas d'erreur pour un mauvais fichier. Vérifiez donc que le pilote est dans la liste.
+L'image a des défauts
+Seulement si la liste affiche 1.10.3. Winlator peut choisir l'ancienne version 1.10.3, car il regarde le pilote d'origine de votre téléphone, pas PanVK.
 C'est le réglage le plus strict, attendez-vous donc à moins de vitesse.
-Choisissez le fichier ZIP
-Choisissez le pilote que vous avez installé. La roue dentée à côté de Graphics Driver ouvre cette page
+Touchez Browse files et choisissez le fichier ZIP
+Choisissez le pilote que vous avez installé
 PanVK lit lui-même ces textures compressées. Bannerlator avertit que la conversion des textures peut bloquer le téléphone.
-Vous ne le voyez que si Display backend est réglé sur Wayland. Il est fait pour le pilote PanVK d'un autre développeur, et avec le mien il peut causer des scintillements ou des déchirures. Vérifiez ensuite BCn Emulation, car l'application peut le changer de nouveau.
+<b>2.7.1 ou plus récent</b>
+<b>3.0 ou plus récent</b>
+Vous ne le voyez que si Display backend est réglé sur Wayland. Il est fait pour le pilote PanVK d'un autre développeur, et avec le mien il peut causer des scintillements ou des déchirures. Vérifiez ensuite BCn texture emulation, car l'application peut le changer de nouveau.
 Désactivé
-Réglages lus dans la version 3.5.0.
+Noms des menus lus dans les versions 3.4.1 et 3.5.0-pre2, tels qu'une nouvelle installation les affiche. Si vous avez mis à jour depuis une version plus ancienne ou choisi le style Classic, les mêmes réglages ont d'autres noms et d'autres emplacements.
 Touchez Import, choisissez le fichier ZIP du pilote, puis sélectionnez-le dans la liste
 PanVK n'est utilisé qu'avec Vulkan. Une nouvelle installation d'ARMSX2 3.1 démarre avec Vulkan. Si vous aviez d'abord installé une version plus ancienne, vérifiez-le, car votre ancien choix est conservé.
+Turnip n'est utilisé qu'avec Vulkan. Une nouvelle installation d'ARMSX2 3.1 démarre avec Vulkan. Si vous aviez d'abord installé une version plus ancienne, vérifiez-le, car votre ancien choix est conservé.
+ARMSX2 peut vous proposer son propre Turnip. Vous pouvez refuser et garder celui que vous avez choisi.
 L'application l'affiche quand Graphics API est sur Auto ou Vulkan. Redémarrez ensuite le jeu.
 Réglages lus dans la version 3.1.
 Il manque des effets
@@ -196,27 +201,33 @@ Activé
 Moins de pixels, c'est moins de travail pour la puce graphique, mais l'image est moins nette.
 Le jeu n'attend plus que la puce graphique ait renvoyé ses données. L'application qualifie ce mode d'expérimental.
 Des effets peuvent manquer ou arriver un instant trop tard. Dans ce cas, revenez à Accurate.
+Seulement pour l'Adreno 740 (Snapdragon 8 Gen 2). L'application indique que certaines versions récentes de Turnip y affichent des erreurs d'image sans cette option. Vous la voyez après avoir importé un pilote.
+Si rien ne change, désactivez-le.
 Chaque niveau supplémentaire donne beaucoup plus de travail à la puce graphique. Certains jeux affichent alors des lueurs ou des lignes au mauvais endroit.
 Choisissez Vulkan. Avec Auto, l'application n'affiche pas sa liste de pilotes
 High garde un rendu correct dans les parties très sombres de l'image. Dans un jeu, la puce graphique a eu jusqu'à un cinquième de travail en plus, et le jeu est resté à 30 FPS.
 Travail de la puce graphique, moins c'est mieux
+Sur la plupart des puces Adreno, ARMSX3 démarre avec son propre Turnip. Après une mise à jour de l'application, il peut vous le proposer de nouveau. Vous pouvez refuser et garder celui que vous avez choisi.
 Vérifié avec un seul jeu. D'autres jeux peuvent se comporter différemment.
+Le jeu saccade
 L'écran reste noir
 À 0.5x, la puce graphique a eu environ moitié moins de travail dans un jeu. L'image est moins nette.
+Cela garde la puce graphique à sa vitesse maximale. L'application indique que cela supprime les saccades quand une scène devient soudain lourde.
+L'appareil chauffe davantage et la batterie se vide plus vite.
 L'application choisit elle-même High pour un jeu dont les combats restaient noirs avec Low.
 Avec Low, un jeu montrait des taches bleues et vertes dans les parties très sombres.
 Cela a aidé dans God of War Collection sur un appareil avec une puce Adreno. Personne ne l'a essayé avec PanVK.
 Une valeur trop élevée peut ralentir ou arrêter un jeu sur les téléphones avec peu de mémoire.
-Télécharger Turnip
+Cela a aidé dans God of War Collection sur un appareil avec une puce Adreno. Les versions plus récentes de l'application augmentent d'elles-mêmes la limite pour ce jeu.
 XenDroid ne peut charger un autre pilote que sur les téléphones avec une puce Adreno. Avec une puce Mali, utilisez <a href="#xendroid-plus">Xendroid Plus</a>.
 Touchez-le et choisissez le fichier ZIP du pilote
 L'application demande un Adreno 740 ou plus récent.
-L'image a des défauts
 Il décide comment l'application répond à un jeu qui demande ce qui est visible. Fake est le plus rapide, mais certains effets peuvent être faux.
 Le choix de l'application est plus lent, mais il évite des blocages sur certaines puces Adreno. Si l'application se bloque ou se ferme, revenez-y.
 L'application le dit plus lent, mais exact pour chaque pixel.
 Réglez la hauteur sur la même valeur. Cela donne beaucoup plus de travail à la puce graphique.
 Réglez la largeur sur la même valeur.
+Pas encore de réglages pour cette puce.
 Touchez Import ZIP et choisissez le fichier, puis vérifiez qu'il est marqué In use
 Il est activé dès le départ. Laissez-le activé, car l'autre méthode donne plus de travail à une puce Mali. Vous ne le voyez qu'au niveau de réglages All.
 PanVK n'a pas cette fonction. Vous le voyez aux niveaux de réglages Advanced et All.
@@ -237,7 +248,6 @@ L'application garde les shaders déjà préparés, les jeux saccadent donc moins
 <span>Des joueurs l'utilisent, je ne l'ai pas encore testé</span> <span class="lk">Détails</span>
 Signalé par des joueurs
 Deux joueurs l'utilisent, sur un Mali-G615 et sur un Immortalis-G925. Tous deux ont encore des problèmes dans certains jeux.
-Le jeu saccade
 Accurate a réduit d'environ un quart la vitesse d'un jeu.
 Le jeu dessine moins de pixels, l'image est donc moins nette.
 Selon l'application, Balanced peut corriger certains jeux.

@@ -142,12 +142,11 @@ Juegos de 3DS
 ¿Qué chip gráfico tienes?
 ¿No lo sabes? En la <a href="/drivers/">página de drivers</a> aparecen muchos dispositivos con su chip.
 Descargar PanVK
-Todavía no hay ajustes para este chip.
+Descargar Turnip
 Descarga el ZIP y no lo descomprimas
 Abre
 Importa el archivo ZIP
 Elige el driver que importaste. Options está en la página del juego
-Usa la versión 1.4.3 o posterior.
 Después ajusta esto
 Para juegos con DirectX 8 a 11.
 Para juegos con DirectX 12.
@@ -155,6 +154,7 @@ Más ajustes
 PanVK lee por sí mismo estas texturas comprimidas, así que no hay que convertir nada.
 Performance y Extreme no aportaron una mejora clara.
 <span>Medido en un juego</span> ·
+Usa la versión 1.4.3 o posterior.
 ¿Configuraste un juego con un GameNative anterior? Conserva sus versiones antiguas. Abre sus ajustes y elige las dos versiones de arriba.
 <span>Sin probar aún en este chip</span> <span class="lk">Detalles</span>
 Sin probar aún
@@ -170,21 +170,26 @@ Si el juego no arranca o la imagen sale mal, vuelve a la versión que tenías.
 Es más estricto, pero mucho más lento.
 Compatibility bajó la velocidad de unos 44 a 27 FPS en un juego.
 Pon Vortek como driver Vulkan. Toca el botón de instalar junto a la lista, elige el archivo ZIP y luego elige el driver
+Cambia el driver de Vulkan de Turnip a Vortek. Toca el botón de instalar junto a la lista, elige el archivo ZIP y luego elige el driver
 Para la versión 11.
-Winlator puede elegir la antigua 1.10.3 porque se fija en el driver propio de tu móvil, no en PanVK.
-<b>2.7.1 o posterior</b>
 Solo para juegos con DirectX 12.
-<b>3.0 o posterior</b>
+<b>Toca el botón de instalar junto a la lista, luego Download File, y elige 3.0b</b>
 Winlator no avisa si el archivo es incorrecto, así que comprueba que el driver aparece en la lista.
+La imagen tiene errores
+Solo si la lista muestra 1.10.3. Winlator puede elegir la antigua 1.10.3 porque se fija en el driver propio de tu móvil, no en PanVK.
 Es el ajuste más estricto, así que espera menos velocidad.
-Elige el archivo ZIP
-Elige el driver que instalaste. El engranaje junto a Graphics Driver abre esta página
+Toca Browse files y elige el archivo ZIP
+Elige el driver que instalaste
 PanVK lee estas texturas comprimidas por sí mismo. Bannerlator avisa de que convertir texturas puede bloquear el teléfono.
-Solo lo ves si Display backend está en Wayland. Está hecho para el driver PanVK de otro desarrollador, y con el mío puede causar parpadeos o cortes en la imagen. Comprueba después BCn Emulation, porque la app puede volver a cambiarlo.
+<b>2.7.1 o posterior</b>
+<b>3.0 o posterior</b>
+Solo lo ves si Display backend está en Wayland. Está hecho para el driver PanVK de otro desarrollador, y con el mío puede causar parpadeos o cortes en la imagen. Comprueba después BCn texture emulation, porque la app puede volver a cambiarlo.
 Desactivado
-Ajustes leídos en la versión 3.5.0.
+Nombres de menú leídos en las versiones 3.4.1 y 3.5.0-pre2, tal como los muestra una instalación nueva. Si actualizaste desde una versión anterior o elegiste el estilo Classic, los mismos ajustes tienen otros nombres y están en otros sitios.
 Toca Import, elige el archivo ZIP del driver y luego elígelo en la lista
 PanVK solo se usa con Vulkan. Una instalación nueva de ARMSX2 3.1 empieza con Vulkan. Si antes instalaste una versión anterior, compruébalo, porque tu elección antigua se conserva.
+Turnip solo se usa con Vulkan. Una instalación nueva de ARMSX2 3.1 empieza con Vulkan. Si antes instalaste una versión anterior, compruébalo, porque tu elección antigua se conserva.
+ARMSX2 puede ofrecerte un Turnip propio. Puedes rechazarlo y quedarte con el que elegiste.
 La app lo muestra cuando Graphics API está en Auto o Vulkan. Reinicia el juego después.
 Ajustes leídos en la versión 3.1.
 Faltan efectos
@@ -196,27 +201,33 @@ Activado
 Menos píxeles son menos trabajo para el chip gráfico, pero la imagen es menos nítida.
 El juego ya no espera a que el chip gráfico devuelva los datos. La app llama experimental a este modo.
 Pueden faltar efectos o llegar un momento tarde. En ese caso vuelve a Accurate.
+Solo para el Adreno 740 (Snapdragon 8 Gen 2). La app dice que algunas versiones recientes de Turnip muestran errores de imagen ahí sin esta opción. La ves después de importar un driver.
+Si no cambia nada, vuelve a desactivarlo.
 Cada nivel más alto da mucho más trabajo al chip gráfico. Algunos juegos muestran entonces brillos o líneas en el lugar equivocado.
 Elige Vulkan. Con Auto, la app no muestra su lista de drivers
 High mantiene correctas las partes muy oscuras de la imagen. En un juego dio al chip gráfico hasta una quinta parte más de trabajo, y el juego siguió a 30 FPS.
 Trabajo del chip gráfico, menos es mejor
+En la mayoría de los chips Adreno, ARMSX3 empieza con un Turnip propio. Después de actualizar la app, puede ofrecértelo otra vez. Puedes rechazarlo y quedarte con el que elegiste.
 Comprobado con un solo juego. Otros juegos pueden comportarse de otra forma.
+El juego da tirones
 La pantalla se queda en negro
 Con 0.5x, el chip gráfico tuvo más o menos la mitad de trabajo en un juego. La imagen es menos nítida.
+Mantiene el chip gráfico a su velocidad máxima. La app dice que así desaparecen los tirones cuando una escena se vuelve pesada de repente.
+El dispositivo se calienta más y la batería se gasta antes.
 La propia app elige High para un juego cuyos combates se quedaban en negro con Low.
 Con Low, un juego mostraba manchas azules y verdes en las partes muy oscuras.
 Ayudó en God of War Collection en un dispositivo con gráficos Adreno. Nadie lo ha probado con PanVK.
 Demasiado puede hacer que un juego vaya lento o se pare en teléfonos con poca memoria.
-Descargar Turnip
+Ayudó en God of War Collection en un dispositivo con gráficos Adreno. Las versiones más nuevas de la app suben el límite de ese juego por sí solas.
 XenDroid solo puede cargar otro driver en teléfonos con chip Adreno. Con un chip Mali, usa <a href="#xendroid-plus">Xendroid Plus</a>.
 Tócalo y elige el archivo ZIP del driver
 La app pide un Adreno 740 o posterior.
-La imagen tiene errores
 Decide cómo responde la app cuando un juego pregunta qué se ve. Fake es lo más rápido, pero algunos efectos pueden verse mal.
 La opción propia de la app es más lenta, pero evita bloqueos en algunos chips Adreno. Si la app se bloquea o se cierra, vuelve a ella.
 La app dice que es más lento, pero exacto en cada píxel.
 Pon la altura en el mismo valor. Da mucho más trabajo al chip gráfico.
 Pon la anchura en el mismo valor.
+Todavía no hay ajustes para este chip.
 Toca Import ZIP y elige el archivo; después comprueba que dice In use
 Está activado desde el principio. Déjalo así, porque la otra forma da más trabajo a un chip Mali. Solo lo ves en el nivel de ajustes All.
 PanVK no tiene esta función. Lo ves en los niveles de ajustes Advanced y All.
@@ -237,7 +248,6 @@ La app guarda los shaders ya preparados, así los juegos dan menos tirones.
 <span>Hay jugadores que lo usan, yo aún no lo he probado</span> <span class="lk">Detalles</span>
 Lo dicen jugadores
 Dos jugadores lo usan, en un Mali-G615 y en un Immortalis-G925. Ambos todavía tienen problemas en algunos juegos.
-El juego da tirones
 Accurate redujo la velocidad de un juego en torno a una cuarta parte.
 El juego dibuja menos píxeles, así que la imagen se ve menos nítida.
 Según la app, Balanced puede arreglar algunos juegos.

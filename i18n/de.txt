@@ -142,12 +142,11 @@ GameCube- und Wii-Spiele
 Welchen Grafikchip hast du?
 Nicht sicher? Auf der <a href="/drivers/">Treiberseite</a> stehen viele Geräte mit ihrem Chip.
 PanVK laden
-Für diesen Chip gibt es noch keine Einstellungen.
+Turnip laden
 Lade die ZIP-Datei, entpacke sie nicht
 Öffne
 Importiere die ZIP-Datei
 Wähle den importierten Treiber aus. Options findest du auf der Seite des Spiels
-Nimm Version 1.4.3 oder neuer.
 Stell dann das ein
 Für Spiele mit DirectX 8 bis 11.
 Für Spiele mit DirectX 12.
@@ -155,6 +154,7 @@ Weitere Einstellungen
 PanVK liest diese komprimierten Texturen selbst, deshalb muss nichts umgewandelt werden.
 Performance und Extreme brachten keinen klaren Gewinn.
 <span>In einem Spiel gemessen</span> ·
+Nimm Version 1.4.3 oder neuer.
 Hast du ein Spiel mit einem älteren GameNative eingerichtet? Dann behält es seine alten Versionen. Öffne die Einstellungen des Spiels und wähle die beiden Versionen von oben.
 <span>Auf diesem Chip noch nicht getestet</span> <span class="lk">Einzelheiten</span>
 Noch nicht getestet
@@ -170,21 +170,26 @@ Wenn das Spiel nicht startet oder das Bild falsch ist, geh zu der Version zurüc
 Es ist strenger, aber viel langsamer.
 Compatibility senkte das Tempo in einem Spiel von etwa 44 auf 27 FPS.
 Stell den Vulkan-Treiber auf Vortek. Tippe neben der Liste auf Installieren, wähle die ZIP-Datei und dann den Treiber
+Stelle den Vulkan-Treiber von Turnip auf Vortek um. Tippe auf die Installieren-Taste neben der Liste, wähle die ZIP-Datei und dann den Treiber aus
 Für Version 11.
-Winlator wählt manchmal das alte 1.10.3, weil es auf den eigenen Treiber deines Smartphones schaut und nicht auf PanVK.
-<b>2.7.1 oder neuer</b>
 Nur für Spiele mit DirectX 12.
-<b>3.0 oder neuer</b>
+<b>Tippe auf die Installieren-Taste neben der Liste, dann auf Download File, und wähle 3.0b</b>
 Winlator meldet keinen Fehler bei einer falschen Datei. Sieh deshalb nach, ob der Treiber in der Liste steht.
+Das Bild hat Fehler
+Nur wenn die Liste 1.10.3 zeigt. Winlator wählt manchmal das alte 1.10.3, weil es auf den eigenen Treiber deines Smartphones schaut und nicht auf PanVK.
 Es ist die strengste Einstellung, rechne also mit weniger Tempo.
-Wähle die ZIP-Datei
-Wähle den installierten Treiber aus. Das Zahnrad neben Graphics Driver öffnet diese Seite
+Tippe auf Browse files und wähle die ZIP-Datei
+Wähle den installierten Treiber aus
 PanVK liest diese komprimierten Texturen selbst. Bannerlator warnt, dass das Umwandeln von Texturen das Handy einfrieren kann.
-Du siehst es nur, wenn Display backend auf Wayland steht. Es ist für den PanVK-Treiber eines anderen Entwicklers gemacht und kann mit meinem Flackern oder zerrissene Bilder verursachen. Prüfe danach BCn Emulation, denn die App stellt es vielleicht wieder um.
+<b>2.7.1 oder neuer</b>
+<b>3.0 oder neuer</b>
+Du siehst es nur, wenn Display backend auf Wayland steht. Es ist für den PanVK-Treiber eines anderen Entwicklers gemacht und kann mit meinem Flackern oder zerrissene Bilder verursachen. Prüfe danach BCn texture emulation, denn die App stellt es vielleicht wieder um.
 Aus
-Einstellungen gelesen in Version 3.5.0.
+Menünamen gelesen in den Versionen 3.4.1 und 3.5.0-pre2, so wie eine neue Installation sie zeigt. Wenn du von einer älteren Version aktualisiert oder den Stil Classic gewählt hast, heißen dieselben Einstellungen anders und stehen an anderer Stelle.
 Tippe auf Import, wähle die ZIP-Datei des Treibers und wähle ihn dann in der Liste aus
 PanVK wird nur mit Vulkan genutzt. Eine neue Installation von ARMSX2 3.1 startet mit Vulkan. Wenn du zuerst eine ältere Version hattest, sieh nach, denn deine alte Wahl bleibt erhalten.
+Turnip wird nur mit Vulkan genutzt. Eine neue Installation von ARMSX2 3.1 startet mit Vulkan. Wenn du zuerst eine ältere Version hattest, sieh nach, denn deine alte Wahl bleibt erhalten.
+ARMSX2 bietet dir vielleicht einen eigenen Turnip an. Du kannst ablehnen und den behalten, den du gewählt hast.
 Die App zeigt es, wenn Graphics API auf Auto oder Vulkan steht. Starte das Spiel danach neu.
 Einstellungen gelesen in Version 3.1.
 Effekte fehlen
@@ -196,27 +201,33 @@ An
 Weniger Pixel machen dem Grafikchip weniger Arbeit, aber das Bild ist weicher.
 Das Spiel wartet nicht mehr, bis der Grafikchip Daten zurückgeschickt hat. Die App nennt diesen Modus experimentell.
 Effekte können fehlen oder einen Moment zu spät kommen. Geh dann zurück auf Accurate.
+Nur für den Adreno 740 (Snapdragon 8 Gen 2). Laut der App zeigen dort einige neuere Turnip-Versionen ohne diese Option Bildfehler. Du siehst sie, nachdem du einen Treiber importiert hast.
+Wenn sich nichts ändert, schalte es wieder aus.
 Jede Stufe höher macht dem Grafikchip viel mehr Arbeit. Manche Spiele zeigen dann Leuchten oder Linien an der falschen Stelle.
 Wähle Vulkan. Mit Auto zeigt die App ihre Treiberliste nicht
 Mit High stimmen auch sehr dunkle Bildteile. In einem Spiel hatte der Grafikchip damit bis zu ein Fünftel mehr Arbeit, und das Spiel lief weiter mit 30 FPS.
 Arbeit für den Grafikchip, weniger ist besser
+Auf den meisten Adreno-Chips startet ARMSX3 mit einem eigenen Turnip. Nach einem Update der App bietet sie ihn vielleicht wieder an. Du kannst ablehnen und den behalten, den du gewählt hast.
 Mit einem Spiel geprüft. Andere Spiele können sich anders verhalten.
+Das Spiel ruckelt
 Der Bildschirm bleibt schwarz
 Bei 0.5x hatte der Grafikchip in einem Spiel etwa halb so viel Arbeit. Das Bild ist weicher.
+Es hält den Grafikchip auf seiner höchsten Geschwindigkeit. Laut der App verschwindet damit das Ruckeln, wenn eine Szene plötzlich aufwendig wird.
+Das Gerät wird heißer und der Akku ist schneller leer.
 Die App selbst wählt High für ein Spiel, dessen Kämpfe mit Low schwarz blieben.
 Mit Low zeigte ein Spiel blaue und grüne Flecken in sehr dunklen Bildteilen.
 Es half in God of War Collection auf einem Gerät mit Adreno-Grafik. Mit PanVK hat es noch niemand probiert.
 Zu viel kann ein Spiel auf Handys mit wenig Speicher verlangsamen oder anhalten.
-Turnip laden
+Es half in God of War Collection auf einem Gerät mit Adreno-Grafik. Neuere Versionen der App erhöhen die Grenze für dieses Spiel von selbst.
 XenDroid kann nur auf Handys mit Adreno-Chip einen anderen Treiber laden. Mit einem Mali-Chip nimmst du <a href="#xendroid-plus">Xendroid Plus</a>.
 Tippe darauf und wähle die ZIP-Datei des Treibers
 Die App verlangt einen Adreno 740 oder neuer.
-Das Bild hat Fehler
 Es legt fest, wie die App antwortet, wenn ein Spiel fragt, was sichtbar ist. Fake ist am schnellsten, aber manche Effekte können falsch aussehen.
 Die Wahl der App ist langsamer, vermeidet aber Hänger auf manchen Adreno-Chips. Wenn die App hängt oder sich schließt, stell es zurück.
 Die App nennt es langsamer, aber für jeden Pixel genau.
 Stell die Höhe auf denselben Wert. Es macht dem Grafikchip viel mehr Arbeit.
 Stell die Breite auf denselben Wert.
+Für diesen Chip gibt es noch keine Einstellungen.
 Tippe auf Import ZIP und wähle die Datei, dann prüfe, ob dort In use steht
 Es ist von Anfang an eingeschaltet. Lass es an, denn der andere Weg macht einem Mali-Chip mehr Arbeit. Du siehst es nur in der Einstellungsstufe All.
 PanVK hat diese Funktion nicht. Du siehst es in den Einstellungsstufen Advanced und All.
@@ -237,7 +248,6 @@ Die App speichert fertige Shader, dadurch ruckeln Spiele weniger.
 <span>Spieler nutzen es, von mir noch nicht getestet</span> <span class="lk">Einzelheiten</span>
 Von Spielern gemeldet
 Zwei Spieler nutzen es, auf einem Mali-G615 und auf einem Immortalis-G925. Beide haben in manchen Spielen noch Probleme.
-Das Spiel ruckelt
 Accurate kostete in einem Spiel etwa ein Viertel der Geschwindigkeit.
 Das Spiel zeichnet weniger Pixel, das Bild ist deshalb weicher.
 Laut App kann Balanced manche Spiele reparieren.

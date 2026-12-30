@@ -7,23 +7,29 @@
   "tiers": [
     "mali-v7",
     "mali-v9",
-    "mali-v10"
+    "mali-v10",
+    "adreno-6",
+    "adreno-7",
+    "adreno-8"
   ],
   "tests": [],
   "settings": [
     {
       "group": "driver",
       "name": "Install GPU driver",
-      "path": "Adrenotools GPU Drivers",
+      "path": "Contents, Installed, GPU drivers",
       "default": "",
       "main": true,
       "values": [
         {
-          "do": "Pick the ZIP file",
+          "do": "Tap Browse files and pick the ZIP file",
           "tiers": [
             "mali-v7",
             "mali-v9",
-            "mali-v10"
+            "mali-v10",
+            "adreno-6",
+            "adreno-7",
+            "adreno-8"
           ],
           "tests": []
         }
@@ -35,17 +41,20 @@
     },
     {
       "group": "driver",
-      "name": "Graphics Driver Version",
-      "path": "Containers, Edit Container, GENERAL, Turnip/Wrapper Driver Configuration",
+      "name": "Driver version",
+      "path": "Containers, your container, General, Graphics, Driver settings",
       "default": "System",
       "main": true,
       "values": [
         {
-          "do": "Choose the driver you installed. The gear beside Graphics Driver opens this page",
+          "do": "Choose the driver you installed",
           "tiers": [
             "mali-v7",
             "mali-v9",
-            "mali-v10"
+            "mali-v10",
+            "adreno-6",
+            "adreno-7",
+            "adreno-8"
           ],
           "tests": []
         }
@@ -58,7 +67,7 @@
     {
       "group": "",
       "name": "Mali (PanVK) mode",
-      "path": "Containers, Edit Container, GENERAL, Wayland adapter settings",
+      "path": "Containers, your container, General, Graphics, Wayland game driver",
       "default": "On with a PanVK driver",
       "main": false,
       "values": [
@@ -72,7 +81,7 @@
           "tests": []
         }
       ],
-      "why": "You only see it when Display backend is set to Wayland. It is made for another developer's PanVK driver, and with mine it can cause flicker or tearing. Check BCn Emulation afterwards, because the app may switch it back.",
+      "why": "You only see it when Display backend is set to Wayland. It is made for another developer's PanVK driver, and with mine it can cause flicker or tearing. Check BCn texture emulation afterwards, because the app may switch it back.",
       "breaks": "",
       "measured": [],
       "reports": [],
@@ -83,13 +92,13 @@
     },
     {
       "group": "",
-      "name": "BCn Emulation",
-      "path": "Containers, Edit Container, GENERAL, Turnip/Wrapper Driver Configuration",
-      "default": "auto",
+      "name": "BCn texture emulation",
+      "path": "Containers, your container, General, Graphics, Driver settings",
+      "default": "Auto",
       "main": true,
       "values": [
         {
-          "value": "none",
+          "value": "None",
           "tiers": [
             "mali-v7",
             "mali-v9",
@@ -103,16 +112,16 @@
       "measured": [],
       "reports": [],
       "options": [
-        "none",
-        "partial",
-        "full",
-        "auto"
+        "None",
+        "Partial",
+        "Full",
+        "Auto"
       ]
     },
     {
       "group": "",
-      "name": "DXVK Version",
-      "path": "Containers, Edit Container, GENERAL, DX Wrapper, DXVK Configuration",
+      "name": "DXVK version",
+      "path": "Containers, your container, General, Graphics, DX wrapper settings",
       "default": "",
       "main": true,
       "values": [
@@ -133,8 +142,8 @@
     },
     {
       "group": "",
-      "name": "VKD3D Version",
-      "path": "Containers, Edit Container, GENERAL, DX Wrapper, DXVK Configuration",
+      "name": "VKD3D",
+      "path": "Containers, your container, General, Graphics",
       "default": "",
       "main": true,
       "values": [
@@ -157,7 +166,7 @@
   "notes": [
     {
       "kind": "proof",
-      "html": "Settings read in version 3.5.0."
+      "html": "Menu names read in versions 3.4.1 and 3.5.0-pre2, as a new install shows them. If you updated from an older version, or chose the interface style Classic, the same settings have other names and places."
     }
   ]
 }

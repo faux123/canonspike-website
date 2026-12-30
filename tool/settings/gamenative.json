@@ -3,11 +3,14 @@
   "order": 10,
   "name": "GameNative",
   "mark": "G",
-  "intro": "Windows games. Use version 1.4.3 or newer.",
+  "intro": "Windows games.",
   "tiers": [
     "mali-v7",
     "mali-v9",
-    "mali-v10"
+    "mali-v10",
+    "adreno-6",
+    "adreno-7",
+    "adreno-8"
   ],
   "tests": [
     {
@@ -26,6 +29,16 @@
       "app": "1.4.3",
       "driver": "PanVK 2.1.0 beta 17",
       "driver_sha256": "79155f6b8500",
+      "date": "2026-12-29",
+      "what": "Giana Sisters: Twisted Dreams, a DirectX 11 game"
+    },
+    {
+      "id": "t3",
+      "tier": "adreno-7",
+      "device": "Retroid Pocket Duo",
+      "gpu": "Adreno 722",
+      "app": "1.4.2",
+      "driver": "Turnip 1.2.4",
       "date": "2026-12-29",
       "what": "Giana Sisters: Twisted Dreams, a DirectX 11 game"
     }
@@ -49,6 +62,15 @@
             "t1",
             "t2"
           ]
+        },
+        {
+          "do": "Import the ZIP file",
+          "tiers": [
+            "adreno-6",
+            "adreno-7",
+            "adreno-8"
+          ],
+          "tests": []
         }
       ],
       "why": "",
@@ -72,6 +94,17 @@
           ],
           "tests": [
             "t2"
+          ]
+        },
+        {
+          "do": "Choose the driver you imported. Options is on the page of the game",
+          "tiers": [
+            "adreno-6",
+            "adreno-7",
+            "adreno-8"
+          ],
+          "tests": [
+            "t3"
           ]
         }
       ],
@@ -260,11 +293,30 @@
   ],
   "notes": [
     {
+      "kind": "tip",
+      "tiers": [
+        "mali-v7",
+        "mali-v9",
+        "mali-v10"
+      ],
+      "html": "Use version 1.4.3 or newer."
+    },
+    {
       "kind": "proof",
+      "tiers": [
+        "mali-v7",
+        "mali-v9",
+        "mali-v10"
+      ],
       "html": "Checked on the Anbernic RG557 (Mali-G615): test programs with GameNative 1.4.3 prerelease and a PanVK test build from 2026-12-26, and one DirectX 11 game. Other Mali chips are not tested yet."
     },
     {
       "kind": "tip",
+      "tiers": [
+        "mali-v7",
+        "mali-v9",
+        "mali-v10"
+      ],
       "html": "Did you set up a game with an older GameNative? It keeps its old versions. Open its settings and choose the two versions above."
     }
   ]

@@ -142,12 +142,11 @@ GameCube and Wii games
 Which graphics chip do you have?
 Not sure? The <a href="/drivers/">drivers page</a> lists many devices with their chip.
 Download PanVK
-No settings for this chip yet.
+Download Turnip
 Download the ZIP, don't unpack it
 Open
 Import the ZIP file
 Choose the driver you imported. Options is on the page of the game
-Use version 1.4.3 or newer.
 Then set these
 For DirectX 8 to 11 games.
 For DirectX 12 games.
@@ -155,6 +154,7 @@ More settings
 PanVK reads these compressed textures by itself, so nothing has to be converted.
 Performance and Extreme gained nothing clear.
 <span>Measured in one game</span> ·
+Use version 1.4.3 or newer.
 Did you set up a game with an older GameNative? It keeps its old versions. Open its settings and choose the two versions above.
 <span>Not tested on this chip yet</span> <span class="lk">Details</span>
 Not tested yet
@@ -170,21 +170,26 @@ If the game doesn't start or the picture is wrong, go back to the version you ha
 It is stricter, but much slower.
 Compatibility cut the speed from about 44 to 27 FPS in one game.
 Set the Vulkan driver to Vortek. Tap the install button beside the list, pick the ZIP file, then choose the driver
+Change the Vulkan driver from Turnip to Vortek. Tap the install button beside the list, pick the ZIP file, then choose the driver
 For version 11.
-Winlator can choose the old 1.10.3 because it looks at your phone's own driver, not at PanVK.
-<b>2.7.1 or newer</b>
 Only for DirectX 12 games.
-<b>3.0 or newer</b>
+<b>Tap the install button beside the list, then Download File, and choose 3.0b</b>
 Winlator shows no error for a wrong file, so check that the driver is in the list.
+The picture has errors
+Only if the list shows 1.10.3. Winlator can choose that old version because it looks at your phone's own driver, not at PanVK.
 It is the strictest preset, so expect lower speed.
-Pick the ZIP file
-Choose the driver you installed. The gear beside Graphics Driver opens this page
+Tap Browse files and pick the ZIP file
+Choose the driver you installed
 PanVK reads these compressed textures by itself. Bannerlator warns that converting textures can freeze the phone.
-You only see it when Display backend is set to Wayland. It is made for another developer's PanVK driver, and with mine it can cause flicker or tearing. Check BCn Emulation afterwards, because the app may switch it back.
+<b>2.7.1 or newer</b>
+<b>3.0 or newer</b>
+You only see it when Display backend is set to Wayland. It is made for another developer's PanVK driver, and with mine it can cause flicker or tearing. Check BCn texture emulation afterwards, because the app may switch it back.
 Off
-Settings read in version 3.5.0.
+Menu names read in versions 3.4.1 and 3.5.0-pre2, as a new install shows them. If you updated from an older version, or chose the interface style Classic, the same settings have other names and places.
 Tap Import, pick the driver ZIP file, then choose it in the list
 PanVK is only used with Vulkan. A new installation of ARMSX2 3.1 starts with Vulkan. If you installed an older version first, check it, because your old choice stays.
+Turnip is only used with Vulkan. A new installation of ARMSX2 3.1 starts with Vulkan. If you installed an older version first, check it, because your old choice stays.
+ARMSX2 may offer you a Turnip of its own. You can decline and keep the one you chose.
 The app shows it when Graphics API is Auto or Vulkan. Restart the game afterwards.
 Settings read in version 3.1.
 Effects are missing
@@ -196,27 +201,33 @@ On
 Fewer pixels are less work for the graphics chip, but the picture is softer.
 The game no longer waits until the graphics chip has sent data back. The app calls this mode experimental.
 Effects can be missing or come a moment too late. Then go back to Accurate.
+Only for the Adreno 740 (Snapdragon 8 Gen 2). The app says some recent Turnip versions show picture errors there without it. You see it after you imported a driver.
+If nothing changes, turn it off again.
 Every step up gives the graphics chip much more work. Some games then show glow or lines in the wrong place.
 Choose Vulkan. With Auto, the app does not show its list of drivers
 High keeps very dark parts of the picture right. In one game it gave the graphics chip up to a fifth more work, and the game still ran at 30 FPS.
 Work for the graphics chip, less is better
+On most Adreno chips, ARMSX3 starts with a Turnip of its own. After an app update it may offer that one again. You can decline and keep the one you chose.
 Checked with one game. Other games can behave differently.
+The game stutters
 The screen stays black
 At 0.5x, the graphics chip had about half the work in one game. The picture is softer.
+It keeps the graphics chip at its highest speed. The app says this removes the stutter when a scene suddenly gets heavy.
+The device gets hotter and the battery empties faster.
 The app itself chooses High for one game whose fights stayed black with Low.
 With Low, one game showed blue and green patches in very dark parts.
 It helped in God of War Collection on a device with Adreno graphics. Nobody has tried it with PanVK.
 Too much can make a game slow down or stop on phones with little memory.
-Download Turnip
+It helped in God of War Collection on a device with Adreno graphics. Newer versions of the app raise the limit for that game by themselves.
 XenDroid can load another driver only on phones with an Adreno chip. With a Mali chip, use <a href="#xendroid-plus">Xendroid Plus</a>.
 Tap it and choose the driver ZIP file
 The app asks for an Adreno 740 or newer.
-The picture has errors
 It decides how the app answers a game that asks what is visible. Fake is the fastest, but some effects can look wrong.
 The app's own choice is slower, but it avoids hangs on some Adreno chips. If the app hangs or closes, go back to it.
 The app calls it slower, but exact for every pixel.
 Set the height to the same value. It gives the graphics chip much more work.
 Set the width to the same value.
+No settings for this chip yet.
 Tap Import ZIP and choose the file, then check that it says In use
 It is on from the start. Leave it on, because the other way costs a Mali chip more work. You see it only at the settings level All.
 PanVK does not have this feature. You see it at the settings levels Advanced and All.
@@ -237,7 +248,6 @@ The app saves finished shaders, so games stutter less.
 <span>Players use it, not tested by me yet</span> <span class="lk">Details</span>
 Players report it
 Two players use it, on a Mali-G615 and on an Immortalis-G925. Both still have problems in some games.
-The game stutters
 Accurate cost about a quarter of the speed in one game.
 The game draws fewer pixels, so the picture is softer.
 The app says that Balanced may fix some games.

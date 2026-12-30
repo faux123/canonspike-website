@@ -7,7 +7,10 @@
   "tiers": [
     "mali-v7",
     "mali-v9",
-    "mali-v10"
+    "mali-v10",
+    "adreno-6",
+    "adreno-7",
+    "adreno-8"
   ],
   "tests": [
     {
@@ -35,7 +38,10 @@
           "tiers": [
             "mali-v7",
             "mali-v9",
-            "mali-v10"
+            "mali-v10",
+            "adreno-6",
+            "adreno-7",
+            "adreno-8"
           ],
           "tests": []
         }
@@ -57,7 +63,10 @@
           "tiers": [
             "mali-v7",
             "mali-v9",
-            "mali-v10"
+            "mali-v10",
+            "adreno-6",
+            "adreno-7",
+            "adreno-8"
           ],
           "tests": []
         }
@@ -89,7 +98,10 @@
           "why": "The app itself chooses High for one game whose fights stayed black with Low.",
           "tiers": [
             "mali-v7",
-            "mali-v9"
+            "mali-v9",
+            "adreno-6",
+            "adreno-7",
+            "adreno-8"
           ],
           "tests": []
         }
@@ -133,6 +145,17 @@
           "tests": [],
           "when": "If a game stays black",
           "value": "4096"
+        },
+        {
+          "tiers": [
+            "adreno-6",
+            "adreno-7",
+            "adreno-8"
+          ],
+          "tests": [],
+          "when": "If a game stays black",
+          "value": "4096",
+          "why": "It helped in God of War Collection on a device with Adreno graphics. Newer versions of the app raise the limit for that game by themselves."
         }
       ],
       "why": "It helped in God of War Collection on a device with Adreno graphics. Nobody has tried it with PanVK.",
@@ -156,6 +179,17 @@
           "tests": [
             "p7a"
           ]
+        },
+        {
+          "value": "0.5x",
+          "when": "If a game is too slow",
+          "tiers": [
+            "adreno-6",
+            "adreno-7",
+            "adreno-8"
+          ],
+          "tests": [],
+          "why": "Fewer pixels are less work for the graphics chip, but the picture is softer."
         }
       ],
       "why": "At 0.5x, the graphics chip had about half the work in one game. The picture is softer.",
@@ -180,6 +214,29 @@
         }
       ],
       "reports": []
+    },
+    {
+      "group": "",
+      "name": "GPU Turbo (Adreno)",
+      "path": "App Settings, Performance",
+      "default": "Off",
+      "main": false,
+      "values": [
+        {
+          "do": "On",
+          "when": "If a game stutters a lot",
+          "tiers": [
+            "adreno-6",
+            "adreno-7",
+            "adreno-8"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "It keeps the graphics chip at its highest speed. The app says this removes the stutter when a scene suddenly gets heavy.",
+      "breaks": "The device gets hotter and the battery empties faster.",
+      "measured": [],
+      "reports": []
     }
   ],
   "notes": [
@@ -189,6 +246,15 @@
       "tiers": [
         "mali-v10"
       ]
+    },
+    {
+      "kind": "tip",
+      "tiers": [
+        "adreno-6",
+        "adreno-7",
+        "adreno-8"
+      ],
+      "html": "On most Adreno chips, ARMSX3 starts with a Turnip of its own. After an app update it may offer that one again. You can decline and keep the one you chose."
     }
   ]
 }

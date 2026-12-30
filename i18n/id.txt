@@ -142,12 +142,11 @@ Game 3DS
 Chip grafis apa yang Anda pakai?
 Tidak yakin? <a href="/drivers/">Halaman driver</a> memuat banyak perangkat beserta chipnya.
 Unduh PanVK
-Belum ada pengaturan untuk chip ini.
+Unduh Turnip
 Unduh file ZIP, jangan diekstrak
 Buka
 Impor file ZIP
 Pilih driver yang Anda impor. Options ada di halaman game
-Gunakan versi 1.4.3 atau yang lebih baru.
 Lalu atur ini
 Untuk game DirectX 8 sampai 11.
 Untuk game DirectX 12.
@@ -155,6 +154,7 @@ Pengaturan lainnya
 PanVK membaca sendiri tekstur terkompresi ini, jadi tidak ada yang perlu dikonversi.
 Performance dan Extreme tidak memberi peningkatan yang jelas.
 <span>Diukur di satu game</span> ·
+Gunakan versi 1.4.3 atau yang lebih baru.
 Pernah menyiapkan game dengan GameNative yang lebih lama? Game itu tetap memakai versi lamanya. Buka pengaturannya dan pilih kedua versi di atas.
 <span>Belum diuji di chip ini</span> <span class="lk">Detail</span>
 Belum diuji
@@ -170,21 +170,26 @@ Jika game tidak mau mulai atau gambarnya salah, kembali ke versi yang Anda pakai
 Lebih ketat, tetapi jauh lebih lambat.
 Compatibility menurunkan kecepatan dari sekitar 44 menjadi 27 FPS di satu game.
 Atur driver Vulkan ke Vortek. Ketuk tombol pasang di samping daftar, pilih file ZIP, lalu pilih driver
+Ubah driver Vulkan dari Turnip ke Vortek. Ketuk tombol pasang di samping daftar, pilih file ZIP, lalu pilih driver itu
 Untuk versi 11.
-Winlator bisa memilih versi lama 1.10.3 karena yang dilihatnya adalah driver bawaan ponsel, bukan PanVK.
-<b>2.7.1 atau yang lebih baru</b>
 Hanya untuk game DirectX 12.
-<b>3.0 atau yang lebih baru</b>
+<b>Ketuk tombol pasang di samping daftar, lalu Download File, dan pilih 3.0b</b>
 Winlator tidak menampilkan galat untuk file yang salah, jadi pastikan driver ada di daftar.
+Gambarnya bermasalah
+Hanya jika daftar menampilkan 1.10.3. Winlator bisa memilih versi lama 1.10.3 karena yang dilihatnya adalah driver bawaan ponsel, bukan PanVK.
 Ini preset yang paling ketat, jadi kecepatannya akan lebih rendah.
-Pilih file ZIP
-Pilih driver yang Anda pasang. Ikon roda gigi di samping Graphics Driver membuka halaman ini
+Ketuk Browse files dan pilih file ZIP
+Pilih driver yang Anda pasang
 PanVK membaca sendiri tekstur terkompresi ini. Bannerlator memperingatkan bahwa mengonversi tekstur bisa membuat ponsel macet.
-Anda hanya melihatnya jika Display backend diatur ke Wayland. Mode ini dibuat untuk driver PanVK dari pengembang lain, dan dengan driver saya bisa menimbulkan kedipan atau gambar terpotong. Setelah itu periksa BCn Emulation, karena aplikasi mungkin mengubahnya kembali.
+<b>2.7.1 atau yang lebih baru</b>
+<b>3.0 atau yang lebih baru</b>
+Anda hanya melihatnya jika Display backend diatur ke Wayland. Mode ini dibuat untuk driver PanVK dari pengembang lain, dan dengan driver saya bisa menimbulkan kedipan atau gambar terpotong. Setelah itu periksa BCn texture emulation, karena aplikasi mungkin mengubahnya kembali.
 Mati
-Pengaturan dibaca di versi 3.5.0.
+Nama menu dibaca di versi 3.4.1 dan 3.5.0-pre2, seperti yang ditampilkan pemasangan baru. Jika Anda memperbarui dari versi lama atau memilih gaya Classic, pengaturan yang sama punya nama dan tempat yang berbeda.
 Ketuk Import, pilih file ZIP driver, lalu pilih driver itu di daftar
 PanVK hanya dipakai dengan Vulkan. Pemasangan baru ARMSX2 3.1 dimulai dengan Vulkan. Jika sebelumnya Anda memasang versi lama, periksa dulu, karena pilihan lama Anda tetap tersimpan.
+Turnip hanya dipakai dengan Vulkan. Pemasangan baru ARMSX2 3.1 dimulai dengan Vulkan. Jika sebelumnya Anda memasang versi lama, periksa dulu, karena pilihan lama Anda tetap tersimpan.
+ARMSX2 mungkin menawarkan Turnip miliknya sendiri. Anda bisa menolak dan tetap memakai yang Anda pilih.
 Aplikasi menampilkannya saat Graphics API diatur ke Auto atau Vulkan. Setelah itu mulai ulang game.
 Pengaturan dibaca di versi 3.1.
 Ada efek yang hilang
@@ -196,27 +201,33 @@ Nyala
 Lebih sedikit piksel berarti lebih sedikit kerja bagi chip grafis, tetapi gambarnya kurang tajam.
 Game tidak lagi menunggu chip grafis mengirim data kembali. Aplikasi menyebut mode ini eksperimental.
 Efek bisa hilang atau terlambat sesaat. Jika begitu, kembali ke Accurate.
+Hanya untuk Adreno 740 (Snapdragon 8 Gen 2). Menurut aplikasi, beberapa versi Turnip terbaru menampilkan kesalahan gambar di sana tanpa opsi ini. Anda melihatnya setelah mengimpor driver.
+Jika tidak ada yang berubah, matikan lagi.
 Setiap tingkat lebih tinggi memberi chip grafis jauh lebih banyak kerja. Beberapa game lalu menampilkan cahaya atau garis di tempat yang salah.
 Pilih Vulkan. Dengan Auto, aplikasi tidak menampilkan daftar driver
 High menjaga bagian gambar yang sangat gelap tetap benar. Di satu game, kerja chip grafis naik hingga seperlima, dan game tetap berjalan 30 FPS.
 Kerja chip grafis, makin sedikit makin baik
+Di sebagian besar chip Adreno, ARMSX3 dimulai dengan Turnip miliknya sendiri. Setelah aplikasi diperbarui, Turnip itu mungkin ditawarkan lagi. Anda bisa menolak dan tetap memakai yang Anda pilih.
 Diperiksa dengan satu game. Game lain bisa berperilaku berbeda.
+Game tersendat
 Layar tetap hitam
 Pada 0.5x, kerja chip grafis di satu game menjadi sekitar setengahnya. Gambar sedikit kurang tajam.
+Ini menjaga chip grafis pada kecepatan tertingginya. Menurut aplikasi, ini menghilangkan patah-patah saat sebuah adegan tiba-tiba menjadi berat.
+Perangkat menjadi lebih panas dan baterai lebih cepat habis.
 Aplikasi sendiri memilih High untuk satu game yang pertarungannya tetap hitam dengan Low.
 Dengan Low, satu game menampilkan bercak biru dan hijau di bagian yang sangat gelap.
 Ini membantu di God of War Collection pada perangkat dengan grafis Adreno. Belum ada yang mencobanya dengan PanVK.
 Nilai yang terlalu besar bisa membuat game lambat atau berhenti di ponsel dengan memori kecil.
-Unduh Turnip
+Ini membantu di God of War Collection pada perangkat dengan grafis Adreno. Versi aplikasi yang lebih baru menaikkan batas untuk game itu secara otomatis.
 XenDroid hanya bisa memuat driver lain di ponsel dengan chip Adreno. Dengan chip Mali, gunakan <a href="#xendroid-plus">Xendroid Plus</a>.
 Ketuk, lalu pilih file ZIP driver
 Aplikasi ini meminta Adreno 740 atau yang lebih baru.
-Gambarnya bermasalah
 Ini menentukan jawaban aplikasi saat game bertanya apa yang terlihat. Fake paling cepat, tetapi beberapa efek bisa tampak salah.
 Pilihan bawaan aplikasi lebih lambat, tetapi menghindari macet pada beberapa chip Adreno. Jika aplikasi macet atau tertutup, kembalikan ke pilihan itu.
 Aplikasi menyebutnya lebih lambat, tetapi tepat untuk setiap piksel.
 Atur tinggi ke nilai yang sama. Ini memberi chip grafis jauh lebih banyak kerja.
 Atur lebar ke nilai yang sama.
+Belum ada pengaturan untuk chip ini.
 Ketuk Import ZIP dan pilih filenya, lalu pastikan tertulis In use
 Ini aktif sejak awal. Biarkan aktif, karena cara lain menambah kerja chip Mali. Anda hanya melihatnya di tingkat pengaturan All.
 PanVK tidak memiliki fitur ini. Anda melihatnya di tingkat pengaturan Advanced dan All.
@@ -237,7 +248,6 @@ Aplikasi menyimpan shader yang sudah jadi, sehingga game lebih jarang tersendat.
 <span>Dipakai pemain, belum saya uji</span> <span class="lk">Detail</span>
 Laporan pemain
 Dua pemain memakainya, di Mali-G615 dan di Immortalis-G925. Keduanya masih punya masalah di beberapa game.
-Game tersendat
 Accurate mengurangi kecepatan satu game sekitar seperempat.
 Game menggambar lebih sedikit piksel, jadi gambarnya kurang tajam.
 Menurut aplikasinya, Balanced bisa memperbaiki beberapa game.
