@@ -120,7 +120,7 @@ Face Trend
 Lihat perubahan wajah Anda dari waktu ke waktu, secara privat, di ponsel Anda.
 Untuk Android dan iPhone
 <span class="soonbadge"><img src="/drivers/img/google-play.webp" width="161" height="48" alt="Segera hadir di Google Play: Face Trend" loading="lazy"><span>Segera hadir</span></span><span class="soonbadge"><img src="/drivers/img/app-store.svg" width="144" height="48" alt="Segera hadir di App Store: Face Trend" loading="lazy"><span>Segera hadir</span></span>
-Driver oleh faux123 (Paul Reioux). Hasil perangkat berasal dari <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>, per 2026-10-15.
+Driver oleh faux123. Hasil perangkat berasal dari <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>, per 2026-10-15.
 <a href="/">canonspike.com</a>
 Pengaturan driver: apa yang dipilih di setiap emulator
 Pengaturan yang perlu dipilih di GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, Eden, Peanuts Native, Swap2-Native, AzaharPlus, Dolphin, keluarga XenDroid, dan hakuX saat memakai driver PanVK atau Turnip. Dengan solusi untuk masalah umum dan siapa yang mengujinya.

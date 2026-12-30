@@ -120,7 +120,7 @@ Face Trend
 Veja como seu rosto muda com o tempo, com privacidade, no seu celular.
 Para Android e iPhone
 <span class="soonbadge"><img src="/drivers/img/google-play.webp" width="161" height="48" alt="Em breve no Google Play: Face Trend" loading="lazy"><span>Em breve</span></span><span class="soonbadge"><img src="/drivers/img/app-store.svg" width="144" height="48" alt="Em breve na App Store: Face Trend" loading="lazy"><span>Em breve</span></span>
-Drivers da faux123 (Paul Reioux). Os resultados dos aparelhos vêm do <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>, em 2026-10-15.
+Drivers da faux123. Os resultados dos aparelhos vêm do <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>, em 2026-10-15.
 <a href="/">canonspike.com</a>
 Configurações do driver: o que escolher em cada emulador
 Quais configurações escolher no GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, Eden, Peanuts Native, Swap2-Native, AzaharPlus, Dolphin, na família XenDroid e no hakuX quando você usa o driver PanVK ou Turnip. Com soluções para problemas comuns e quem testou.

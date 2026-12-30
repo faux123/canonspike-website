@@ -120,7 +120,7 @@ Face Trend
 Suivez l'évolution de votre visage au fil du temps, en privé, sur votre téléphone.
 Pour Android et iPhone
 <span class="soonbadge"><img src="/drivers/img/google-play.webp" width="161" height="48" alt="Bientôt sur Google Play : Face Trend" loading="lazy"><span>Bientôt disponible</span></span><span class="soonbadge"><img src="/drivers/img/app-store.svg" width="144" height="48" alt="Bientôt sur l&#x27;App Store : Face Trend" loading="lazy"><span>Bientôt disponible</span></span>
-Pilotes de faux123 (Paul Reioux). Les résultats par appareil proviennent de <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>, état au 2026-10-15.
+Pilotes de faux123. Les résultats par appareil proviennent de <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>, état au 2026-10-15.
 <a href="/">canonspike.com</a>
 Réglages du pilote : que choisir dans chaque émulateur
 Quels réglages choisir dans GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, Eden, Peanuts Native, Swap2-Native, AzaharPlus, Dolphin, la famille XenDroid et hakuX avec le pilote PanVK ou Turnip. Avec des solutions aux problèmes courants et qui les a testées.

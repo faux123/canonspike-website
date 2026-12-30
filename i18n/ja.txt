@@ -120,7 +120,7 @@ Face Trend
 顔の変化を時間をかけて記録。スマートフォンの中だけで、プライベートに。
 AndroidとiPhone向け
 <span class="soonbadge"><img src="/drivers/img/google-play.webp" width="161" height="48" alt="Google Playで近日公開：Face Trend" loading="lazy"><span>近日公開</span></span><span class="soonbadge"><img src="/drivers/img/app-store.svg" width="144" height="48" alt="App Storeで近日公開：Face Trend" loading="lazy"><span>近日公開</span></span>
-faux123（Paul Reioux）によるドライバーです。デバイスの結果は<a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>から取得したもので、2026-10-15時点の情報です。
+faux123によるドライバーです。デバイスの結果は<a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>から取得したもので、2026-10-15時点の情報です。
 <a href="/">canonspike.com</a>
 ドライバーの設定：エミュレーターごとに選ぶもの
 PanVKまたはTurnipのドライバーを使うときに、GameNative、Winlator、Bannerlator、ARMSX2、ARMSX3、Eden、Peanuts Native、Swap2-Native、AzaharPlus、Dolphin、XenDroid系、hakuXで選ぶ設定です。よくある問題の対処法と、誰がテストしたかも載せています。

@@ -120,7 +120,7 @@ Face Trend
 تابع تغيّر وجهك مع مرور الوقت، بخصوصية وعلى هاتفك.
 لأجهزة Android وiPhone
 <span class="soonbadge"><img src="/drivers/img/google-play.webp" width="161" height="48" alt="قريبًا على Google Play: Face Trend" loading="lazy"><span>قريبًا</span></span><span class="soonbadge"><img src="/drivers/img/app-store.svg" width="144" height="48" alt="قريبًا على App Store: Face Trend" loading="lazy"><span>قريبًا</span></span>
-التعريفات من تطوير faux123 (Paul Reioux). نتائج الأجهزة من <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>، حتى تاريخ ⁦2026-10-15⁩.
+التعريفات من تطوير faux123. نتائج الأجهزة من <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>، حتى تاريخ ⁦2026-10-15⁩.
 <a href="/">canonspike.com</a>
 إعدادات التعريف: ماذا تختار في كل محاكٍ
 الإعدادات التي تختارها في GameNative وWinlator وBannerlator وARMSX2 وARMSX3 وEden وPeanuts Native وSwap2-Native وAzaharPlus وDolphin وعائلة XenDroid وhakuX عند استخدام تعريف PanVK أو Turnip، مع حلول للمشكلات الشائعة ومن اختبرها.

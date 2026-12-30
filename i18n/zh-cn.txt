@@ -120,7 +120,7 @@ Face Trend
 在手机上私密地记录你的面部随时间的变化。
 适用于 Android 和 iPhone
 <span class="soonbadge"><img src="/drivers/img/google-play.webp" width="161" height="48" alt="即将登陆Google Play：Face Trend" loading="lazy"><span>即将推出</span></span><span class="soonbadge"><img src="/drivers/img/app-store.svg" width="144" height="48" alt="即将登陆App Store：Face Trend" loading="lazy"><span>即将推出</span></span>
-faux123（Paul Reioux）制作的驱动。设备结果来自 <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>，截至 2026-10-15。
+faux123 制作的驱动。设备结果来自 <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>，截至 2026-10-15。
 <a href="/">canonspike.com</a>
 驱动设置：每款模拟器该怎么选
 使用 PanVK 或 Turnip 驱动时，在 GameNative、Winlator、Bannerlator、ARMSX2、ARMSX3、Eden、Peanuts Native、Swap2-Native、AzaharPlus、Dolphin、XenDroid 系列和 hakuX 中该选哪些设置。附有常见问题的解决办法，并注明由谁测试过。
