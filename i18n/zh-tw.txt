@@ -284,4 +284,4 @@ Dolphin 會先用通用著色器繪製新內容，並在背景產生快速著色
 在模擬器中選擇裝置內建的驅動程式。PanVK 從不取代它，所以你隨時可以換回去。
 有哪項設定在你的手機上有效嗎？請到 <a href="https://discord.gg/2gEkPPxzh3" rel="noopener">FauxApps Discord</a> 告訴我，並註明手機、模擬器和驅動程式版本。
 設定於 2026-12-29 在各應用程式中查看。應用程式會更新，因此你的版本中名稱可能不同。
-<a href="/drivers/">faux123（Paul Reioux）的所有驅動程式</a>
+<a href="/drivers/">faux123 的所有驅動程式</a>

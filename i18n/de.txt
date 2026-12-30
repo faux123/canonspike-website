@@ -284,4 +284,4 @@ Das Spiel schließt sich
 Wähle im Emulator den eigenen Treiber deines Geräts. PanVK ersetzt ihn nie, du kannst also immer zurück.
 Hat eine Einstellung auf deinem Smartphone geholfen? Schreib es mir im <a href="https://discord.gg/2gEkPPxzh3" rel="noopener">FauxApps Discord</a>, mit deinem Smartphone, dem Emulator und der Treiberversion.
 Einstellungen gelesen in den Apps am 2026-12-29. Apps ändern sich, ein Name kann in deiner Version also anders sein.
-<a href="/drivers/">Alle Treiber von faux123 (Paul Reioux)</a>
+<a href="/drivers/">Alle Treiber von faux123</a>

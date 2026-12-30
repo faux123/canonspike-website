@@ -284,4 +284,4 @@ The game closes
 Choose your device's own driver in the emulator. PanVK never replaces it, so you can always go back.
 Did a setting help on your phone? Tell me in the <a href="https://discord.gg/2gEkPPxzh3" rel="noopener">FauxApps Discord</a>, with your phone, the emulator, and the driver version.
 Settings read in the apps on 2026-12-29. Apps change, so a name can differ in your version.
-<a href="/drivers/">All drivers by faux123 (Paul Reioux)</a>
+<a href="/drivers/">All drivers by faux123</a>

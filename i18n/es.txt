@@ -284,4 +284,4 @@ El juego se cierra
 Elige en el emulador el driver propio de tu dispositivo. PanVK nunca lo sustituye, así que siempre puedes volver atrás.
 ¿Te ha ayudado algún ajuste en tu móvil? Cuéntamelo en el <a href="https://discord.gg/2gEkPPxzh3" rel="noopener">Discord de FauxApps</a>, con tu móvil, el emulador y la versión del driver.
 Ajustes leídos en las apps el 2026-12-29. Las apps cambian, así que un nombre puede ser distinto en tu versión.
-<a href="/drivers/">Todos los drivers de faux123 (Paul Reioux)</a>
+<a href="/drivers/">Todos los drivers de faux123</a>

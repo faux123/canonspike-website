@@ -284,4 +284,4 @@ Dolphin 会先用通用着色器绘制新内容，并在后台生成快速着色
 在模拟器中选择设备自带的驱动。PanVK 从不替换它，所以你随时可以换回去。
 有哪项设置在你的手机上起作用了吗？请到 <a href="https://discord.gg/2gEkPPxzh3" rel="noopener">FauxApps Discord</a> 告诉我，并注明手机、模拟器和驱动版本。
 设置于 2026-12-29 在各应用中查看。应用会更新，因此你的版本中名称可能不同。
-<a href="/drivers/">faux123（Paul Reioux）的所有驱动</a>
+<a href="/drivers/">faux123 的所有驱动</a>

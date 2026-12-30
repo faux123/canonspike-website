@@ -284,4 +284,4 @@ Il gioco si chiude
 Scegli nell'emulatore il driver originale del dispositivo. PanVK non lo sostituisce mai, quindi puoi sempre tornare indietro.
 Un'impostazione ha aiutato sul tuo telefono? Dimmelo nel <a href="https://discord.gg/2gEkPPxzh3" rel="noopener">Discord di FauxApps</a>, con il tuo telefono, l'emulatore e la versione del driver.
 Impostazioni lette nelle app il 2026-12-29. Le app cambiano, quindi un nome può essere diverso nella tua versione.
-<a href="/drivers/">Tutti i driver di faux123 (Paul Reioux)</a>
+<a href="/drivers/">Tutti i driver di faux123</a>

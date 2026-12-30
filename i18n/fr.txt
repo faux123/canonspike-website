@@ -284,4 +284,4 @@ Le jeu se ferme
 Choisissez le pilote d'origine de votre appareil dans l'émulateur. PanVK ne le remplace jamais, vous pouvez donc toujours revenir en arrière.
 Un réglage a aidé sur votre téléphone ? Dites-le-moi sur le <a href="https://discord.gg/2gEkPPxzh3" rel="noopener">Discord FauxApps</a>, avec votre téléphone, l'émulateur et la version du pilote.
 Réglages lus dans les applications le 2026-12-29. Les applications changent, un nom peut donc être différent dans votre version.
-<a href="/drivers/">Tous les pilotes de faux123 (Paul Reioux)</a>
+<a href="/drivers/">Tous les pilotes de faux123</a>

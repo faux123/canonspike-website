@@ -284,4 +284,4 @@ Game tertutup sendiri
 Pilih driver bawaan perangkat di emulator. PanVK tidak pernah menggantikannya, jadi Anda selalu bisa kembali.
 Ada pengaturan yang membantu di ponsel Anda? Beri tahu saya di <a href="https://discord.gg/2gEkPPxzh3" rel="noopener">Discord FauxApps</a>, dengan menyebutkan ponsel, emulator, dan versi drivernya.
 Pengaturan dibaca di aplikasi pada 2026-12-29. Aplikasi bisa berubah, jadi sebuah nama bisa berbeda di versi Anda.
-<a href="/drivers/">Semua driver oleh faux123 (Paul Reioux)</a>
+<a href="/drivers/">Semua driver oleh faux123</a>
