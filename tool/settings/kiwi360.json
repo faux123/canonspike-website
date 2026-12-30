@@ -6,22 +6,28 @@
   "intro": "Xbox 360 games.",
   "tiers": [
     "mali-v9",
-    "mali-v10"
+    "mali-v10",
+    "adreno-6",
+    "adreno-7",
+    "adreno-8"
   ],
   "tests": [],
   "settings": [
     {
       "group": "driver",
       "name": "GPU driver",
-      "path": "Settings",
+      "path": "settings",
       "default": "System driver",
       "main": true,
       "values": [
         {
-          "do": "Install the driver from the ZIP file, then choose it",
+          "do": "Tap Install from a .zip file, then choose the new driver in the list",
           "tiers": [
             "mali-v9",
-            "mali-v10"
+            "mali-v10",
+            "adreno-6",
+            "adreno-7",
+            "adreno-8"
           ],
           "tests": []
         }
@@ -30,12 +36,77 @@
       "breaks": "",
       "measured": [],
       "reports": []
+    },
+    {
+      "group": "resolution",
+      "name": "Internal resolution",
+      "path": "settings, Game settings",
+      "default": "Default",
+      "options": [
+        "Default",
+        "1x",
+        "2x",
+        "3x"
+      ],
+      "main": false,
+      "values": [
+        {
+          "value": "2x",
+          "when": "If a game runs at full speed and you want a sharper picture",
+          "tiers": [
+            "mali-v9",
+            "mali-v10",
+            "adreno-6",
+            "adreno-7",
+            "adreno-8"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "Default is 1x. The app says that a few games show seams above it.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
+    {
+      "group": "accuracy",
+      "name": "Exact GPU rounding",
+      "path": "settings, Game settings",
+      "default": "Default",
+      "options": [
+        "Default",
+        "On",
+        "Off"
+      ],
+      "main": false,
+      "values": [
+        {
+          "value": "On",
+          "when": "If a game has graphics problems",
+          "tiers": [
+            "mali-v9",
+            "mali-v10",
+            "adreno-6",
+            "adreno-7",
+            "adreno-8"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "Default is off. The app says that it is slower and fixes shapes in some games.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
     }
   ],
   "notes": [
     {
       "kind": "none",
-      "html": "Add the driver and leave the rest as it is. I know of no setting that helps PanVK here."
+      "tiers": [
+        "mali-v9",
+        "mali-v10"
+      ],
+      "html": "Leave the rest as it is. I found no setting in the app that is there for PanVK."
     }
   ]
 }

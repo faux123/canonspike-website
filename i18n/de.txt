@@ -145,7 +145,8 @@ PanVK laden
 Für diesen Chip gibt es noch keine Einstellungen.
 Lade die ZIP-Datei, entpacke sie nicht
 Öffne
-Importiere die ZIP-Datei und wähle sie dann in den Einstellungen des Spiels aus
+Importiere die ZIP-Datei
+Wähle den importierten Treiber aus. Options findest du auf der Seite des Spiels
 Nimm Version 1.4.3 oder neuer.
 Stell dann das ein
 Für Spiele mit DirectX 8 bis 11.
@@ -153,7 +154,6 @@ Für Spiele mit DirectX 12.
 Weitere Einstellungen
 PanVK liest diese komprimierten Texturen selbst, deshalb muss nichts umgewandelt werden.
 Performance und Extreme brachten keinen klaren Gewinn.
-<b>Wenn du es änderst:</b> Compatibility senkte das Tempo in einem Spiel von etwa 44 auf 27 FPS.
 <span>In einem Spiel gemessen</span> ·
 Hast du ein Spiel mit einem älteren GameNative eingerichtet? Dann behält es seine alten Versionen. Öffne die Einstellungen des Spiels und wähle die beiden Versionen von oben.
 <span>Auf diesem Chip noch nicht getestet</span> <span class="lk">Einzelheiten</span>
@@ -162,22 +162,28 @@ Geprüft auf dem Anbernic RG557 (Mali-G615): Testprogramme mit der Vorabversion 
 Getestet auf
 <span class="lk">Einzelheiten</span>
 Von mir geprüft
-Wähle sie in der Treiber-Einstellung der App aus
-Starte dein Spiel neu
+Stimmt etwas nicht?
+Die App schließt sich von selbst
+Es ist strenger, aber viel langsamer.
+Compatibility senkte das Tempo in einem Spiel von etwa 44 auf 27 FPS.
+Stell den Vulkan-Treiber auf Vortek. Tippe neben der Liste auf Installieren, wähle die ZIP-Datei und dann den Treiber
 Für Version 11.
 Winlator wählt manchmal das alte 1.10.3, weil es auf den eigenen Treiber deines Smartphones schaut und nicht auf PanVK.
 <b>2.7.1 oder neuer</b>
 Nur für Spiele mit DirectX 12.
 <b>3.0 oder neuer</b>
-Dieser Modus ist für den PanVK-Treiber eines anderen Entwicklers gemacht. Mit meinem kann er Flackern oder zerrissene Bilder verursachen.
+Winlator meldet keinen Fehler bei einer falschen Datei. Sieh deshalb nach, ob der Treiber in der Liste steht.
+Es ist die strengste Einstellung, rechne also mit weniger Tempo.
+Wähle die ZIP-Datei
+Wähle den installierten Treiber aus. Das Zahnrad neben Graphics Driver öffnet diese Seite
+PanVK liest diese komprimierten Texturen selbst. Bannerlator warnt, dass das Umwandeln von Texturen das Handy einfrieren kann.
+Du siehst es nur, wenn Display backend auf Wayland steht. Es ist für den PanVK-Treiber eines anderen Entwicklers gemacht und kann mit meinem Flackern oder zerrissene Bilder verursachen. Prüfe danach BCn Emulation, denn die App stellt es vielleicht wieder um.
 Aus
-Prüfe das gleich, nachdem du den Modus ausgeschaltet hast, denn die App stellt es vielleicht zurück. Bannerlator warnt, dass das Umwandeln von Texturen das Smartphone einfrieren kann.
 Einstellungen gelesen in Version 3.5.0.
 Importiere die ZIP-Datei des Treibers und wähle ihn dann aus
 Lass es nicht auf Auto. Auto kann OpenGL wählen, und dann wird PanVK gar nicht benutzt.
 Die App zeigt es an, wenn Graphics API auf Vulkan steht.
 Auto hat auf dem GameForce Ace (Mali-G610) mit ARMSX2 2.9.1 am 2026-11-03 OpenGL gewählt.
-Stimmt etwas nicht?
 Das Spiel ist zu langsam
 Nur für MediaTek-Smartphones und den Mali-G57. Wenn Texturen schwarz werden oder fehlen, schalte es wieder aus.
 An
@@ -190,24 +196,37 @@ Der Bildschirm bleibt schwarz
 Bei 0.5x hatte der Grafikchip in einem Spiel etwa halb so viel Arbeit. Das Bild ist weicher.
 Es half in God of War Collection auf einem Gerät mit Adreno-Grafik. Mit PanVK hat es noch niemand probiert.
 <b>3072 oder 4096</b>
-Es ist von Anfang an eingeschaltet. Lass es an, denn der andere Weg macht einem Mali-Chip mehr Arbeit.
+Turnip laden
+XenDroid kann nur auf Handys mit Adreno-Chip einen anderen Treiber laden. Mit einem Mali-Chip nimmst du <a href="#xendroid-plus">Xendroid Plus</a>.
+Tippe darauf und wähle die ZIP-Datei des Treibers
+Die App verlangt einen Adreno 740 oder neuer.
+Effekte fehlen
+Das Bild hat Fehler
+Ich will ein schärferes Bild
+Es legt fest, wie die App antwortet, wenn ein Spiel fragt, was sichtbar ist. Fake ist am schnellsten, aber manche Effekte können falsch aussehen.
+Die Wahl der App ist langsamer, vermeidet aber Hänger auf manchen Adreno-Chips. Wenn die App hängt oder sich schließt, stell es zurück.
+Die App nennt es langsamer, aber für jeden Pixel genau.
+Stell die Höhe auf denselben Wert. Es macht dem Grafikchip viel mehr Arbeit.
+Stell die Breite auf denselben Wert.
 Tippe auf Import ZIP und wähle die Datei, dann prüfe, ob dort In use steht
-PanVK hat diese Funktion nicht.
+Es ist von Anfang an eingeschaltet. Lass es an, denn der andere Weg macht einem Mali-Chip mehr Arbeit. Du siehst es nur in der Einstellungsstufe All.
+PanVK hat diese Funktion nicht. Du siehst es in den Einstellungsstufen Advanced und All.
 Auf einem Mali-G77 war der eigene Treiber des Smartphones in dem einen Spiel, das ich getestet habe, schneller. Nimm PanVK, wenn ein Spiel mit diesem Treiber Probleme hat.
 Force Vulkan 1.1 und das Ausschalten von Dynamic rendering brachten in diesem Spiel nichts.
 Ein Spieler hat Far Cry Classic mit PanVK 1.1.8 auf einem Mali-G77 zum Laufen gebracht, wo der eigene Treiber des Smartphones abstürzte: <a href="https://github.com/phforner0/Xendroid-Plus/issues/143" rel="noopener">Bericht des Spielers</a>. Bekanntes Problem: Auf demselben Chip fehlen einem Spieler mit PanVK 1.1.9 Menüs und Text: <a href="https://github.com/phforner0/Xendroid-Plus/issues/168" rel="noopener">Bericht des Spielers</a>.
-Installiere den Treiber aus der ZIP-Datei und wähle ihn dann aus
-Füge den Treiber hinzu und lass den Rest, wie er ist. Ich kenne hier keine Einstellung, die PanVK hilft.
-Füge die ZIP-Datei des Treibers hinzu und wähle ihn dann aus
-Es gilt ab dem nächsten Start eines Spiels. Lass den Rest, wie er ist.
-Turnip laden
+Tippe auf Install from a .zip file und wähle dann den neuen Treiber in der Liste
+Lass den Rest, wie er ist. Ich habe in der App keine Einstellung gefunden, die für PanVK gedacht ist.
+Default bedeutet aus. Die App sagt, dass es langsamer ist und in manchen Spielen Formen korrigiert.
+Default bedeutet 1x. Die App sagt, dass wenige Spiele darüber Nahtlinien zeigen.
+hakuX 1.3.0 kann nur auf Handys mit Adreno-Chip einen anderen Treiber laden. Der Quellcode erlaubt es schon auch auf Mali-Chips, warte also auf die nächste Version.
+Tippe auf Add a driver und wähle die ZIP-Datei. Die App nutzt ihn ab dem nächsten Spielstart
+Wenn es an ist, können für ein paar Bilder Dinge fehlen. Wenn es aus ist, kann das Spiel bei neuen Effekten kurz anhalten.
+Jede Stufe höher macht dem Grafikchip viel mehr Arbeit.
 Fast reicht für die meisten Spiele.
 Die App speichert fertige Shader, dadurch ruckeln Spiele weniger.
 <span>Spieler nutzen es, von mir noch nicht getestet</span> <span class="lk">Einzelheiten</span>
 Von Spielern gemeldet
 Zwei Spieler nutzen es, auf einem Mali-G615 und auf einem Immortalis-G925. Beide haben in manchen Spielen noch Probleme.
-Effekte fehlen
-Das Bild hat Fehler
 Das Spiel ruckelt
 Accurate kostete in einem Spiel etwa ein Viertel der Geschwindigkeit.
 Das Spiel zeichnet weniger Pixel, das Bild ist deshalb weicher.
@@ -224,7 +243,6 @@ Andere Upscaler zeigten bei diesem Spieler ein falsches Bild.
 Bei 720p blieb das Bild bei diesem Spieler schwarz.
 Einstellungen gelesen in Version 0.2.7 Beta.
 Alle drei Meldungen stammen von einem Spieler auf Discord, mit einem Spiel, auf einem POCO X7 Pro (Mali-G720) mit Swap2-Native 0.2.7 und PanVK 2.1.0 Beta 16. Neuere Versionen von PanVK sind hier noch nicht getestet.
-Die App schließt sich von selbst
 Es braucht freien Speicherplatz und schreibt viel darauf.
 Es spart Arbeitsspeicher. Große Texturen sehen etwas weicher aus.
 <b>Weicher</b>
@@ -234,11 +252,9 @@ Installiere den Treiber und wähle dann die ZIP-Datei
 Ein Treiber, den du installierst, funktioniert nur mit Vulkan. Dolphin startet mit OpenGL, und das nutzt immer den eigenen Treiber des Geräts.
 Dolphin zeigt diesen Eintrag nur, wenn kein Spiel läuft. Der Treiber gilt dann für jedes Spiel.
 Auf dem GameForce Ace habe ich nur geprüft, dass sich der Treiber installieren und auswählen lässt. Ein Spiel habe ich damit nicht gestartet.
-Ich will ein schärferes Bild
 Manche Spiele lesen ihr eigenes Bild aus dem Speicher zurück. Das kann viel Tempo kosten.
 Dolphin prüft dann das ganze Bild auf Änderungen, nicht nur Teile davon. Das kostet Tempo.
 Dolphin zeichnet Neues erst mit einem allgemeinen Shader und baut den schnellen im Hintergrund. Das macht dem Grafikchip mehr Arbeit.
-Jede Stufe höher macht dem Grafikchip viel mehr Arbeit.
 Installiere die ZIP-Datei des Treibers und wähle ihn dann aus. Schließe den Hinweis, dass der Grafikchip kein Adreno ist
 Mit einem Mali-Chip brauchst du Version 2127.1-A oder neuer.
 Ein installierter Treiber wirkt nur mit Vulkan. AzaharPlus startet mit OpenGLES, und das nutzt immer den eigenen Treiber des Geräts.

@@ -3,34 +3,180 @@
   "order": 60,
   "name": "XenDroid",
   "mark": "X",
-  "intro": "Xbox 360 games.",
+  "intro": "Xbox 360 games. The app asks for an Adreno 740 or newer.",
   "tiers": [
-    "mali-v9",
-    "mali-v10"
+    "adreno-7",
+    "adreno-8"
   ],
   "tests": [],
   "settings": [
     {
-      "group": "",
-      "name": "Avoid geometry shaders",
-      "path": "",
-      "default": "",
+      "group": "driver",
+      "name": "Custom Vulkan driver",
+      "path": "Settings, Vulkan",
+      "default": "Default",
       "main": true,
       "values": [
         {
-          "do": "On",
+          "do": "Tap it and choose the driver ZIP file",
           "tiers": [
-            "mali-v9",
-            "mali-v10"
+            "adreno-7",
+            "adreno-8"
           ],
           "tests": []
         }
       ],
-      "why": "It is on from the start. Leave it on, because the other way costs a Mali chip more work.",
+      "why": "",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
+    {
+      "group": "",
+      "name": "Turnip debug mode",
+      "path": "Settings, Vulkan",
+      "default": "sysmem (untiled, slower)",
+      "options": [
+        "None (no TU_DEBUG flags, GMEM)",
+        "sysmem (untiled, slower)",
+        "sysmem + nolrz (LRZ off, perf diagnostic)",
+        "sysmem + noubwc (UBWC off, perf diagnostic)"
+      ],
+      "main": false,
+      "values": [
+        {
+          "value": "None (no TU_DEBUG flags, GMEM)",
+          "when": "If a game is too slow",
+          "tiers": [
+            "adreno-7",
+            "adreno-8"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "The app's own choice is slower, but it avoids hangs on some Adreno chips. If the app hangs or closes, go back to it.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
+    {
+      "group": "resolution",
+      "name": "Resolution scale, width (real)",
+      "path": "Settings, GPU",
+      "default": "1x",
+      "options": [
+        "1x",
+        "2x",
+        "3x"
+      ],
+      "main": false,
+      "values": [
+        {
+          "value": "2x",
+          "when": "If a game runs at full speed and you want a sharper picture",
+          "tiers": [
+            "adreno-7",
+            "adreno-8"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "Set the height to the same value. It gives the graphics chip much more work.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
+    {
+      "group": "resolution",
+      "name": "Resolution scale, height (real)",
+      "path": "Settings, GPU",
+      "default": "1x",
+      "options": [
+        "1x",
+        "2x",
+        "3x"
+      ],
+      "main": false,
+      "values": [
+        {
+          "value": "2x",
+          "when": "If a game runs at full speed and you want a sharper picture",
+          "tiers": [
+            "adreno-7",
+            "adreno-8"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "Set the width to the same value.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
+    {
+      "group": "accuracy",
+      "name": "Occlusion query mode",
+      "path": "Settings, GPU",
+      "default": "Fast (async query, no stall)",
+      "options": [
+        "Fake (no GPU query, fastest)",
+        "Fast (async query, no stall)",
+        "Fast-alt (async, precise zeros)",
+        "Strict (real query, stalls)"
+      ],
+      "main": false,
+      "values": [
+        {
+          "value": "Fake (no GPU query, fastest)",
+          "when": "If a game is too slow",
+          "tiers": [
+            "adreno-7",
+            "adreno-8"
+          ],
+          "tests": []
+        },
+        {
+          "value": "Strict (real query, stalls)",
+          "when": "If effects are missing",
+          "tiers": [
+            "adreno-7",
+            "adreno-8"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "It decides how the app answers a game that asks what is visible. Fake is the fastest, but some effects can look wrong.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
+    {
+      "group": "accuracy",
+      "name": "Render target path",
+      "path": "Settings, GPU",
+      "default": "performance",
+      "options": [
+        "performance",
+        "accuracy"
+      ],
+      "main": false,
+      "values": [
+        {
+          "value": "accuracy",
+          "when": "If a game has graphics problems",
+          "tiers": [
+            "adreno-7",
+            "adreno-8"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "The app calls it slower, but exact for every pixel.",
       "breaks": "",
       "measured": [],
       "reports": []
     }
   ],
-  "notes": []
+  "notes": [],
+  "nochip": "XenDroid can load another driver only on phones with an Adreno chip. With a Mali chip, use <a href=\"#xendroid-plus\">Xendroid Plus</a>."
 }

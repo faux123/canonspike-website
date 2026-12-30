@@ -45,7 +45,8 @@ RomRoster
 Shellvana
 Net SD card
 FauxWall
-Face Trend""".strip().split("\n"))
+Face Trend
+Xendroid Plus""".strip().split("\n"))
 VOID = {"br", "img", "meta", "link", "input", "hr", "source"}
 
 

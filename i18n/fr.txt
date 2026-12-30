@@ -145,7 +145,8 @@ Télécharger PanVK
 Pas encore de réglages pour cette puce.
 Téléchargez le ZIP sans le décompresser
 Ouvrez
-Importez le fichier ZIP, puis choisissez-le dans les réglages du jeu
+Importez le fichier ZIP
+Choisissez le pilote que vous avez importé. Options se trouve sur la page du jeu
 Utilisez la version 1.4.3 ou une plus récente.
 Réglez ensuite ceci
 Pour les jeux DirectX 8 à 11.
@@ -153,7 +154,6 @@ Pour les jeux DirectX 12.
 Plus de réglages
 PanVK lit lui-même ces textures compressées, il n'y a donc rien à convertir.
 Performance et Extreme n'ont rien apporté de net.
-<b>Si vous le changez :</b> Compatibility a fait passer la vitesse d'environ 44 à 27 FPS dans un jeu.
 <span>Mesuré dans un jeu</span> ·
 Vous avez configuré un jeu avec un GameNative plus ancien ? Il garde ses anciennes versions. Ouvrez ses réglages et choisissez les deux versions ci-dessus.
 <span>Pas encore testé sur cette puce</span> <span class="lk">Détails</span>
@@ -162,22 +162,28 @@ Vérifié sur l'Anbernic RG557 (Mali-G615) : des programmes de test avec la pré
 Testé sur
 <span class="lk">Détails</span>
 Vérifié par moi
-Choisissez-le dans le réglage du pilote de l'application
-Relancez votre jeu
+Quelque chose ne va pas ?
+L'application se ferme toute seule
+C'est plus strict, mais beaucoup plus lent.
+Compatibility a fait passer la vitesse d'environ 44 à 27 FPS dans un jeu.
+Réglez le pilote Vulkan sur Vortek. Touchez le bouton d'installation à côté de la liste, choisissez le fichier ZIP, puis le pilote
 Pour la version 11.
 Winlator peut choisir l'ancienne version 1.10.3, car il regarde le pilote d'origine de votre téléphone, pas PanVK.
 <b>2.7.1 ou plus récent</b>
 Seulement pour les jeux DirectX 12.
 <b>3.0 ou plus récent</b>
-Ce mode est fait pour le pilote PanVK d'un autre développeur. Avec le mien, il peut provoquer des scintillements ou des déchirures de l'image.
+Winlator n'affiche pas d'erreur pour un mauvais fichier. Vérifiez donc que le pilote est dans la liste.
+C'est le réglage le plus strict, attendez-vous donc à moins de vitesse.
+Choisissez le fichier ZIP
+Choisissez le pilote que vous avez installé. La roue dentée à côté de Graphics Driver ouvre cette page
+PanVK lit lui-même ces textures compressées. Bannerlator avertit que la conversion des textures peut bloquer le téléphone.
+Vous ne le voyez que si Display backend est réglé sur Wayland. Il est fait pour le pilote PanVK d'un autre développeur, et avec le mien il peut causer des scintillements ou des déchirures. Vérifiez ensuite BCn Emulation, car l'application peut le changer de nouveau.
 Désactivé
-Vérifiez ce réglage juste après avoir désactivé le mode, car l'application peut le changer de nouveau. Bannerlator avertit que la conversion des textures peut bloquer le téléphone.
 Réglages lus dans la version 3.5.0.
 Importez le fichier ZIP du pilote, puis choisissez-le
 Ne laissez pas Auto. Auto peut choisir OpenGL, et PanVK n'est alors pas utilisé du tout.
 L'application l'affiche quand Graphics API est sur Vulkan.
 Auto a choisi OpenGL sur la GameForce Ace (Mali-G610) avec ARMSX2 2.9.1 le 2026-11-03.
-Quelque chose ne va pas ?
 Le jeu est trop lent
 Seulement pour les téléphones MediaTek et le Mali-G57. Si des textures deviennent noires ou disparaissent, désactivez-le.
 Activé
@@ -190,24 +196,37 @@ L'écran reste noir
 À 0.5x, la puce graphique a eu environ moitié moins de travail dans un jeu. L'image est moins nette.
 Cela a aidé dans God of War Collection sur un appareil avec une puce Adreno. Personne ne l'a essayé avec PanVK.
 <b>3072 ou 4096</b>
-Il est activé dès le départ. Laissez-le ainsi, car l'autre méthode donne plus de travail à une puce Mali.
+Télécharger Turnip
+XenDroid ne peut charger un autre pilote que sur les téléphones avec une puce Adreno. Avec une puce Mali, utilisez <a href="#xendroid-plus">Xendroid Plus</a>.
+Touchez-le et choisissez le fichier ZIP du pilote
+L'application demande un Adreno 740 ou plus récent.
+Il manque des effets
+L'image a des défauts
+Je veux une image plus nette
+Il décide comment l'application répond à un jeu qui demande ce qui est visible. Fake est le plus rapide, mais certains effets peuvent être faux.
+Le choix de l'application est plus lent, mais il évite des blocages sur certaines puces Adreno. Si l'application se bloque ou se ferme, revenez-y.
+L'application le dit plus lent, mais exact pour chaque pixel.
+Réglez la hauteur sur la même valeur. Cela donne beaucoup plus de travail à la puce graphique.
+Réglez la largeur sur la même valeur.
 Touchez Import ZIP et choisissez le fichier, puis vérifiez qu'il est marqué In use
-PanVK n'a pas cette fonction.
+Il est activé dès le départ. Laissez-le activé, car l'autre méthode donne plus de travail à une puce Mali. Vous ne le voyez qu'au niveau de réglages All.
+PanVK n'a pas cette fonction. Vous le voyez aux niveaux de réglages Advanced et All.
 Sur un Mali-G77, le pilote d'origine du téléphone était plus rapide dans le seul jeu que j'ai testé. Utilisez PanVK si un jeu a des problèmes avec ce pilote.
 Force Vulkan 1.1 et la désactivation de Dynamic rendering n'ont rien apporté dans ce jeu.
 Un joueur a fait tourner Far Cry Classic avec PanVK 1.1.8 sur un Mali-G77, là où le pilote d'origine du téléphone plantait : <a href="https://github.com/phforner0/Xendroid-Plus/issues/143" rel="noopener">retour du joueur</a>. Problème connu : sur la même puce, il manque des menus et du texte à un joueur avec PanVK 1.1.9 : <a href="https://github.com/phforner0/Xendroid-Plus/issues/168" rel="noopener">retour du joueur</a>.
-Installez le pilote depuis le fichier ZIP, puis choisissez-le
-Ajoutez le pilote et laissez le reste tel quel. Je ne connais aucun réglage qui aide PanVK ici.
-Ajoutez le fichier ZIP du pilote, puis choisissez-le
-Le changement s'applique au prochain lancement d'un jeu. Laissez le reste tel quel.
-Télécharger Turnip
+Touchez Install from a .zip file, puis choisissez le nouveau pilote dans la liste
+Laissez le reste tel quel. Je n'ai trouvé dans l'application aucun réglage prévu pour PanVK.
+Default signifie désactivé. L'application dit que c'est plus lent et que cela corrige des formes dans certains jeux.
+Default correspond à 1x. L'application dit que quelques jeux montrent des lignes de jonction au-dessus.
+hakuX 1.3.0 ne peut charger un autre pilote que sur les téléphones avec une puce Adreno. Son code source le permet déjà aussi sur les puces Mali, attendez donc la prochaine version.
+Touchez Add a driver et choisissez le fichier ZIP. L'application l'utilise dès le prochain lancement d'un jeu
+S'il est activé, des éléments peuvent manquer pendant quelques images. S'il est désactivé, le jeu peut s'arrêter un instant lors de nouveaux effets.
+Chaque niveau en plus donne beaucoup plus de travail à la puce graphique.
 Fast convient à la plupart des jeux.
 L'application garde les shaders déjà préparés, les jeux saccadent donc moins.
 <span>Des joueurs l'utilisent, je ne l'ai pas encore testé</span> <span class="lk">Détails</span>
 Signalé par des joueurs
 Deux joueurs l'utilisent, sur un Mali-G615 et sur un Immortalis-G925. Tous deux ont encore des problèmes dans certains jeux.
-Il manque des effets
-L'image a des défauts
 Le jeu saccade
 Accurate a réduit d'environ un quart la vitesse d'un jeu.
 Le jeu dessine moins de pixels, l'image est donc moins nette.
@@ -224,7 +243,6 @@ Avec d'autres modes de mise à l'échelle, ce joueur avait une image fausse.
 En 720p, l'image restait noire chez ce joueur.
 Réglages lus dans la version 0.2.7 bêta.
 Les trois retours viennent d'un seul joueur sur Discord, avec un seul jeu, sur un POCO X7 Pro (Mali-G720) avec Swap2-Native 0.2.7 et PanVK 2.1.0 bêta 16. Les versions plus récentes de PanVK ne sont pas encore testées ici.
-L'application se ferme toute seule
 Il faut de l'espace libre, et beaucoup de données y sont écrites.
 Cela économise de la mémoire. Les grandes textures sont un peu plus douces.
 <b>Moins net</b>
@@ -234,11 +252,9 @@ Installez le pilote, puis choisissez le fichier ZIP
 Un pilote que vous installez ne fonctionne qu'avec Vulkan. Dolphin démarre avec OpenGL, qui utilise toujours le pilote d'origine de l'appareil.
 Dolphin n'affiche cette entrée que si aucun jeu n'est lancé. Le pilote vaut ensuite pour tous les jeux.
 Sur la GameForce Ace, j'ai seulement vérifié que le pilote s'installe et peut être choisi. Je n'ai pas lancé de jeu avec.
-Je veux une image plus nette
 Certains jeux relisent leur propre image depuis la mémoire. Cela peut coûter beaucoup de vitesse.
 Dolphin vérifie alors les changements dans toute l'image, pas seulement dans certaines parties. Cela coûte de la vitesse.
 Dolphin dessine d'abord les nouveautés avec un shader général et prépare le rapide en arrière-plan. Cela donne plus de travail à la puce graphique.
-Chaque niveau en plus donne beaucoup plus de travail à la puce graphique.
 Installez le fichier ZIP du pilote, puis choisissez-le. Fermez le message disant que la puce graphique n'est pas une Adreno
 Avec une puce Mali, utilisez la version 2127.1-A ou plus récente.
 Un pilote installé ne fonctionne qu'avec Vulkan. AzaharPlus démarre avec OpenGLES, qui utilise toujours le pilote propre à l'appareil.

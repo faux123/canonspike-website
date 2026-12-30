@@ -1,201 +1,236 @@
 {
- "id": "gamenative",
- "order": 10,
- "name": "GameNative",
- "mark": "G",
- "intro": "Windows games. Use version 1.4.3 or newer.",
- "tiers": [
-  "mali-v7",
-  "mali-v9",
-  "mali-v10"
- ],
- "tests": [
-  {
-   "id": "t1",
-   "tier": "mali-v10",
-   "device": "Anbernic RG557",
-   "gpu": "Mali-G615",
-   "what": "test programs",
-   "legacy": true
-  },
-  {
-   "id": "t2",
-   "tier": "mali-v10",
-   "device": "Anbernic RG557",
-   "gpu": "Mali-G615",
-   "app": "1.4.3",
-   "driver": "PanVK 2.1.0 beta 17",
-   "driver_sha256": "79155f6b8500",
-   "date": "2026-12-29",
-   "what": "Giana Sisters: Twisted Dreams, a DirectX 11 game"
-  }
- ],
- "settings": [
-  {
-   "group": "driver",
-   "name": "Driver Manager",
-   "path": "Settings, Emulation",
-   "default": "",
-   "main": true,
-   "values": [
+  "id": "gamenative",
+  "order": 10,
+  "name": "GameNative",
+  "mark": "G",
+  "intro": "Windows games. Use version 1.4.3 or newer.",
+  "tiers": [
+    "mali-v7",
+    "mali-v9",
+    "mali-v10"
+  ],
+  "tests": [
     {
-     "do": "Import the ZIP file, then choose it in the game's settings",
-     "tiers": [
-      "mali-v7",
-      "mali-v9",
-      "mali-v10"
-     ],
-     "tests": [
-      "t1",
-      "t2"
-     ]
-    }
-   ],
-   "why": "",
-   "breaks": "",
-   "measured": [],
-   "reports": []
-  },
-  {
-   "group": "",
-   "name": "DXVK Version",
-   "path": "Container settings, Graphics",
-   "default": "",
-   "main": true,
-   "values": [
+      "id": "t1",
+      "tier": "mali-v10",
+      "device": "Anbernic RG557",
+      "gpu": "Mali-G615",
+      "what": "test programs",
+      "legacy": true
+    },
     {
-     "value": "3.2.1",
-     "tiers": [
-      "mali-v7",
-      "mali-v9",
-      "mali-v10"
-     ],
-     "tests": [
-      "t1",
-      "t2"
-     ]
+      "id": "t2",
+      "tier": "mali-v10",
+      "device": "Anbernic RG557",
+      "gpu": "Mali-G615",
+      "app": "1.4.3",
+      "driver": "PanVK 2.1.0 beta 17",
+      "driver_sha256": "79155f6b8500",
+      "date": "2026-12-29",
+      "what": "Giana Sisters: Twisted Dreams, a DirectX 11 game"
     }
-   ],
-   "why": "For DirectX 8 to 11 games.",
-   "breaks": "",
-   "measured": [],
-   "reports": []
-  },
-  {
-   "group": "",
-   "name": "VKD3D Version",
-   "path": "Container settings, Graphics",
-   "default": "",
-   "main": true,
-   "values": [
+  ],
+  "settings": [
     {
-     "value": "3.2",
-     "tiers": [
-      "mali-v7",
-      "mali-v9",
-      "mali-v10"
-     ],
-     "tests": [
-      "t1"
-     ]
-    }
-   ],
-   "why": "For DirectX 12 games.",
-   "breaks": "",
-   "measured": [],
-   "reports": []
-  },
-  {
-   "group": "",
-   "name": "BCn Emulation",
-   "path": "Container settings, Graphics",
-   "default": "auto",
-   "main": false,
-   "values": [
+      "group": "driver",
+      "name": "Driver Manager",
+      "path": "Settings, Emulation",
+      "default": "",
+      "main": true,
+      "values": [
+        {
+          "do": "Import the ZIP file",
+          "tiers": [
+            "mali-v7",
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": [
+            "t1",
+            "t2"
+          ]
+        }
+      ],
+      "why": "",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
     {
-     "value": "auto",
-     "tiers": [
-      "mali-v7",
-      "mali-v9",
-      "mali-v10"
-     ],
-     "tests": [
-      "t1",
-      "t2"
-     ]
-    }
-   ],
-   "why": "PanVK reads these compressed textures by itself, so nothing has to be converted.",
-   "breaks": "",
-   "measured": [],
-   "reports": [],
-   "options": [
-    "none",
-    "partial",
-    "full",
-    "auto"
-   ]
-  },
-  {
-   "group": "",
-   "name": "FEXCore Preset",
-   "path": "Container settings, Emulation",
-   "default": "Intermediate",
-   "main": false,
-   "values": [
+      "group": "driver",
+      "name": "Graphics Driver Version",
+      "path": "Options, Edit container, Graphics",
+      "default": "System",
+      "main": true,
+      "values": [
+        {
+          "do": "Choose the driver you imported. Options is on the page of the game",
+          "tiers": [
+            "mali-v7",
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": [
+            "t2"
+          ]
+        }
+      ],
+      "why": "",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
     {
-     "value": "Intermediate",
-     "tiers": [
-      "mali-v7",
-      "mali-v9",
-      "mali-v10"
-     ],
-     "tests": [
-      "t2"
-     ]
-    }
-   ],
-   "why": "Performance and Extreme gained nothing clear.",
-   "breaks": "Compatibility cut the speed from about 44 to 27 FPS in one game.",
-   "measured": [
+      "group": "",
+      "name": "DXVK Version",
+      "path": "Options, Edit container, Graphics",
+      "default": "",
+      "main": true,
+      "values": [
+        {
+          "value": "3.2.1",
+          "tiers": [
+            "mali-v7",
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": [
+            "t1",
+            "t2"
+          ]
+        }
+      ],
+      "why": "For DirectX 8 to 11 games.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
     {
-     "test": "t2",
-     "metric": "fps",
-     "from": "Compatibility",
-     "to": "Intermediate",
-     "note": "before = Compatibility, after = Intermediate, one median per start, three starts each",
-     "before": [
-      26.27,
-      26.96,
-      27.36
-     ],
-     "after": [
-      43.97,
-      44.3,
-      44.87
-     ],
-     "value": "Intermediate"
+      "group": "",
+      "name": "VKD3D Version",
+      "path": "Options, Edit container, Graphics",
+      "default": "",
+      "main": true,
+      "values": [
+        {
+          "value": "3.2",
+          "tiers": [
+            "mali-v7",
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": [
+            "t1"
+          ]
+        }
+      ],
+      "why": "For DirectX 12 games.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
+    {
+      "group": "",
+      "name": "BCn Emulation",
+      "path": "Options, Edit container, Graphics",
+      "default": "auto",
+      "main": false,
+      "values": [
+        {
+          "value": "auto",
+          "tiers": [
+            "mali-v7",
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": [
+            "t1",
+            "t2"
+          ]
+        }
+      ],
+      "why": "PanVK reads these compressed textures by itself, so nothing has to be converted.",
+      "breaks": "",
+      "measured": [],
+      "reports": [],
+      "options": [
+        "none",
+        "partial",
+        "full",
+        "auto"
+      ]
+    },
+    {
+      "group": "",
+      "name": "FEXCore Preset",
+      "path": "Options, Edit container, Emulation",
+      "default": "Intermediate",
+      "main": false,
+      "values": [
+        {
+          "value": "Intermediate",
+          "tiers": [
+            "mali-v7",
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": [
+            "t2"
+          ]
+        },
+        {
+          "value": "Compatibility",
+          "when": "If the app closes by itself",
+          "tiers": [
+            "mali-v7",
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": [],
+          "why": "It is stricter, but much slower."
+        }
+      ],
+      "why": "Performance and Extreme gained nothing clear.",
+      "breaks": "Compatibility cut the speed from about 44 to 27 FPS in one game.",
+      "measured": [
+        {
+          "test": "t2",
+          "metric": "fps",
+          "from": "Compatibility",
+          "to": "Intermediate",
+          "note": "before = Compatibility, after = Intermediate, one median per start, three starts each",
+          "before": [
+            26.27,
+            26.96,
+            27.36
+          ],
+          "after": [
+            43.97,
+            44.3,
+            44.87
+          ],
+          "value": "Intermediate"
+        }
+      ],
+      "reports": [],
+      "options": [
+        "Stability",
+        "Compatibility",
+        "Intermediate",
+        "Performance",
+        "Extreme",
+        "Denuvo"
+      ]
     }
-   ],
-   "reports": [],
-   "options": [
-    "Stability",
-    "Compatibility",
-    "Intermediate",
-    "Performance",
-    "Extreme",
-    "Denuvo"
-   ]
-  }
- ],
- "notes": [
-  {
-   "kind": "proof",
-   "html": "Checked on the Anbernic RG557 (Mali-G615): test programs with GameNative 1.4.3 prerelease and a PanVK test build from 2026-12-26, and one DirectX 11 game. Other Mali chips are not tested yet."
-  },
-  {
-   "kind": "tip",
-   "html": "Did you set up a game with an older GameNative? It keeps its old versions. Open its settings and choose the two versions above."
-  }
- ]
+  ],
+  "notes": [
+    {
+      "kind": "proof",
+      "html": "Checked on the Anbernic RG557 (Mali-G615): test programs with GameNative 1.4.3 prerelease and a PanVK test build from 2026-12-26, and one DirectX 11 game. Other Mali chips are not tested yet."
+    },
+    {
+      "kind": "tip",
+      "html": "Did you set up a game with an older GameNative? It keeps its old versions. Open its settings and choose the two versions above."
+    }
+  ]
 }

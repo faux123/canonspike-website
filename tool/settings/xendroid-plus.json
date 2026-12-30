@@ -60,7 +60,7 @@
     {
       "group": "",
       "name": "Avoid geometry shaders",
-      "path": "",
+      "path": "Settings, Driver and Vulkan",
       "default": "",
       "main": true,
       "values": [
@@ -73,7 +73,7 @@
           "tests": []
         }
       ],
-      "why": "It is on from the start. Leave it on, because the other way costs a Mali chip more work.",
+      "why": "It is on from the start. Leave it on, because the other way costs a Mali chip more work. You see it only at the settings level All.",
       "breaks": "",
       "measured": [],
       "reports": []
@@ -81,7 +81,7 @@
     {
       "group": "",
       "name": "Vulkan shader objects (EXT)",
-      "path": "",
+      "path": "Settings, Performance",
       "default": "",
       "main": true,
       "values": [
@@ -94,7 +94,7 @@
           "tests": []
         }
       ],
-      "why": "PanVK does not have this feature.",
+      "why": "PanVK does not have this feature. You see it at the settings levels Advanced and All.",
       "breaks": "",
       "measured": [],
       "reports": []

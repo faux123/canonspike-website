@@ -131,7 +131,7 @@ def validate(app: dict, labels: dict[str, dict]) -> None:
             if not DATE_RE.match(test["date"]):
                 sys.exit(f"FAILED: {where} has the date {test['date']}, not YYYY-MM-DD")
         no_dashes(test["what"], where)
-    if sum(1 for s in app.get("settings", []) if s.get("main")) > 3:
+    if sum(1 for s in app.get("settings", []) if s.get("main") and s.get("group") != "driver") > 3:
         sys.exit(f"FAILED: {name} has more than 3 settings with main true")
     for setting in app.get("settings", []):
         where = f"{name}, setting {setting.get('name')}"
@@ -191,6 +191,10 @@ def validate(app: dict, labels: dict[str, dict]) -> None:
             if "value" in m:
                 if not any(str(v.get("value", v.get("do", ""))) == str(m["value"]) for v in values):
                     sys.exit(f"FAILED: {where} has a measured row with value {m['value']!r} that is not one of the setting's values")
+    if "nochip" in app:
+        nochip = app["nochip"]
+        if not isinstance(nochip, str) or not nochip or not nochip.endswith("."):
+            sys.exit(f"FAILED: {name} has a nochip field that is not a non-empty string ending with a period")
     # shortcut: notes get only kind and dash checks, upgrade if more note fields appear
     for note in app.get("notes", []):
         if note.get("kind") not in ("proof", "tip", "none"):
@@ -296,10 +300,12 @@ def row(setting: dict, value: dict, tests: dict, heading: str) -> str:
 
 
 def how_lists(app: dict) -> str:
-    """Build the how-to lists for driver settings."""
+    """Build the how-to lists for driver settings, grouped by tiers text."""
     lists = []
     driver_settings = [s for s in app.get("settings", []) if s.get("group") == "driver"]
     if driver_settings:
+        # Group by tiers text, preserving order of first appearance
+        groups: dict[str, list[tuple[str, str]]] = {}  # tiers_text -> [(path_str, do_text), ...]
         for setting in driver_settings:
             for value in setting["values"]:
                 path = setting.get("path", "")
@@ -309,13 +315,28 @@ def how_lists(app: dict) -> str:
                 if do_text.endswith("."):
                     do_text = do_text[:-1]
                 value_tiers = " ".join(value.get("tiers", []))
-                lists.append(
-                    f'<ol class="how" data-gpu="{value_tiers}">'
-                    f'<li><span>Download the ZIP, don\'t unpack it</span></li>'
-                    f'<li><span>Open <b translate="no">{html.escape(path_str)}</b></span></li>'
-                    f'<li><span>{do_text}</span></li>'
-                    f'</ol>'
-                )
+                if value_tiers not in groups:
+                    groups[value_tiers] = []
+                groups[value_tiers].append((path_str, do_text))
+
+        for value_tiers, items in groups.items():
+            # First item gives the standard 3 li
+            path_str, do_text = items[0]
+            lis = [
+                '<li><span>Download the ZIP, don\'t unpack it</span></li>',
+                f'<li><span>Open <b translate="no">{html.escape(path_str)}</b></span></li>',
+                f'<li><span>{do_text}</span></li>',
+            ]
+            # Additional items add one li each
+            for path_str, do_text in items[1:]:
+                lis.append(f'<li><span>Open <b translate="no">{html.escape(path_str)}</b></span><span>{do_text}</span></li>')
+
+            cls = "how four" if len(lis) > 3 else "how"
+            lists.append(
+                f'<ol class="{cls}" data-gpu="{value_tiers}">'
+                f'{"".join(lis)}'
+                f'</ol>'
+            )
     else:
         tiers = " ".join(app.get("tiers", []))
         lists.append(
@@ -523,7 +544,11 @@ def app_article(app: dict, labels: dict[str, dict], all_tiers: list[str]) -> str
     rows.append('</div>')
     # nochip message
     if not set(all_tiers) <= set(tiers):
-        rows.append('<p class="nochip">No settings for this chip yet.</p>')
+        nochip = app.get("nochip")
+        if nochip:
+            rows.append(f'<p class="nochip">{nochip}</p>')
+        else:
+            rows.append('<p class="nochip">No settings for this chip yet.</p>')
     rows.append('<div class="body">')
     # how lists
     rows.append(how_lists(app))
@@ -546,8 +571,8 @@ def app_article(app: dict, labels: dict[str, dict], all_tiers: list[str]) -> str
         set_tiers = {t for r in main_rows for t in r.split('data-gpu="')[1].split('"')[0].split()}
         set_gpu = " ".join(t for t in tiers if t in set_tiers)
         rows.append(f'<section class="set" data-gpu="{set_gpu}"><h4>Then set these</h4>{"".join(main_rows)}</section>')
-    # more settings (other settings, values without when)
-    other_settings = [s for s in settings if not s.get("main")]
+    # more settings (other settings, values without when, excluding driver group)
+    other_settings = [s for s in settings if not s.get("main") and s.get("group") != "driver"]
     other_rows = []
     for setting in other_settings:
         for value in setting["values"]:

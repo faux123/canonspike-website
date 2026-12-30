@@ -12,10 +12,32 @@
   "tests": [],
   "settings": [
     {
+      "group": "driver",
+      "name": "Adrenotools Driver",
+      "path": "Containers, Edit, Graphics Driver, Vortek Configuration",
+      "default": "System",
+      "main": true,
+      "values": [
+        {
+          "do": "Set the Vulkan driver to Vortek. Tap the install button beside the list, pick the ZIP file, then choose the driver",
+          "tiers": [
+            "mali-v7",
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "Winlator shows no error for a wrong file, so check that the driver is in the list.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
+    {
       "group": "",
       "name": "DXVK",
-      "path": "",
-      "default": "",
+      "path": "Containers, Edit, DX Wrapper, DXVK Configuration",
+      "default": "2.4.1 or 1.10.3",
       "main": true,
       "values": [
         {
@@ -36,8 +58,8 @@
     {
       "group": "",
       "name": "VKD3D",
-      "path": "",
-      "default": "",
+      "path": "Containers, Edit, DX Wrapper, VKD3D Configuration",
+      "default": "2.14.1",
       "main": true,
       "values": [
         {
@@ -54,6 +76,37 @@
       "breaks": "",
       "measured": [],
       "reports": []
+    },
+    {
+      "group": "",
+      "name": "Box64 Preset",
+      "path": "Containers, Edit, Advanced",
+      "default": "Performance",
+      "main": false,
+      "values": [
+        {
+          "value": "Stability",
+          "when": "If the app closes by itself",
+          "tiers": [
+            "mali-v7",
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": [],
+          "why": "It is the strictest preset, so expect lower speed."
+        }
+      ],
+      "why": "",
+      "breaks": "",
+      "measured": [],
+      "reports": [],
+      "options": [
+        "Stability",
+        "Conservative",
+        "Intermediate",
+        "Performance",
+        "Custom"
+      ]
     }
   ],
   "notes": []

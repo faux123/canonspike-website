@@ -5,32 +5,87 @@
   "mark": "H",
   "intro": "Original Xbox games.",
   "tiers": [
-    "mali-v9",
-    "mali-v10"
+    "adreno-6",
+    "adreno-7",
+    "adreno-8"
   ],
   "tests": [],
   "settings": [
     {
       "group": "driver",
       "name": "GPU driver",
-      "path": "Settings",
-      "default": "",
+      "path": "Settings, Graphics",
+      "default": "System driver",
       "main": true,
       "values": [
         {
-          "do": "Add the driver ZIP file, then choose it",
+          "do": "Tap Add a driver and choose the ZIP file. The app uses it from the next game start",
           "tiers": [
-            "mali-v9",
-            "mali-v10"
+            "adreno-6",
+            "adreno-7",
+            "adreno-8"
           ],
           "tests": []
         }
       ],
-      "why": "It takes effect the next time you start a game. Leave the rest as it is.",
+      "why": "",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
+    {
+      "group": "resolution",
+      "name": "Resolution scale",
+      "path": "Settings, Graphics",
+      "default": "1x (native)",
+      "options": [
+        "1x (native)",
+        "2x",
+        "3x",
+        "4x"
+      ],
+      "main": false,
+      "values": [
+        {
+          "value": "2x",
+          "when": "If a game runs at full speed and you want a sharper picture",
+          "tiers": [
+            "adreno-6",
+            "adreno-7",
+            "adreno-8"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "Every step up gives the graphics chip much more work.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
+    {
+      "group": "",
+      "name": "Asynchronous shader compilation",
+      "path": "Settings, Graphics",
+      "default": "On",
+      "main": false,
+      "values": [
+        {
+          "value": "Off",
+          "when": "If effects are missing",
+          "tiers": [
+            "adreno-6",
+            "adreno-7",
+            "adreno-8"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "When it is on, things can be missing for a few frames. When it is off, the game can stop briefly at new effects.",
       "breaks": "",
       "measured": [],
       "reports": []
     }
   ],
-  "notes": []
+  "notes": [],
+  "nochip": "hakuX 1.3.0 can load another driver only on phones with an Adreno chip. Its source code already allows it on Mali chips too, so wait for the next version."
 }

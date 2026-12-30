@@ -12,14 +12,14 @@
   "tests": [],
   "settings": [
     {
-      "group": "",
-      "name": "Mali (PanVK) mode",
-      "path": "",
+      "group": "driver",
+      "name": "Install GPU driver",
+      "path": "Adrenotools GPU Drivers",
       "default": "",
       "main": true,
       "values": [
         {
-          "do": "Off",
+          "do": "Pick the ZIP file",
           "tiers": [
             "mali-v7",
             "mali-v9",
@@ -28,16 +28,64 @@
           "tests": []
         }
       ],
-      "why": "This mode is made for another developer's PanVK driver. With mine it can cause flicker or tearing.",
+      "why": "",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
+    {
+      "group": "driver",
+      "name": "Graphics Driver Version",
+      "path": "Containers, Edit Container, GENERAL, Turnip/Wrapper Driver Configuration",
+      "default": "System",
+      "main": true,
+      "values": [
+        {
+          "do": "Choose the driver you installed. The gear beside Graphics Driver opens this page",
+          "tiers": [
+            "mali-v7",
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "",
       "breaks": "",
       "measured": [],
       "reports": []
     },
     {
       "group": "",
+      "name": "Mali (PanVK) mode",
+      "path": "Containers, Edit Container, GENERAL, Wayland adapter settings",
+      "default": "On with a PanVK driver",
+      "main": false,
+      "values": [
+        {
+          "value": "Off",
+          "tiers": [
+            "mali-v7",
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "You only see it when Display backend is set to Wayland. It is made for another developer's PanVK driver, and with mine it can cause flicker or tearing. Check BCn Emulation afterwards, because the app may switch it back.",
+      "breaks": "",
+      "measured": [],
+      "reports": [],
+      "options": [
+        "On",
+        "Off"
+      ]
+    },
+    {
+      "group": "",
       "name": "BCn Emulation",
-      "path": "",
-      "default": "",
+      "path": "Containers, Edit Container, GENERAL, Turnip/Wrapper Driver Configuration",
+      "default": "auto",
       "main": true,
       "values": [
         {
@@ -50,7 +98,7 @@
           "tests": []
         }
       ],
-      "why": "Check this right after you turn the mode off, because the app may switch it back. Bannerlator warns that converting textures can freeze the phone.",
+      "why": "PanVK reads these compressed textures by itself. Bannerlator warns that converting textures can freeze the phone.",
       "breaks": "",
       "measured": [],
       "reports": [],
@@ -64,7 +112,7 @@
     {
       "group": "",
       "name": "DXVK Version",
-      "path": "",
+      "path": "Containers, Edit Container, GENERAL, DX Wrapper, DXVK Configuration",
       "default": "",
       "main": true,
       "values": [
@@ -86,9 +134,9 @@
     {
       "group": "",
       "name": "VKD3D Version",
-      "path": "",
+      "path": "Containers, Edit Container, GENERAL, DX Wrapper, DXVK Configuration",
       "default": "",
-      "main": false,
+      "main": true,
       "values": [
         {
           "do": "3.0 or newer",

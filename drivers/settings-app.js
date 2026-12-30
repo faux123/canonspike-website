@@ -12,9 +12,8 @@
   const chipBox = document.querySelector(".mychip");
 
   // Pale links: a screen reader hears the same sentence that the panel shows.
-  const none = document.querySelector(".nochip")?.textContent ?? "";
   const describe = () => {
-    for (const a of links) { if (chip() && !has(a, chip())) a.setAttribute("aria-description", none); else a.removeAttribute("aria-description"); }
+    for (const a of links) { if (chip() && !has(a, chip())) a.setAttribute("aria-description", document.querySelector(a.hash + " .nochip")?.textContent ?? ""); else a.removeAttribute("aria-description"); }
   };
   describe();
 
@@ -37,6 +36,9 @@
     }
   };
 
+  // a chosen emulator starts in view, also when the page was scrolled down
+  const inView = () => { const e = document.querySelector(".emu.now"), h = document.querySelector("header"); if (e && e.getBoundingClientRect().top < (h?.offsetHeight ?? 0)) scrollTo({ top: 0, behavior: "instant" }); };
+
   // choose: hash, else stored, else first link with the chip, else first.
   // Without a visitor choice, an emulator that lacks the chip is replaced by the first one that has it.
   const fromHash = emus.find((e) => "#" + e.id === location.hash);
@@ -51,10 +53,11 @@
     e.preventDefault();
     byVisitor = true;
     show(a.hash.slice(1));
+    inView();
     history.replaceState(null, "", a.hash);
     store.set("emu", a.hash.slice(1));
   });
-  addEventListener("hashchange", () => { if (emus.some((e) => "#" + e.id === location.hash)) show(location.hash.slice(1)); });
+  addEventListener("hashchange", () => { if (emus.some((e) => "#" + e.id === location.hash)) { show(location.hash.slice(1)); inView(); } });
 
   // chip picks in .menu and .ask
   const pressed = () => {

@@ -468,6 +468,27 @@ class Settings(unittest.TestCase):
         art = self.article()
         self.assertIn('<p class="nochip">No settings for this chip yet.</p>', art)
 
+    def test_nochip_field_shows_custom_text(self):
+        """An app with a nochip field shows that text instead of the default message."""
+        app = json.loads(json.dumps(APP))
+        app["tiers"] = ["t1"]
+        app["settings"][0]["values"][0]["tiers"] = ["t1"]
+        app["settings"][1]["values"][0]["tiers"] = ["t1"]
+        app["nochip"] = "This app needs an Adreno chip."
+        self.write_app(app)
+        art = self.article()
+        self.assertIn('<p class="nochip">This app needs an Adreno chip.</p>', art)
+        self.assertNotIn("No settings for this chip yet.", art)
+
+    def test_nochip_empty_string_fails(self):
+        """An app with nochip set to an empty string is refused."""
+        app = json.loads(json.dumps(APP))
+        app["nochip"] = ""
+        self.write_app(app)
+        with self.assertRaises(SystemExit) as cm:
+            self.build()
+        self.assertIn("nochip field", str(cm.exception))
+
     def test_note_with_tiers_renders_data_gpu(self):
         app = json.loads(json.dumps(APP))
         app["notes"] = [{"kind": "tip", "html": "Checked on <b>Dev A</b>.", "tiers": ["t1"]}]
@@ -490,6 +511,53 @@ class Settings(unittest.TestCase):
     def test_apps_region_holds_one_div_apps(self):
         text = self.build()
         self.assertEqual(text.count('<div class="apps">'), 1)
+
+    def test_two_driver_settings_with_same_tiers_give_one_ol_four_with_four_li(self):
+        """Two driver settings with the same tiers group into one <ol class="how four"> with 4 <li>."""
+        app = json.loads(json.dumps(APP))
+        # Add a second driver setting with the same tiers
+        app["settings"].append({
+            "name": "GPU driver 2", "main": True, "group": "driver",
+            "values": [{"do": "Import the second ZIP file", "tiers": ["t1", "t2"], "tests": []}]
+        })
+        self.write_app(app)
+        art = self.article()
+        # Should have one ol with class "how four"
+        self.assertIn('<ol class="how four" data-gpu="t1 t2">', art)
+        # Should have exactly 4 li elements
+        ol_match = re.search(r'<ol class="how four"[^>]*>(.*?)</ol>', art, re.DOTALL)
+        self.assertIsNotNone(ol_match)
+        ol_content = ol_match.group(1)
+        li_count = len(re.findall(r'<li>', ol_content))
+        self.assertEqual(li_count, 4)
+        # "Download the ZIP" should appear only once
+        self.assertEqual(ol_content.count("Download the ZIP"), 1)
+
+    def test_three_main_settings_plus_driver_accepted_four_main_not_driver_refused(self):
+        """An app with 3 main settings plus a main driver setting is accepted; 4 main settings that are not driver is refused."""
+        # Test 1: 3 main settings + 1 main driver = accepted
+        app = json.loads(json.dumps(APP))
+        app["settings"] = [
+            {"name": "Setting 1", "main": True, "values": [{"value": "v1", "tiers": ["t1"], "tests": []}]},
+            {"name": "Setting 2", "main": True, "values": [{"value": "v2", "tiers": ["t1"], "tests": []}]},
+            {"name": "Setting 3", "main": True, "values": [{"value": "v3", "tiers": ["t1"], "tests": []}]},
+            {"name": "GPU driver", "main": True, "group": "driver", "values": [{"do": "Import ZIP", "tiers": ["t1"], "tests": []}]},
+        ]
+        self.write_app(app)
+        # Should not raise an error
+        art = self.article()
+        # Check that the article was built successfully by looking for a known element
+        self.assertIn('<div class="id">', art)
+
+        # Test 2: 4 main settings (not driver) = refused
+        app["settings"] = [
+            {"name": f"Setting {i}", "main": True, "values": [{"value": f"v{i}", "tiers": ["t1"], "tests": []}]}
+            for i in range(1, 5)
+        ]
+        self.write_app(app)
+        with self.assertRaises(SystemExit) as cm:
+            self.build()
+        self.assertIn("more than 3 settings with main true", str(cm.exception))
 
     def test_running_as_a_program_without_arguments_prints_usage(self):
         result = subprocess.run(

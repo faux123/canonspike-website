@@ -145,7 +145,8 @@ Baixar PanVK
 Ainda não há configurações para este chip.
 Baixe o ZIP e não descompacte
 Abra
-Importe o arquivo ZIP e depois escolha-o nas configurações do jogo
+Importe o arquivo ZIP
+Escolha o driver que você importou. Options fica na página do jogo
 Use a versão 1.4.3 ou mais nova.
 Depois ajuste isto
 Para jogos com DirectX 8 a 11.
@@ -153,7 +154,6 @@ Para jogos com DirectX 12.
 Mais configurações
 O PanVK lê essas texturas comprimidas sozinho, então nada precisa ser convertido.
 Performance e Extreme não trouxeram um ganho claro.
-<b>Se você mudar:</b> Compatibility reduziu a velocidade de cerca de 44 para 27 FPS em um jogo.
 <span>Medido em um jogo</span> ·
 Configurou um jogo com um GameNative mais antigo? Ele mantém as versões antigas. Abra as configurações dele e escolha as duas versões acima.
 <span>Ainda não testado neste chip</span> <span class="lk">Detalhes</span>
@@ -162,22 +162,28 @@ Verificado no Anbernic RG557 (Mali-G615): programas de teste com o pré-lançame
 Testado em
 <span class="lk">Detalhes</span>
 Verificado por mim
-Escolha-o na configuração de driver do app
-Inicie o jogo de novo
+Algo não está certo?
+O app fecha sozinho
+É mais rigoroso, mas muito mais lento.
+Compatibility reduziu a velocidade de cerca de 44 para 27 FPS em um jogo.
+Defina Vortek como driver Vulkan. Toque no botão de instalar ao lado da lista, escolha o arquivo ZIP e depois o driver
 Para a versão 11.
 O Winlator pode escolher a antiga 1.10.3 porque olha para o driver original do celular, não para o PanVK.
 <b>2.7.1 ou mais nova</b>
 Só para jogos com DirectX 12.
 <b>3.0 ou mais nova</b>
-Este modo foi feito para o driver PanVK de outro desenvolvedor. Com o meu, ele pode causar tremulação ou cortes na imagem.
+O Winlator não mostra erro para um arquivo errado, então confira se o driver está na lista.
+É a opção mais rigorosa, então espere menos velocidade.
+Escolha o arquivo ZIP
+Escolha o driver que você instalou. A engrenagem ao lado de Graphics Driver abre esta página
+O PanVK lê essas texturas comprimidas sozinho. O Bannerlator avisa que converter texturas pode travar o celular.
+Você só vê isso quando Display backend está em Wayland. Foi feito para o driver PanVK de outro desenvolvedor e, com o meu, pode causar cintilação ou cortes na imagem. Depois confira BCn Emulation, porque o app pode mudar de volta.
 Desligado
-Confira isto logo depois de desligar o modo, porque o app pode mudar de volta. O Bannerlator avisa que converter texturas pode travar o celular.
 Configurações lidas na versão 3.5.0.
 Importe o arquivo ZIP do driver e depois escolha-o
 Não deixe em Auto. O Auto pode escolher OpenGL, e aí o PanVK não é usado.
 O app mostra isso quando Graphics API está em Vulkan.
 O Auto escolheu OpenGL no GameForce Ace (Mali-G610) com o ARMSX2 2.9.1 em 2026-11-03.
-Algo não está certo?
 O jogo está lento demais
 Só para celulares MediaTek e o Mali-G57. Se as texturas ficarem pretas ou sumirem, desligue de novo.
 Ligado
@@ -190,24 +196,37 @@ A tela continua preta
 Em 0.5x, o chip gráfico teve cerca de metade do trabalho em um jogo. A imagem fica menos nítida.
 Ajudou em God of War Collection em um aparelho com gráficos Adreno. Ninguém testou com o PanVK.
 <b>3072 ou 4096</b>
-Já vem ligado. Deixe assim, porque o outro caminho dá mais trabalho a um chip Mali.
+Baixar Turnip
+O XenDroid só consegue carregar outro driver em celulares com chip Adreno. Com um chip Mali, use o <a href="#xendroid-plus">Xendroid Plus</a>.
+Toque nele e escolha o arquivo ZIP do driver
+O app pede um Adreno 740 ou mais recente.
+Faltam efeitos
+A imagem tem erros
+Quero uma imagem mais nítida
+Define como o app responde a um jogo que pergunta o que está visível. Fake é o mais rápido, mas alguns efeitos podem ficar errados.
+A escolha do próprio app é mais lenta, mas evita travamentos em alguns chips Adreno. Se o app travar ou fechar, volte para ela.
+O app diz que é mais lento, mas exato em cada pixel.
+Defina a altura com o mesmo valor. Isso dá muito mais trabalho ao chip gráfico.
+Defina a largura com o mesmo valor.
 Toque em Import ZIP e escolha o arquivo, depois confira se aparece In use
-O PanVK não tem esse recurso.
+Já vem ativado. Deixe assim, porque o outro modo dá mais trabalho a um chip Mali. Você só vê isso no nível de configurações All.
+O PanVK não tem esse recurso. Você vê isso nos níveis de configurações Advanced e All.
 Em um Mali-G77, o driver original do celular foi mais rápido no único jogo que testei. Use o PanVK se um jogo tiver problemas com esse driver.
 Force Vulkan 1.1 e desligar Dynamic rendering não trouxeram ganho neste jogo.
 Um jogador conseguiu rodar Far Cry Classic com o PanVK 1.1.8 em um Mali-G77, onde o driver original do celular travava: <a href="https://github.com/phforner0/Xendroid-Plus/issues/143" rel="noopener">relato do jogador</a>. Problema conhecido: no mesmo chip, com o PanVK 1.1.9, um jogador fica sem menus e textos: <a href="https://github.com/phforner0/Xendroid-Plus/issues/168" rel="noopener">relato do jogador</a>.
-Instale o driver pelo arquivo ZIP e depois escolha-o
-Adicione o driver e deixe o resto como está. Não conheço nenhuma configuração que ajude o PanVK aqui.
-Adicione o arquivo ZIP do driver e depois escolha-o
-Vale a partir da próxima vez que você abrir um jogo. Deixe o resto como está.
-Baixar Turnip
+Toque em Install from a .zip file e depois escolha o novo driver na lista
+Deixe o resto como está. Não encontrei no app nenhuma configuração feita para o PanVK.
+Default é desativado. O app diz que é mais lento e corrige formas em alguns jogos.
+Default é 1x. O app diz que poucos jogos mostram emendas acima disso.
+O hakuX 1.3.0 só consegue carregar outro driver em celulares com chip Adreno. O código-fonte já permite isso em chips Mali também, então espere a próxima versão.
+Toque em Add a driver e escolha o arquivo ZIP. O app usa o driver a partir do próximo início de um jogo
+Quando está ativado, algumas coisas podem faltar por alguns quadros. Quando está desativado, o jogo pode parar por um instante em efeitos novos.
+Cada nível a mais dá muito mais trabalho ao chip gráfico.
 Fast serve para a maioria dos jogos.
 O app guarda os shaders prontos, e assim os jogos engasgam menos.
 <span>Jogadores usam, eu ainda não testei</span> <span class="lk">Detalhes</span>
 Relatado por jogadores
 Dois jogadores usam, em um Mali-G615 e em um Immortalis-G925. Os dois ainda têm problemas em alguns jogos.
-Faltam efeitos
-A imagem tem erros
 O jogo engasga
 Accurate reduziu a velocidade de um jogo em cerca de um quarto.
 O jogo desenha menos pixels, então a imagem fica menos nítida.
@@ -224,7 +243,6 @@ Com outros upscalers, a imagem ficou errada para este jogador.
 Em 720p, a imagem ficou preta para este jogador.
 Configurações lidas na versão 0.2.7 beta.
 Os três relatos são de um só jogador no Discord, com um só jogo, em um POCO X7 Pro (Mali-G720) com o Swap2-Native 0.2.7 e o PanVK 2.1.0 beta 16. Versões mais novas do PanVK ainda não foram testadas aqui.
-O app fecha sozinho
 Precisa de espaço livre e grava muito nele.
 Economiza memória. Texturas grandes ficam um pouco mais suaves.
 <b>Menos nítido</b>
@@ -234,11 +252,9 @@ Instale o driver e depois escolha o arquivo ZIP
 Um driver que você instala só funciona com Vulkan. O Dolphin começa com OpenGL, que sempre usa o driver original do aparelho.
 O Dolphin só mostra essa opção quando nenhum jogo está rodando. Depois, o driver vale para todos os jogos.
 No GameForce Ace, só verifiquei que o driver é instalado e pode ser escolhido. Não iniciei nenhum jogo com ele.
-Quero uma imagem mais nítida
 Alguns jogos leem de volta a própria imagem da memória. Isso pode custar muita velocidade.
 O Dolphin então verifica mudanças na imagem inteira, não só em partes dela. Isso custa velocidade.
 O Dolphin desenha o que é novo primeiro com um shader geral e prepara o rápido em segundo plano. Isso dá mais trabalho ao chip gráfico.
-Cada nível a mais dá muito mais trabalho ao chip gráfico.
 Instale o arquivo ZIP do driver e depois escolha-o. Feche o aviso de que o chip gráfico não é um Adreno
 Com um chip Mali, use a versão 2127.1-A ou mais recente.
 Um driver instalado só funciona com Vulkan. O AzaharPlus começa com OpenGLES, que sempre usa o driver próprio do aparelho.
