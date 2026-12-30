@@ -3,7 +3,7 @@
  "order": 130,
  "name": "AzaharPlus",
  "mark": "Az",
- "intro": "3DS games.",
+ "intro": "3DS games. With a Mali chip, use version 2127.1-A or newer.",
  "tiers": [
   "mali-v7",
   "mali-v9",
@@ -17,7 +17,7 @@
   {
    "group": "renderer",
    "name": "Graphics API",
-   "path": "Settings, Graphics",
+   "path": "Options, Settings, Graphics",
    "default": "OpenGLES",
    "main": true,
    "values": [
@@ -37,7 +37,11 @@
    "why": "A driver that you install works only with Vulkan. AzaharPlus starts with OpenGLES, which always uses the device's own driver.",
    "breaks": "",
    "measured": [],
-   "reports": []
+   "reports": [],
+   "options": [
+    "OpenGLES",
+    "Vulkan"
+   ]
   },
   {
    "group": "driver",
@@ -73,7 +77,7 @@
   {
    "group": "renderer",
    "name": "Enable Asynchronous Shader Compilation",
-   "path": "Settings, Graphics",
+   "path": "Options, Settings, Graphics",
    "default": "Off",
    "values": [
     {
@@ -98,7 +102,7 @@
   {
    "group": "resolution",
    "name": "Internal Resolution",
-   "path": "Settings, Graphics",
+   "path": "Options, Settings, Graphics",
    "default": "Native (400x240)",
    "values": [
     {
@@ -123,7 +127,7 @@
   {
    "group": "accuracy",
    "name": "Accurate Multiplication",
-   "path": "Settings, Graphics",
+   "path": "Options, Settings, Graphics",
    "default": "Off",
    "values": [
     {
@@ -148,7 +152,7 @@
   {
    "group": "accuracy",
    "name": "Disable Right Eye Render",
-   "path": "Settings, Graphics",
+   "path": "Options, Settings, Graphics",
    "default": "Off",
    "values": [
     {

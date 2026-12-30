@@ -240,6 +240,7 @@ Dolphin comprueba entonces los cambios en toda la imagen, no solo en partes. Cue
 Dolphin dibuja primero lo nuevo con un shader general y prepara el rápido en segundo plano. Esto da más trabajo al chip gráfico.
 Cada paso hacia arriba da mucho más trabajo al chip gráfico.
 Instala el archivo ZIP del driver y luego elígelo. Cierra el aviso de que el chip gráfico no es un Adreno
+Con un chip Mali, usa la versión 2127.1-A o posterior.
 Un driver instalado solo funciona con Vulkan. AzaharPlus empieza con OpenGLES, que siempre usa el driver propio del dispositivo.
 AzaharPlus usa entonces el driver en todos los juegos.
 Algunos juegos dibujan una segunda imagen para el efecto 3D que tu pantalla no muestra. En otros juegos, este ajuste hace parpadear la imagen.

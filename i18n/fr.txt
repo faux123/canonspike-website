@@ -240,6 +240,7 @@ Dolphin vérifie alors les changements dans toute l'image, pas seulement dans ce
 Dolphin dessine d'abord les nouveautés avec un shader général et prépare le rapide en arrière-plan. Cela donne plus de travail à la puce graphique.
 Chaque niveau en plus donne beaucoup plus de travail à la puce graphique.
 Installez le fichier ZIP du pilote, puis choisissez-le. Fermez le message disant que la puce graphique n'est pas une Adreno
+Avec une puce Mali, utilisez la version 2127.1-A ou plus récente.
 Un pilote installé ne fonctionne qu'avec Vulkan. AzaharPlus démarre avec OpenGLES, qui utilise toujours le pilote propre à l'appareil.
 AzaharPlus utilise ensuite le pilote pour tous les jeux.
 Certains jeux dessinent une deuxième image pour l'effet 3D, que votre écran n'affiche pas. Dans d'autres jeux, ce réglage fait clignoter l'image.

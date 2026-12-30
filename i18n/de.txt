@@ -240,6 +240,7 @@ Dolphin prüft dann das ganze Bild auf Änderungen, nicht nur Teile davon. Das k
 Dolphin zeichnet Neues erst mit einem allgemeinen Shader und baut den schnellen im Hintergrund. Das macht dem Grafikchip mehr Arbeit.
 Jede Stufe höher macht dem Grafikchip viel mehr Arbeit.
 Installiere die ZIP-Datei des Treibers und wähle ihn dann aus. Schließe den Hinweis, dass der Grafikchip kein Adreno ist
+Mit einem Mali-Chip brauchst du Version 2127.1-A oder neuer.
 Ein installierter Treiber wirkt nur mit Vulkan. AzaharPlus startet mit OpenGLES, und das nutzt immer den eigenen Treiber des Geräts.
 AzaharPlus nutzt den Treiber dann für jedes Spiel.
 Manche Spiele zeichnen für den 3D-Effekt ein zweites Bild, das dein Bildschirm nicht zeigt. In anderen Spielen flackert das Bild mit dieser Einstellung.

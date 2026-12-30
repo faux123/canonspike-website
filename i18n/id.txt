@@ -240,6 +240,7 @@ Dolphin lalu memeriksa perubahan di seluruh gambar, bukan hanya sebagian. Ini me
 Dolphin lebih dulu menggambar hal baru dengan shader umum dan menyiapkan shader cepat di latar belakang. Ini menambah kerja chip grafis.
 Setiap tingkat lebih tinggi memberi chip grafis jauh lebih banyak kerja.
 Pasang file ZIP driver, lalu pilih driver itu. Tutup pemberitahuan bahwa chip grafisnya bukan Adreno
+Dengan chip Mali, gunakan versi 2127.1-A atau yang lebih baru.
 Driver yang dipasang hanya bekerja dengan Vulkan. AzaharPlus dimulai dengan OpenGLES, yang selalu memakai driver bawaan perangkat.
 AzaharPlus lalu memakai driver itu untuk semua game.
 Beberapa game menggambar gambar kedua untuk efek 3D yang tidak ditampilkan layarmu. Di game lain, setelan ini membuat gambar berkedip.
