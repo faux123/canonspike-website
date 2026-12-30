@@ -2,13 +2,36 @@
   "id": "kiwi360",
   "order": 70,
   "name": "Kiwi360",
+  "mark": "K",
   "intro": "Xbox 360 games.",
   "tiers": [
     "mali-v9",
     "mali-v10"
   ],
   "tests": [],
-  "settings": [],
+  "settings": [
+    {
+      "group": "driver",
+      "name": "GPU driver",
+      "path": "Settings",
+      "default": "System driver",
+      "main": true,
+      "values": [
+        {
+          "do": "Install the driver from the ZIP file, then choose it",
+          "tiers": [
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    }
+  ],
   "notes": [
     {
       "kind": "none",

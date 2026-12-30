@@ -250,68 +250,20 @@ code{direction:ltr;unicode-bidi:isolate}
 :root:lang(ar) :is(h1,h2,.count,.word,.kicker,.label,.news-tag,.soonbadge span){letter-spacing:0;text-transform:none}
 :root:lang(ar) :is(h1,h2,h3){line-height:1.35}
 
-/* Settings page (2026-12-28): one card per emulator, one row per setting. */
-.jump{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px}
-.jump a{scroll-margin-block:100px 24px;border:1px solid var(--line);background:var(--card);font-weight:700}
-.emu{margin-top:18px;padding:22px;overflow:hidden}
-.emu::before{content:"";position:absolute;inset-inline:0;top:0;height:5px;background:linear-gradient(var(--fwd),var(--a1),var(--a2))}
-.emu h3{font-size:1.5rem;margin:0}
-.emu>p{margin:0;color:var(--muted);max-width:75ch}
-.emu .proof,.emu .tip{margin-top:12px;font-size:.95rem}
-.emu .tip{color:var(--text)}
-.sets{list-style:none;margin:14px 0 0;padding:0;border:1px solid var(--line);border-radius:14px;overflow:hidden}
-.sets li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:6px 18px;align-items:start;padding:13px 16px;border-top:1px solid var(--line)}
-.sets li:first-child{border-top:0}
-.set{color:var(--muted);font-weight:600}
-.val{font-weight:800;font-size:1.08rem}
-.sets p{grid-column:2;margin:0;color:var(--muted);font-size:.95rem;max-width:75ch}
-.emu .none{margin-top:14px;color:var(--text)}
+/* Shared parts of the drivers and the settings page. The settings tool has its own file, settings.css. */
 .try h3{margin:0 0 4px}.try p{margin:0;color:var(--muted)}
 .after{margin-top:20px}
 .btn.alt{background:var(--card2);color:var(--text);border:1px solid var(--line);white-space:normal;text-align:center;max-width:100%}
 .skip{position:fixed;inset-block-start:8px;inset-inline-start:8px;z-index:30;padding:12px 18px;border-radius:12px;background:var(--card);color:var(--text);border:1px solid var(--line);font-weight:700;translate:0 -300%}.skip:focus{translate:0}
-.v{grid-column:2;display:grid;gap:6px;min-width:0}
-.v+.v{margin-top:8px}
-.st{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px}
-.when{color:var(--muted);font-weight:600;font-size:.95rem}
-.on,.by{color:var(--muted);font-size:.95rem}
-@media (max-width:720px){.emu{padding:20px 16px 16px}.sets li{grid-template-columns:minmax(0,1fr);padding:12px 14px}.v,.sets p{grid-column:1}}
-.brk b{color:var(--text)}
-.more>summary{padding:12px 4px;margin-top:6px;font-weight:700;color:var(--link);cursor:pointer}
-.tests{list-style:none;margin:14px 0 0;padding:0;color:var(--muted);font-size:.9rem;display:grid;gap:4px}
-.chipbox{display:none;margin:18px 0 0;border:1px solid var(--line);padding:18px 20px}
-.js .chipbox{display:block}
-.chipbox legend{float:inline-start;width:100%;font-size:1.25rem;font-weight:800;padding:0;margin:0 0 12px}
-:root:not(:lang(ja),:lang(zh)) .chipbox legend{text-wrap:balance}
-:root:lang(ja) .chipbox legend{font-size:1.15rem}
-.chipbox p{margin:12px 0 0;color:var(--muted);font-size:.95rem}
-.picks{clear:both;display:flex;flex-wrap:wrap;gap:10px}
-.picks label{position:relative;display:inline-flex;max-width:100%}
-.picks input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
-.picks span{display:inline-flex;align-items:center;min-height:48px;padding:8px 16px;border-radius:14px;border:1px solid var(--line);background:var(--card2);font-weight:700}
-.picks input:checked+span{background:var(--link);border-color:var(--link);color:var(--bg)}
-.picks input:focus-visible+span{outline:3px solid var(--link);outline-offset:3px}
-.apps{display:flex;flex-direction:column}
 .nw{white-space:nowrap}
-/* Names and versions keep their own order in a right-to-left page: "G720+", not "+G720". */
-[dir=rtl] :is(.emu,.picks) [translate=no],[dir=rtl] .tests li{unicode-bidi:plaintext;text-align:right}
 /* Titles: the colored half stays together on a wide screen, and a long title gets smaller before it takes a third line.
    The padding keeps the lower parts of g and p inside the box that clips the color. */
 .hero h1{max-width:none}
 @media (min-width:721px){.hero .grad{display:inline-block;padding-bottom:.16em;margin-bottom:-.16em}
-:root:is(:lang(es),:lang(it),:lang(fr),:lang(de),:lang(ja),:lang(pt)) main:not(:has(.chipbox)) .hero h1{font-size:clamp(3rem,1rem + 4.6vw,4.7rem)}}
-:root:lang(id) .hero h1,:root:lang(de) main:has(.chipbox) .hero h1{font-size:clamp(2.2rem,1.2rem + 4vw,6rem)}
+:root:is(:lang(es),:lang(it),:lang(fr),:lang(de),:lang(ja),:lang(pt)) main .hero h1{font-size:clamp(3rem,1rem + 4.6vw,4.7rem)}}
+:root:lang(id) .hero h1{font-size:clamp(2.2rem,1.2rem + 4vw,6rem)}
 :root:lang(ar) .hero h1{font-size:clamp(2.3rem,1.1rem + 5vw,5rem)}
 :root:lang(ja) :is(h1,h2,h3,legend){word-break:auto-phrase}
-:root:lang(ja) main:has(.chipbox) .hero h1{word-break:keep-all}
-:root:lang(zh) .hero .grad,:root:lang(ja) main:has(.chipbox) .hero .grad{display:inline-block;padding-bottom:.16em;margin-bottom:-.16em}
-@media (max-width:720px){:root:lang(zh-Hant) .hero h1{font-size:2.35rem}:root:lang(ja) main:not(:has(.chipbox)) .hero h1{font-size:1.85rem}}
+:root:lang(zh) .hero .grad{display:inline-block;padding-bottom:.16em;margin-bottom:-.16em}
+@media (max-width:720px){:root:lang(zh-Hant) .hero h1{font-size:2.35rem}:root:lang(ja) main .hero h1{font-size:1.85rem}}
 [dir=rtl] code{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
-.nochip{display:none}
-html[data-gpu] .emu .on{display:none}
-html[data-gpu="mali-v7"] .emu [data-gpu]:not([data-gpu~="mali-v7"]),html[data-gpu="mali-v7"] .emu:not([data-gpu~="mali-v7"])>:not(h3,.nochip){display:none}html[data-gpu="mali-v7"] .emu:not([data-gpu~="mali-v7"])>.nochip{display:block}html[data-gpu="mali-v7"] .emu:not([data-gpu~="mali-v7"]){order:1}html[data-gpu="mali-v7"] .jump a:not([data-gpu~="mali-v7"]){border-style:dashed;color:var(--muted);font-weight:400}
-html[data-gpu="mali-v9"] .emu [data-gpu]:not([data-gpu~="mali-v9"]),html[data-gpu="mali-v9"] .emu:not([data-gpu~="mali-v9"])>:not(h3,.nochip){display:none}html[data-gpu="mali-v9"] .emu:not([data-gpu~="mali-v9"])>.nochip{display:block}html[data-gpu="mali-v9"] .emu:not([data-gpu~="mali-v9"]){order:1}html[data-gpu="mali-v9"] .jump a:not([data-gpu~="mali-v9"]){border-style:dashed;color:var(--muted);font-weight:400}
-html[data-gpu="mali-v10"] .emu [data-gpu]:not([data-gpu~="mali-v10"]),html[data-gpu="mali-v10"] .emu:not([data-gpu~="mali-v10"])>:not(h3,.nochip){display:none}html[data-gpu="mali-v10"] .emu:not([data-gpu~="mali-v10"])>.nochip{display:block}html[data-gpu="mali-v10"] .emu:not([data-gpu~="mali-v10"]){order:1}html[data-gpu="mali-v10"] .jump a:not([data-gpu~="mali-v10"]){border-style:dashed;color:var(--muted);font-weight:400}
-html[data-gpu="adreno-6"] .emu [data-gpu]:not([data-gpu~="adreno-6"]),html[data-gpu="adreno-6"] .emu:not([data-gpu~="adreno-6"])>:not(h3,.nochip){display:none}html[data-gpu="adreno-6"] .emu:not([data-gpu~="adreno-6"])>.nochip{display:block}html[data-gpu="adreno-6"] .emu:not([data-gpu~="adreno-6"]){order:1}html[data-gpu="adreno-6"] .jump a:not([data-gpu~="adreno-6"]){border-style:dashed;color:var(--muted);font-weight:400}
-html[data-gpu="adreno-7"] .emu [data-gpu]:not([data-gpu~="adreno-7"]),html[data-gpu="adreno-7"] .emu:not([data-gpu~="adreno-7"])>:not(h3,.nochip){display:none}html[data-gpu="adreno-7"] .emu:not([data-gpu~="adreno-7"])>.nochip{display:block}html[data-gpu="adreno-7"] .emu:not([data-gpu~="adreno-7"]){order:1}html[data-gpu="adreno-7"] .jump a:not([data-gpu~="adreno-7"]){border-style:dashed;color:var(--muted);font-weight:400}
-html[data-gpu="adreno-8"] .emu [data-gpu]:not([data-gpu~="adreno-8"]),html[data-gpu="adreno-8"] .emu:not([data-gpu~="adreno-8"])>:not(h3,.nochip){display:none}html[data-gpu="adreno-8"] .emu:not([data-gpu~="adreno-8"])>.nochip{display:block}html[data-gpu="adreno-8"] .emu:not([data-gpu~="adreno-8"]){order:1}html[data-gpu="adreno-8"] .jump a:not([data-gpu~="adreno-8"]){border-style:dashed;color:var(--muted);font-weight:400}

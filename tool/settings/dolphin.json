@@ -1,0 +1,177 @@
+{
+ "id": "dolphin",
+ "order": 120,
+ "name": "Dolphin",
+ "mark": "D",
+ "intro": "GameCube and Wii games.",
+ "tiers": [
+  "mali-v7",
+  "mali-v9",
+  "mali-v10",
+  "adreno-6",
+  "adreno-7",
+  "adreno-8"
+ ],
+ "tests": [],
+ "settings": [
+  {
+   "group": "driver",
+   "name": "GPU Driver",
+   "path": "Settings, Graphics Settings",
+   "default": "System driver",
+   "main": true,
+   "values": [
+    {
+     "do": "Install driver, then choose the ZIP file",
+     "tiers": [
+      "mali-v7",
+      "mali-v9",
+      "mali-v10",
+      "adreno-6",
+      "adreno-7",
+      "adreno-8"
+     ],
+     "tests": []
+    }
+   ],
+   "why": "Dolphin shows this entry only while no game is running. The driver then counts for every game.",
+   "breaks": "",
+   "measured": [],
+   "reports": []
+  },
+  {
+   "group": "renderer",
+   "name": "Video Backend",
+   "path": "Settings, Graphics Settings",
+   "default": "OpenGL",
+   "main": true,
+   "values": [
+    {
+     "value": "Vulkan",
+     "tiers": [
+      "mali-v7",
+      "mali-v9",
+      "mali-v10",
+      "adreno-6",
+      "adreno-7",
+      "adreno-8"
+     ],
+     "tests": []
+    }
+   ],
+   "why": "A driver that you install works only with Vulkan. Dolphin starts with OpenGL, which always uses the device's own driver.",
+   "breaks": "",
+   "measured": [],
+   "reports": []
+  },
+  {
+   "group": "renderer",
+   "name": "Shader Compilation Mode",
+   "path": "Settings, Graphics Settings",
+   "default": "Specialized (Default)",
+   "values": [
+    {
+     "value": "Hybrid Ubershaders",
+     "when": "If a game stutters when something new appears",
+     "tiers": [
+      "mali-v7",
+      "mali-v9",
+      "mali-v10",
+      "adreno-6",
+      "adreno-7",
+      "adreno-8"
+     ],
+     "tests": []
+    }
+   ],
+   "why": "Dolphin draws new things with a general shader first and builds the fast one in the background. This gives the graphics chip more work.",
+   "breaks": "",
+   "measured": [],
+   "reports": []
+  },
+  {
+   "group": "resolution",
+   "name": "Internal Resolution",
+   "path": "Settings, Graphics Settings, Enhancements",
+   "default": "1x Native (640x528)",
+   "values": [
+    {
+     "value": "2x Native (1280x1056) for 720p",
+     "when": "If a game runs at full speed and you want a sharper picture",
+     "tiers": [
+      "mali-v7",
+      "mali-v9",
+      "mali-v10",
+      "adreno-6",
+      "adreno-7",
+      "adreno-8"
+     ],
+     "tests": []
+    }
+   ],
+   "why": "Every step up gives the graphics chip much more work.",
+   "breaks": "",
+   "measured": [],
+   "reports": []
+  },
+  {
+   "group": "accuracy",
+   "name": "Texture Cache Accuracy",
+   "path": "Settings, Graphics Settings, Hacks",
+   "default": "Fast",
+   "values": [
+    {
+     "value": "Safe",
+     "when": "If a game has graphics problems",
+     "tiers": [
+      "mali-v7",
+      "mali-v9",
+      "mali-v10",
+      "adreno-6",
+      "adreno-7",
+      "adreno-8"
+     ],
+     "tests": []
+    }
+   ],
+   "why": "Dolphin then checks the whole picture for changes, not only parts of it. It costs speed.",
+   "breaks": "",
+   "measured": [],
+   "reports": []
+  },
+  {
+   "group": "accuracy",
+   "name": "Store EFB Copies to Texture Only",
+   "path": "Settings, Graphics Settings, Hacks",
+   "default": "On",
+   "values": [
+    {
+     "value": "Off",
+     "when": "If effects are missing",
+     "tiers": [
+      "mali-v7",
+      "mali-v9",
+      "mali-v10",
+      "adreno-6",
+      "adreno-7",
+      "adreno-8"
+     ],
+     "tests": []
+    }
+   ],
+   "why": "Some games read their own picture back from memory. It can cost a lot of speed.",
+   "breaks": "",
+   "measured": [],
+   "reports": []
+  }
+ ],
+ "notes": [
+  {
+   "kind": "proof",
+   "tiers": [
+    "mali-v10"
+   ],
+   "html": "On the GameForce Ace I only checked that the driver installs and can be chosen. I have not started a game with it."
+  }
+ ]
+}

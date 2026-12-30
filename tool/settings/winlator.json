@@ -2,6 +2,7 @@
   "id": "winlator",
   "order": 20,
   "name": "Winlator",
+  "mark": "W",
   "intro": "Windows games. For version 11.",
   "tiers": [
     "mali-v7",

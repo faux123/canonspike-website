@@ -2,7 +2,8 @@
   "id": "swap2-native",
   "order": 110,
   "name": "Swap2-Native",
-  "intro": "Switch 2 games. Read in version 0.2.7 beta.",
+  "mark": "S2",
+  "intro": "Switch 2 games.",
   "tiers": [
     "mali-v9",
     "mali-v10"
@@ -10,14 +11,14 @@
   "tests": [],
   "settings": [
     {
-      "group": "",
+      "group": "driver",
       "name": "GPU driver",
       "path": "",
       "default": "",
       "main": true,
       "values": [
         {
-          "do": "Install the PanVK ZIP file, then choose it",
+          "do": "Install the driver ZIP file, then choose it",
           "tiers": [
             "mali-v9",
             "mali-v10"
@@ -101,7 +102,8 @@
       "main": false,
       "values": [
         {
-          "do": "On, if the app closes by itself",
+          "do": "On",
+          "when": "If the app closes by itself",
           "tiers": [
             "mali-v9",
             "mali-v10"
@@ -122,7 +124,8 @@
       "main": false,
       "values": [
         {
-          "do": "Softer, if the app closes by itself",
+          "do": "Softer",
+          "when": "If the app closes by itself",
           "tiers": [
             "mali-v9",
             "mali-v10"
@@ -143,7 +146,8 @@
       "main": false,
       "values": [
         {
-          "do": "The other choice, if the app closes when a scene loads",
+          "do": "The other choice",
+          "when": "If the app closes by itself",
           "tiers": [
             "mali-v9",
             "mali-v10"
@@ -151,7 +155,7 @@
           "tests": []
         }
       ],
-      "why": "",
+      "why": "Try it if that happens when a scene loads.",
       "breaks": "",
       "measured": [],
       "reports": []
@@ -160,7 +164,12 @@
   "notes": [
     {
       "kind": "proof",
-      "html": "All three reports come from one player on Discord, with one game, on a POCO X7 Pro (Mali-G720) with Swap2-Native 0.2.7 and PanVK 2.1.0 beta 16. Newer versions of PanVK are not tested here yet."
+      "html": "All three reports come from one player on Discord, with one game, on a POCO X7 Pro (Mali-G720) with Swap2-Native 0.2.7 and PanVK 2.1.0 beta 16. Newer versions of PanVK are not tested here yet.",
+      "tiers": ["mali-v10"]
+    },
+    {
+      "kind": "proof",
+      "html": "Settings read in version 0.2.7 beta."
     }
   ]
 }

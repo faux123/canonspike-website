@@ -2,7 +2,8 @@
   "id": "bannerlator",
   "order": 30,
   "name": "Bannerlator",
-  "intro": "Windows games. Read in version 3.5.0.",
+  "mark": "B",
+  "intro": "Windows games.",
   "tiers": [
     "mali-v7",
     "mali-v9",
@@ -52,7 +53,13 @@
       "why": "Check this right after you turn the mode off, because the app may switch it back. Bannerlator warns that converting textures can freeze the phone.",
       "breaks": "",
       "measured": [],
-      "reports": []
+      "reports": [],
+      "options": [
+        "none",
+        "partial",
+        "full",
+        "auto"
+      ]
     },
     {
       "group": "",
@@ -99,5 +106,10 @@
       "reports": []
     }
   ],
-  "notes": []
+  "notes": [
+    {
+      "kind": "proof",
+      "html": "Settings read in version 3.5.0."
+    }
+  ]
 }

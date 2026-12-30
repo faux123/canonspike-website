@@ -2,6 +2,7 @@
  "id": "gamenative",
  "order": 10,
  "name": "GameNative",
+ "mark": "G",
  "intro": "Windows games. Use version 1.4.3 or newer.",
  "tiers": [
   "mali-v7",
@@ -31,14 +32,14 @@
  ],
  "settings": [
   {
-   "group": "",
+   "group": "driver",
    "name": "Driver Manager",
-   "path": "",
+   "path": "Settings, Emulation",
    "default": "",
    "main": true,
    "values": [
     {
-     "do": "Import the PanVK ZIP file, then choose it in the game's settings",
+     "do": "Import the ZIP file, then choose it in the game's settings",
      "tiers": [
       "mali-v7",
       "mali-v9",
@@ -58,7 +59,7 @@
   {
    "group": "",
    "name": "DXVK Version",
-   "path": "",
+   "path": "Container settings, Graphics",
    "default": "",
    "main": true,
    "values": [
@@ -83,7 +84,7 @@
   {
    "group": "",
    "name": "VKD3D Version",
-   "path": "",
+   "path": "Container settings, Graphics",
    "default": "",
    "main": true,
    "values": [
@@ -107,7 +108,7 @@
   {
    "group": "",
    "name": "BCn Emulation",
-   "path": "",
+   "path": "Container settings, Graphics",
    "default": "auto",
    "main": false,
    "values": [
@@ -127,7 +128,13 @@
    "why": "PanVK reads these compressed textures by itself, so nothing has to be converted.",
    "breaks": "",
    "measured": [],
-   "reports": []
+   "reports": [],
+   "options": [
+    "none",
+    "partial",
+    "full",
+    "auto"
+   ]
   },
   {
    "group": "",
@@ -154,6 +161,8 @@
     {
      "test": "t2",
      "metric": "fps",
+     "from": "Compatibility",
+     "to": "Intermediate",
      "note": "before = Compatibility, after = Intermediate, one median per start, three starts each",
      "before": [
       26.27,
@@ -164,10 +173,19 @@
       43.97,
       44.3,
       44.87
-     ]
+     ],
+     "value": "Intermediate"
     }
    ],
-   "reports": []
+   "reports": [],
+   "options": [
+    "Stability",
+    "Compatibility",
+    "Intermediate",
+    "Performance",
+    "Extreme",
+    "Denuvo"
+   ]
   }
  ],
  "notes": [

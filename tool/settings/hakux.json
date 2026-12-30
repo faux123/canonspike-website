@@ -2,7 +2,8 @@
   "id": "hakux",
   "order": 80,
   "name": "hakuX",
-  "intro": "Games for the first Xbox.",
+  "mark": "H",
+  "intro": "Original Xbox games.",
   "tiers": [
     "mali-v9",
     "mali-v10"
@@ -10,14 +11,14 @@
   "tests": [],
   "settings": [
     {
-      "group": "",
+      "group": "driver",
       "name": "GPU driver",
-      "path": "",
+      "path": "Settings",
       "default": "",
       "main": true,
       "values": [
         {
-          "do": "Add a driver, then choose the PanVK ZIP file",
+          "do": "Add the driver ZIP file, then choose it",
           "tiers": [
             "mali-v9",
             "mali-v10"

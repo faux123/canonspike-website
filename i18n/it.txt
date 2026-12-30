@@ -123,118 +123,135 @@ Per Android e iPhone
 Driver di faux123 (Paul Reioux). I risultati sui dispositivi provengono da <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>, aggiornati al 2026-10-15.
 <a href="/">canonspike.com</a>
 Impostazioni del driver: cosa scegliere in ogni emulatore
-Quali impostazioni scegliere in GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, Eden, Peanuts Native, Swap2-Native, nella famiglia XenDroid e in hakuX quando usi il driver PanVK o Turnip. Per ognuna è indicato chi l'ha verificata.
+Quali impostazioni scegliere in GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, Eden, Peanuts Native, Swap2-Native, AzaharPlus, Dolphin, nella famiglia XenDroid e in hakuX quando usi il driver PanVK o Turnip. Con soluzioni per i problemi comuni e chi le ha testate.
 <a class="skip" href="#main">Vai al contenuto</a>
 Emulatori
 Problemi
 Il tuo driver, <span class="grad">impostato bene</span>
-Le poche impostazioni che contano quando usi il driver PanVK o Turnip in un emulatore. Ogni riga dice chi l'ha verificata.
+<small>Il tuo chip grafico</small><b class="c0">Non ancora scelto</b>
+<span class="pill c0">Scegli</span><span class="pill c1">Cambia</span>
+Giochi Windows
+Giochi PlayStation 2
+Giochi PlayStation 3
+Giochi Xbox 360
+Giochi per la Xbox originale
+Giochi per Switch
+Giochi per Switch 2
+Giochi GameCube e Wii
+Giochi per 3DS
 Quale chip grafico hai?
-<span>Tutti i chip</span>
 Non lo sai? Nella <a href="/drivers/">pagina dei driver</a> trovi molti dispositivi con il loro chip.
-Scegli il tuo emulatore
-Prima di iniziare
-<b>Aggiungi il driver.</b> Prendi il file ZIP dalla <a href="/drivers/">pagina dei driver</a> e sceglilo nel tuo emulatore. Non estrarlo.
-<b>Imposta solo quello che dice l'elenco del tuo emulatore.</b> Lascia tutto il resto com'è.
-<b>Prova il tuo gioco.</b> Se qualcosa non va, cambia una cosa alla volta, così sai che cosa ha aiutato.
-Impostazioni per ogni emulatore
-<span class="badge b-ok">Verificato da me</span>
-L'ho provato su un dispositivo che possiedo. Sono indicati il dispositivo e le versioni.
-<span class="badge b-part">Lo dicono i giocatori</span>
-Me l'ha detto un giocatore. Io non l'ho verificato.
-Dovrebbe aiutare, per come funziona l'app. Nessuno lo ha confermato.
-Giochi Windows. Usa la versione 1.4.3 o successiva.
-Importa il file ZIP di PanVK, poi sceglilo nelle impostazioni del gioco
-Verificato da me
-Non ancora testato
-Altri chip
+Scarica PanVK
+Ancora nessuna impostazione per questo chip.
+Scarica lo ZIP e non estrarlo
+Apri
+Importa il file ZIP, poi sceglilo nelle impostazioni del gioco
+Usa la versione 1.4.3 o successiva.
+Poi imposta questo
 Per i giochi DirectX da 8 a 11.
 Per i giochi DirectX 12.
 Altre impostazioni
 PanVK legge da solo queste texture compresse, quindi non c'è niente da convertire.
 Performance ed Extreme non hanno portato un miglioramento chiaro.
 <b>Se lo cambi:</b> Compatibility ha ridotto la velocità da circa 44 a 27 FPS in un gioco.
-Verificato sull'Anbernic RG557 (Mali-G615): programmi di prova con la versione preliminare di GameNative 1.4.3 e una build di prova di PanVK del 2026-12-26, e un gioco DirectX 11. Gli altri chip Mali non sono ancora stati testati.
+<span>Misurato in un gioco</span> ·
 Hai configurato un gioco con un GameNative più vecchio? Mantiene le sue vecchie versioni. Apri le sue impostazioni e scegli le due versioni qui sopra.
-Ancora nessuna impostazione per questo chip.
-Giochi Windows. Per la versione 11.
-2.7.1 o successiva
+<span>Non ancora testato su questo chip</span> <span class="lk">Dettagli</span>
+Non ancora testato
+Verificato sull'Anbernic RG557 (Mali-G615): programmi di prova con la versione preliminare di GameNative 1.4.3 e una build di prova di PanVK del 2026-12-26, e un gioco DirectX 11. Gli altri chip Mali non sono ancora stati testati.
+Testato su
+<span class="lk">Dettagli</span>
+Verificato da me
+Sceglilo nell'impostazione del driver dell'app
+Riavvia il gioco
+Per la versione 11.
 Winlator può scegliere la vecchia 1.10.3 perché guarda il driver originale del telefono, non PanVK.
-3.0 o successiva
+<b>2.7.1 o successiva</b>
 Solo per i giochi DirectX 12.
-Giochi Windows. Letto nella versione 3.5.0.
-Disattivato
+<b>3.0 o successiva</b>
 Questa modalità è fatta per il driver PanVK di un altro sviluppatore. Con il mio può causare sfarfallio o immagini spezzate.
+Disattivato
 Controllalo subito dopo aver disattivato la modalità, perché l'app potrebbe cambiarlo di nuovo. Bannerlator avverte che convertire le texture può bloccare il telefono.
-Giochi PlayStation 2.
+Impostazioni lette nella versione 3.5.0.
+Importa il file ZIP del driver, poi sceglilo
 Non lasciarlo su Auto. Auto può scegliere OpenGL, e allora PanVK non viene usato affatto.
-Attivo, come prova
-Solo per i telefoni MediaTek e il Mali-G57. Può velocizzare i giochi lenti. Se le texture diventano nere o spariscono, disattivalo di nuovo.
+L'app lo mostra quando Graphics API è su Vulkan.
 Auto ha scelto OpenGL sulla GameForce Ace (Mali-G610) con ARMSX2 2.9.1 il 2026-11-03.
-Giochi PlayStation 3.
+Qualcosa non va?
+Il gioco è troppo lento
+Solo per i telefoni MediaTek e il Mali-G57. Se le texture diventano nere o spariscono, disattivalo di nuovo.
+Attivo
+Installa il file ZIP del driver, poi sceglilo
 High mantiene corrette le parti molto scure dell'immagine. In un gioco ha dato al chip grafico fino a un quinto di lavoro in più, e il gioco è rimasto a 30 FPS.
 <b>Se lo cambi:</b> Con Low, quel gioco mostrava macchie blu e verdi nelle parti molto scure.
-3072 o 4096
-Solo se un gioco resta nero dopo l'avvio. Ha aiutato in God of War Collection su un dispositivo con grafica Adreno. Nessuno lo ha provato con PanVK.
-Se un gioco è troppo lento:
-A 0.5x il chip grafico ha avuto circa metà del lavoro in un gioco. L'immagine è meno nitida.
+Lavoro del chip grafico, meno è meglio
 Verificato con un solo gioco. Altri giochi possono comportarsi in modo diverso.
-Giochi Xbox 360.
-Attivo
+Lo schermo resta nero
+A 0.5x il chip grafico ha avuto circa metà del lavoro in un gioco. L'immagine è meno nitida.
+Ha aiutato in God of War Collection su un dispositivo con grafica Adreno. Nessuno l'ha provato con PanVK.
+<b>3072 o 4096</b>
 È attivo fin dall'inizio. Lascialo così, perché l'altro metodo dà più lavoro a un chip Mali.
-Solo in Xendroid Plus. PanVK non ha questa funzione.
+Tocca Import ZIP e scegli il file, poi controlla che ci sia scritto In use
+PanVK non ha questa funzione.
+Su un Mali-G77 il driver originale del telefono è stato più veloce nell'unico gioco che ho testato. Usa PanVK se un gioco ha problemi con quel driver.
+Force Vulkan 1.1 e la disattivazione di Dynamic rendering non hanno dato vantaggi in questo gioco.
 Un giocatore ha fatto funzionare Far Cry Classic con PanVK 1.1.8 su un Mali-G77, dove il driver originale del telefono andava in crash: <a href="https://github.com/phforner0/Xendroid-Plus/issues/143" rel="noopener">segnalazione del giocatore</a>. Problema noto: sullo stesso chip, con PanVK 1.1.9, a un giocatore mancano menu e testi: <a href="https://github.com/phforner0/Xendroid-Plus/issues/168" rel="noopener">segnalazione del giocatore</a>.
+Installa il driver dal file ZIP, poi sceglilo
 Aggiungi il driver e lascia il resto com'è. Non conosco impostazioni che aiutino PanVK qui.
-Giochi per la prima Xbox.
-Aggiungi un driver, poi scegli il file ZIP di PanVK
+Aggiungi il file ZIP del driver, poi sceglilo
 Ha effetto dal prossimo avvio di un gioco. Lascia il resto com'è.
-Giochi per Switch.
-Installa il file ZIP del driver, poi sceglilo
+Scarica Turnip
+Fast va bene per la maggior parte dei giochi.
+L'app salva gli shader già pronti, così i giochi scattano meno.
+<span>Alcuni giocatori lo usano, io non l'ho ancora testato</span> <span class="lk">Dettagli</span>
 Lo dicono i giocatori
 Due giocatori lo usano, su un Mali-G615 e su un Immortalis-G925. Entrambi hanno ancora problemi in alcuni giochi.
-Se mancano degli effetti:
-Secondo l'app, Fast va bene per la maggior parte dei giochi.
-<b>Se lo cambi:</b> Accurate ha ridotto di circa un quarto la velocità di un gioco.
-L'app salva gli shader già pronti, così i giochi scattano meno.
+Mancano degli effetti
+L'immagine ha errori
+Il gioco va a scatti
+Accurate ha ridotto di circa un quarto la velocità di un gioco.
 Il gioco disegna meno pixel, quindi l'immagine è meno nitida.
-Se un gioco ha problemi grafici:
 Secondo l'app, Balanced può sistemare alcuni giochi.
-Disattivato. Attivo se un gioco scatta molto
 Può ridurre gli scatti, ma l'app avverte di possibili errori nell'immagine.
-Giochi per Switch. Letto nella versione 0.2.3.
 Aggiungi il file ZIP del driver, tocca Install, poi sceglilo
-Con il driver originale del mio Pixel 7, l'app diceva che non viene disegnato nulla.
-Sotto 1x il chip grafico lavora molto meno e l'immagine è meno nitida.
-<b>Se lo cambi:</b> A 0.5x l'immagine di un gioco è diventata bianca e blu.
+Sotto 1x l'immagine è meno nitida.
 È attivo fin dall'inizio. Lascialo così: i giochi scatteranno meno al prossimo avvio.
+Con il driver originale del mio Pixel 7, l'app diceva che non viene disegnato nulla.
 Il driver è stato verificato sul Google Pixel 7 (Mali-G710) con Peanuts Native 0.1.8 il 2026-12-03, la risoluzione sulla Retroid Pocket 4 Pro (Mali-G77) con PanVK 2.1.0 beta 11 il 2026-12-21. Le versioni più recenti di PanVK non sono ancora state testate qui.
-Giochi per Switch 2. Letto nella versione 0.2.7 beta.
-Installa il file ZIP di PanVK, poi sceglilo
+Impostazioni lette nella versione 0.2.3.
+Il chip grafico ha molto meno lavoro e l'immagine è meno nitida. A 0.5x, l'immagine di un gioco è diventata bianca e blu.
 Con altri upscaler questo giocatore vedeva un'immagine sbagliata.
 A 720p a questo giocatore l'immagine restava nera.
-Attivo, se l'app si chiude da sola
-Richiede spazio libero e ci scrive molto.
-Softer, se l'app si chiude da sola
-Risparmia memoria. Le texture grandi sono un po' più morbide.
-L'altra scelta, se l'app si chiude mentre carica una scena
+Impostazioni lette nella versione 0.2.7 beta.
 Tutte e tre le segnalazioni vengono da un solo giocatore su Discord, con un solo gioco, su un POCO X7 Pro (Mali-G720) con Swap2-Native 0.2.7 e PanVK 2.1.0 beta 16. Le versioni più recenti di PanVK non sono ancora state testate qui.
-Giochi 3DS.
-Un driver installato funziona solo con Vulkan. AzaharPlus parte con OpenGLES, che usa sempre il driver proprio del dispositivo.
-Installa il file ZIP del driver, poi sceglilo. Chiudi l'avviso che il chip grafico non è un Adreno.
-AzaharPlus usa poi il driver per tutti i giochi.
-Se un gioco va a scatti quando appare qualcosa di nuovo:
-I nuovi shader vengono creati in background. Per un momento possono mancare degli oggetti.
-Se un gioco va a piena velocità e vuoi un'immagine più nitida:
+L'app si chiude da sola
+Richiede spazio libero e ci scrive molto.
+Risparmia memoria. Le texture grandi sono un po' più morbide.
+<b>Meno nitido</b>
+Provalo se succede quando si carica una scena.
+<b>L'altra scelta</b>
+Installa il driver, poi scegli il file ZIP
+Un driver che installi funziona solo con Vulkan. Dolphin parte con OpenGL, che usa sempre il driver originale del dispositivo.
+Dolphin mostra questa voce solo quando nessun gioco è in esecuzione. Il driver vale poi per tutti i giochi.
+Sul GameForce Ace ho verificato solo che il driver si installa e si può scegliere. Non ho ancora avviato un gioco.
+Voglio un'immagine più nitida
+Alcuni giochi rileggono la propria immagine dalla memoria. Può costare molta velocità.
+Dolphin controlla allora i cambiamenti in tutta l'immagine, non solo in alcune parti. Costa velocità.
+Dolphin disegna prima le cose nuove con uno shader generico e prepara quello veloce in background. Questo dà più lavoro al chip grafico.
 Ogni livello in più dà molto più lavoro al chip grafico.
-Calcola come la console reale in più casi. Costa velocità.
+Installa il file ZIP del driver, poi sceglilo. Chiudi l'avviso che il chip grafico non è un Adreno
+Un driver installato funziona solo con Vulkan. AzaharPlus parte con OpenGLES, che usa sempre il driver proprio del dispositivo.
+AzaharPlus usa poi il driver per tutti i giochi.
 Alcuni giochi disegnano una seconda immagine per l'effetto 3D, che il tuo schermo non mostra. In altri giochi questa impostazione fa sfarfallare l'immagine.
+Calcola come la console reale in più casi. Costa velocità.
+I nuovi shader vengono creati in background. Per un momento possono mancare degli oggetti.
 Se qualcosa non va
 Schermo nero
 Chiudi il gioco, riavvialo e aspetta un minuto. Ancora nero? Torna al driver originale del dispositivo e prova il gioco un'altra volta. Se resta nero anche lì, la causa non è il driver.
 Riquadri neri o texture mancanti
-Guarda qui sopra l'impostazione delle texture del tuo emulatore. PanVK non ha bisogno di texture convertite.
+Guarda le impostazioni del tuo emulatore qui sopra. PanVK non ha bisogno di texture convertite.
 Il gioco si chiude
 Scegli nell'emulatore il driver originale del dispositivo. PanVK non lo sostituisce mai, quindi puoi sempre tornare indietro.
 Un'impostazione ha aiutato sul tuo telefono? Dimmelo nel <a href="https://discord.gg/2gEkPPxzh3" rel="noopener">Discord di FauxApps</a>, con il tuo telefono, l'emulatore e la versione del driver.
-Impostazioni lette nelle app il 2026-12-28. Le app cambiano, quindi un nome può essere diverso nella tua versione.
+Impostazioni lette nelle app il 2026-12-29. Le app cambiano, quindi un nome può essere diverso nella tua versione.
 <a href="/drivers/">Tutti i driver di faux123 (Paul Reioux)</a>

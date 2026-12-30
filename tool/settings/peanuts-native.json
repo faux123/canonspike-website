@@ -2,7 +2,8 @@
  "id": "peanuts-native",
  "order": 100,
  "name": "Peanuts Native",
- "intro": "Switch games. Read in version 0.2.3.",
+ "mark": "P",
+ "intro": "Switch games.",
  "tiers": [
   "mali-v9",
   "mali-v10",
@@ -96,15 +97,18 @@
      ],
      "tests": [
       "peanuts-duo-1"
-     ]
+     ],
+     "why": "The graphics chip has much less work, and the picture is softer. At 0.5x, the picture of one game turned white and blue."
     }
    ],
-   "why": "Below 1x the graphics chip has much less work, and the picture is softer.",
-   "breaks": "At 0.5x, the picture of one game turned white and blue.",
+   "why": "Below 1x the picture gets softer.",
+   "breaks": "",
    "measured": [
     {
      "test": "peanuts-duo-1",
      "metric": "gpu_ms",
+     "from": "1x",
+     "to": "0.75x",
      "before": [
       13.0,
       13.2,
@@ -114,7 +118,8 @@
       7.7,
       8.3,
       7.7
-     ]
+     ],
+     "value": "0.75x"
     }
    ],
    "reports": []
@@ -151,6 +156,10 @@
     "mali-v9",
     "mali-v10"
    ]
+  },
+  {
+   "kind": "proof",
+   "html": "Settings read in version 0.2.3."
   }
  ]
 }

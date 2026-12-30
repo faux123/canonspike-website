@@ -2,6 +2,7 @@
  "id": "eden",
  "order": 90,
  "name": "Eden",
+ "mark": "E",
  "intro": "Switch games.",
  "tiers": [
   "mali-v9",
@@ -45,22 +46,21 @@
      ]
     }
    ],
-   "why": "Two players use it, on a Mali-G615 and on an Immortalis-G925. Both still have problems in some games.",
+   "why": "",
    "breaks": "",
    "measured": [],
    "reports": [
     {
      "tier": "mali-v10",
      "url": "",
-     "says": "",
-     "legacy": true
+     "says": "Two players use it, on a Mali-G615 and on an Immortalis-G925. Both still have problems in some games."
     }
    ]
   },
   {
    "group": "accuracy",
    "name": "GPU Mode",
-   "path": "Graphics, Advanced",
+   "path": "Settings, Graphics, Advanced",
    "default": "Fast",
    "main": true,
    "values": [
@@ -87,15 +87,18 @@
       "adreno-7",
       "adreno-8"
      ],
-     "tests": []
+     "tests": [],
+     "why": "Accurate cost about a quarter of the speed in one game."
     }
    ],
-   "why": "The app says that Fast is fine for most games.",
-   "breaks": "Accurate cost about a quarter of the speed in one game.",
+   "why": "Fast is fine for most games.",
+   "breaks": "",
    "measured": [
     {
      "test": "eden-rg556-1",
      "metric": "fps",
+     "from": "Fast",
+     "to": "Accurate",
      "value": "Accurate",
      "before": [
       8.88,
@@ -109,12 +112,16 @@
      ]
     }
    ],
-   "reports": []
+   "reports": [],
+   "options": [
+    "Fast",
+    "Accurate"
+   ]
   },
   {
    "group": "resolution",
    "name": "Resolution (Handheld/Docked)",
-   "path": "Graphics",
+   "path": "Settings, Graphics",
    "default": "1X (720p/1080p)",
    "main": false,
    "values": [
@@ -139,6 +146,8 @@
     {
      "test": "eden-rg556-1",
      "metric": "fps",
+     "from": "1X",
+     "to": "0.75X",
      "before": [
       8.88,
       8.93,
@@ -148,7 +157,8 @@
       9.74,
       9.51,
       9.43
-     ]
+     ],
+     "value": "0.75X (540p/810p)"
     }
    ],
    "reports": []
@@ -156,7 +166,7 @@
   {
    "group": "accuracy",
    "name": "GPU Fence Behavior",
-   "path": "Graphics, Advanced",
+   "path": "Settings, Graphics, Advanced",
    "default": "Default",
    "main": false,
    "values": [
@@ -176,13 +186,19 @@
    "why": "The app says that Balanced may fix some games.",
    "breaks": "",
    "measured": [],
-   "reports": []
+   "reports": [],
+   "options": [
+    "Default",
+    "Immediate",
+    "Balanced",
+    "Accurate"
+   ]
   },
   {
    "group": "",
    "name": "Disk shader cache",
-   "path": "",
-   "default": "",
+   "path": "Settings, Graphics, Advanced",
+   "default": "On",
    "main": true,
    "values": [
     {
@@ -205,12 +221,13 @@
   {
    "group": "",
    "name": "Use asynchronous shaders",
-   "path": "",
-   "default": "",
+   "path": "Settings, Graphics, Hacks",
+   "default": "Off",
    "main": false,
    "values": [
     {
-     "do": "Off. On if a game stutters a lot",
+     "do": "On",
+     "when": "If a game stutters a lot",
      "tiers": [
       "mali-v9",
       "mali-v10",

@@ -1,0 +1,126 @@
+{
+  "id": "xendroid-plus",
+  "order": 65,
+  "name": "Xendroid Plus",
+  "mark": "X+",
+  "intro": "Xbox 360 games.",
+  "tiers": [
+    "mali-v9",
+    "mali-v10"
+  ],
+  "tests": [
+    {
+      "id": "xdp-rp4-1",
+      "tier": "mali-v9",
+      "device": "Retroid Pocket 4 Pro",
+      "gpu": "Mali-G77",
+      "app": "0.6.0",
+      "driver": "PanVK 2.1.0 beta 17",
+      "driver_sha256": "79155f6b8500",
+      "date": "2026-12-29",
+      "what": "one action game, standing still in the first hallway"
+    },
+    {
+      "id": "xdp-rp4-2",
+      "tier": "mali-v9",
+      "device": "Retroid Pocket 4 Pro",
+      "gpu": "Mali-G77",
+      "app": "0.6.0",
+      "driver": "PanVK 2.1.0 beta 18 test build",
+      "driver_sha256": "b7624ca4fc31",
+      "date": "2026-12-29",
+      "what": "one action game, standing still in the first hallway"
+    }
+  ],
+  "settings": [
+    {
+      "group": "driver",
+      "name": "Drivers",
+      "path": "",
+      "default": "System driver",
+      "main": true,
+      "values": [
+        {
+          "do": "Tap Import ZIP and choose the file, then check that it says In use",
+          "tiers": [
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": [
+            "xdp-rp4-1",
+            "xdp-rp4-2"
+          ]
+        }
+      ],
+      "why": "",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
+    {
+      "group": "",
+      "name": "Avoid geometry shaders",
+      "path": "",
+      "default": "",
+      "main": true,
+      "values": [
+        {
+          "do": "On",
+          "tiers": [
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "It is on from the start. Leave it on, because the other way costs a Mali chip more work.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
+    {
+      "group": "",
+      "name": "Vulkan shader objects (EXT)",
+      "path": "",
+      "default": "",
+      "main": true,
+      "values": [
+        {
+          "do": "Off",
+          "tiers": [
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "PanVK does not have this feature.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    }
+  ],
+  "notes": [
+    {
+      "kind": "tip",
+      "tiers": [
+        "mali-v9"
+      ],
+      "html": "On a Mali-G77, the phone's own driver was faster in the one game I tested. Use PanVK if a game has problems with that driver."
+    },
+    {
+      "kind": "proof",
+      "tiers": [
+        "mali-v9"
+      ],
+      "html": "Force Vulkan 1.1 and turning Dynamic rendering off gave no gain in this game."
+    },
+    {
+      "kind": "proof",
+      "tiers": [
+        "mali-v9"
+      ],
+      "html": "A player got Far Cry Classic running with PanVK 1.1.8 on a Mali-G77, where the phone's own driver crashed: <a href=\"https://github.com/phforner0/Xendroid-Plus/issues/143\" rel=\"noopener\">player report</a>. Known problem: a player sees missing menus and text with PanVK 1.1.9 on the same chip: <a href=\"https://github.com/phforner0/Xendroid-Plus/issues/168\" rel=\"noopener\">player report</a>."
+    }
+  ]
+}

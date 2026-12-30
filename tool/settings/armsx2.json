@@ -2,6 +2,7 @@
   "id": "armsx2",
   "order": 40,
   "name": "ARMSX2",
+  "mark": "A2",
   "intro": "PlayStation 2 games.",
   "tiers": [
     "mali-v7",
@@ -20,10 +21,32 @@
   ],
   "settings": [
     {
+      "group": "driver",
+      "name": "GPU Driver",
+      "path": "Settings, Renderer",
+      "default": "",
+      "main": true,
+      "values": [
+        {
+          "do": "Import the driver ZIP file, then choose it",
+          "tiers": [
+            "mali-v7",
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "The app shows it when Graphics API is Vulkan.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
+    {
       "group": "",
       "name": "Graphics API",
-      "path": "",
-      "default": "",
+      "path": "Settings, Renderer",
+      "default": "Auto",
       "main": true,
       "values": [
         {
@@ -41,17 +64,24 @@
       "why": "Do not leave it on Auto. Auto can choose OpenGL, and then PanVK is not used at all.",
       "breaks": "",
       "measured": [],
-      "reports": []
+      "reports": [],
+      "options": [
+        "Auto",
+        "OpenGL",
+        "Vulkan",
+        "Software"
+      ]
     },
     {
       "group": "",
       "name": "Force Framebuffer Fetch (MediaTek Mali)",
-      "path": "",
-      "default": "",
-      "main": true,
+      "path": "Settings, Renderer",
+      "default": "Off",
+      "main": false,
       "values": [
         {
-          "do": "On, as a test",
+          "do": "On",
+          "when": "If a game is too slow",
           "tiers": [
             "mali-v7",
             "mali-v9",
@@ -60,7 +90,7 @@
           "tests": []
         }
       ],
-      "why": "Only for MediaTek phones and the Mali-G57. It can make slow games faster. If textures turn black or go missing, turn it off again.",
+      "why": "Only for MediaTek phones and the Mali-G57. If textures turn black or go missing, turn it off again.",
       "breaks": "",
       "measured": [],
       "reports": []

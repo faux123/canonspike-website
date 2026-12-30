@@ -2,6 +2,7 @@
  "id": "armsx3",
  "order": 50,
  "name": "ARMSX3",
+ "mark": "A3",
  "intro": "PlayStation 3 games.",
  "tiers": [
   "mali-v7",
@@ -22,6 +23,28 @@
   }
  ],
  "settings": [
+  {
+   "group": "driver",
+   "name": "Custom GPU Driver",
+   "path": "Settings",
+   "default": "System driver",
+   "main": true,
+   "values": [
+    {
+     "do": "Install the driver ZIP file, then choose it",
+     "tiers": [
+      "mali-v7",
+      "mali-v9",
+      "mali-v10"
+     ],
+     "tests": []
+    }
+   ],
+   "why": "",
+   "breaks": "",
+   "measured": [],
+   "reports": []
+  },
   {
    "group": "renderer",
    "name": "Shader Precision",
@@ -45,6 +68,8 @@
     {
      "test": "p7a",
      "metric": "gpu_mcycles_per_frame",
+     "from": "Low",
+     "to": "High",
      "before": [
       17.3,
       17.19,
@@ -54,7 +79,8 @@
       19.47,
       19.55,
       19.85
-     ]
+     ],
+     "value": "High"
     }
    ],
    "reports": []
@@ -62,9 +88,9 @@
   {
    "group": "",
    "name": "VRAM Allocation Limit",
-   "path": "",
+   "path": "App Settings, Renderer",
    "default": "",
-   "main": true,
+   "main": false,
    "values": [
     {
      "do": "3072 or 4096",
@@ -73,10 +99,11 @@
       "mali-v9",
       "mali-v10"
      ],
-     "tests": []
+     "tests": [],
+     "when": "If a game stays black"
     }
    ],
-   "why": "Only if a game stays black after it starts. It helped in God of War Collection on a device with Adreno graphics. Nobody has tried it with PanVK.",
+   "why": "It helped in God of War Collection on a device with Adreno graphics. Nobody has tried it with PanVK.",
    "breaks": "",
    "measured": [],
    "reports": []
@@ -105,6 +132,8 @@
     {
      "test": "p7a",
      "metric": "gpu_mcycles_per_frame",
+     "from": "Native",
+     "to": "0.5x",
      "before": [
       19.47,
       19.55,
@@ -114,7 +143,8 @@
       9.16,
       9.63,
       9.4
-     ]
+     ],
+     "value": "0.5x"
     }
    ],
    "reports": []

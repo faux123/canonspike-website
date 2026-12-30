@@ -62,6 +62,57 @@ class I18nSync(unittest.TestCase):
         html = html.replace('<p>This is a new paragraph inserted for testing sync.</p>\n', '')
         self.settings_html.write_text(html, encoding="utf-8")
 
+    def test_trim_half_tags_both_edges(self):
+        """Half tags at the start and end are cut off."""
+        sys.path.insert(0, str(self.root / "tool"))
+        import i18n
+
+        # Half tag at start: <span>Open (closing tag not in piece)
+        text1 = 'xx<span>Open'
+        result1 = i18n.trim(text1, 2, 13)
+        piece1 = text1[result1[0]:result1[1]]
+        self.assertEqual(piece1, 'Open')
+
+        # Half tag at end: Close</span> (opening tag not in piece)
+        text2 = 'Close</span>xx'
+        result2 = i18n.trim(text2, 0, 12)
+        piece2 = text2[result2[0]:result2[1]]
+        self.assertEqual(piece2, 'Close')
+
+    def test_trim_bare_wrapper_vs_class(self):
+        """A bare <span> wrapper is cut, but <span class="x"> stays."""
+        sys.path.insert(0, str(self.root / "tool"))
+        import i18n
+
+        # Bare span wrapping everything - should be cut
+        text1 = 'xx<span>text</span>'
+        result1 = i18n.trim(text1, 2, 19)
+        piece1 = text1[result1[0]:result1[1]]
+        self.assertEqual(piece1, 'text')
+
+        # Span with class - should stay
+        text2 = 'xx<span class="x">text</span>yy'
+        result2 = i18n.trim(text2, 2, 29)
+        piece2 = text2[result2[0]:result2[1]]
+        self.assertEqual(piece2, '<span class="x">text</span>')
+
+    def test_trim_preserves_inline_tags(self):
+        """'<b>x</b> y' and '<a href="/">x</a>' stay as they are."""
+        sys.path.insert(0, str(self.root / "tool"))
+        import i18n
+
+        # <b>x</b> y - should stay
+        text1 = 'xx<b>x</b> y'
+        result1 = i18n.trim(text1, 2, 12)
+        piece1 = text1[result1[0]:result1[1]]
+        self.assertEqual(piece1, '<b>x</b> y')
+
+        # <a href="/">x</a> - should stay
+        text2 = 'xx<a href="/">x</a>'
+        result2 = i18n.trim(text2, 2, 19)
+        piece2 = text2[result2[0]:result2[1]]
+        self.assertEqual(piece2, '<a href="/">x</a>')
+
     def test_sync_keeps_old_translations_in_right_place(self):
         """Insert a paragraph, run sync, verify old translations are kept."""
         self.insert_paragraph_in_middle()

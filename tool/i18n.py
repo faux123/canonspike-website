@@ -111,6 +111,38 @@ def has_words(html: str) -> bool:
     return bool(re.search(r"[^\W\d_]{2,}", re.sub(r"<[^>]*>", " ", html)))
 
 
+TAG = re.compile(r"<(/?)([a-z0-9]+)[^>]*>")
+BARE = {"<span>", "<small>", "<em>"}
+
+
+def trim(text: str, a: int, b: int) -> tuple[int, int]:
+    """Cut tags at the edges whose partner is outside the piece, and a bare wrapper: a translation never has to carry them."""
+    while True:
+        piece = text[a:b]
+        tags = [m for m in TAG.finditer(piece) if m[2] not in VOID]
+        partner: dict[int, re.Match] = {}
+        stack: list[re.Match] = []
+        for m in tags:
+            if not m[1]:
+                stack.append(m)
+            elif stack and stack[-1][2] == m[2]:
+                opened = stack.pop()
+                partner[opened.start()], partner[m.start()] = m, opened
+        first = tags[0] if tags and tags[0].start() == 0 else None
+        last = tags[-1] if tags and tags[-1].end() == len(piece) else None
+        if first and 0 not in partner:
+            a += first.end()
+        elif last and last.start() not in partner:
+            b = a + last.start()
+        elif first and last and partner[0] is last and first[0] in BARE:
+            a, b = a + first.end(), a + last.start()
+        else:
+            return a, b
+        raw = text[a:b]
+        a += len(raw) - len(raw.lstrip())
+        b = a + len(raw.strip())
+
+
 def segments(text: str) -> list[tuple[int, int]]:
     """Source spans of every translatable piece, in page order."""
     toks = Tokens(text).out
@@ -134,8 +166,11 @@ def segments(text: str) -> list[tuple[int, int]]:
                 for m in links:
                     if has_words(m.group(1)):
                         spans.append((a + m.start(1), a + m.end(1)))
-            elif has_words(piece):
-                spans.append((a, b))
+            else:
+                a, b = trim(text, a, b)
+                piece = text[a:b]
+                if has_words(piece):
+                    spans.append((a, b))
         run = []
 
     for i, (kind, tag, _pos, attrs) in enumerate(toks):

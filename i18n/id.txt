@@ -123,118 +123,135 @@ Untuk Android dan iPhone
 Driver oleh faux123 (Paul Reioux). Hasil perangkat berasal dari <a href="https://fauxvkdb.canonspike.com/">FauxVkDB</a>, per 2026-10-15.
 <a href="/">canonspike.com</a>
 Pengaturan driver: apa yang dipilih di setiap emulator
-Pengaturan yang perlu dipilih di GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, Eden, Peanuts Native, Swap2-Native, keluarga XenDroid, dan hakuX saat memakai driver PanVK atau Turnip. Di setiap pengaturan tertulis siapa yang sudah memeriksanya.
+Pengaturan yang perlu dipilih di GameNative, Winlator, Bannerlator, ARMSX2, ARMSX3, Eden, Peanuts Native, Swap2-Native, AzaharPlus, Dolphin, keluarga XenDroid, dan hakuX saat memakai driver PanVK atau Turnip. Dengan solusi untuk masalah umum dan siapa yang mengujinya.
 <a class="skip" href="#main">Langsung ke konten</a>
 Emulator
 Masalah
 Driver Anda, <span class="grad">diatur dengan benar</span>
-Beberapa pengaturan yang penting saat Anda memakai driver PanVK atau Turnip di emulator. Setiap baris menyebutkan siapa yang sudah memeriksanya.
+<small>Chip grafis Anda</small><b class="c0">Belum dipilih</b>
+<span class="pill c0">Pilih</span><span class="pill c1">Ganti</span>
+Game Windows
+Game PlayStation 2
+Game PlayStation 3
+Game Xbox 360
+Game Xbox pertama
+Game Switch
+Game Switch 2
+Game GameCube dan Wii
+Game 3DS
 Chip grafis apa yang Anda pakai?
-<span>Semua chip</span>
 Tidak yakin? <a href="/drivers/">Halaman driver</a> memuat banyak perangkat beserta chipnya.
-Pilih emulator Anda
-Sebelum mulai
-<b>Tambahkan driver.</b> Ambil file ZIP dari <a href="/drivers/">halaman driver</a> lalu pilih file itu di emulator Anda. Jangan diekstrak.
-<b>Atur hanya yang ada di daftar emulator Anda.</b> Biarkan yang lain apa adanya.
-<b>Coba game Anda.</b> Jika ada yang terlihat salah, ubah satu hal setiap kali, supaya Anda tahu apa yang membantu.
-Pengaturan untuk setiap emulator
-<span class="badge b-ok">Sudah saya periksa</span>
-Saya menjalankannya di perangkat milik saya. Perangkat dan versinya disebutkan.
-<span class="badge b-part">Laporan pemain</span>
-Seorang pemain memberi tahu saya. Saya sendiri belum memeriksanya.
-Seharusnya membantu, melihat cara kerja aplikasinya. Belum ada yang memastikannya.
-Game Windows. Gunakan versi 1.4.3 atau yang lebih baru.
-Impor file ZIP PanVK, lalu pilih di pengaturan game
-Sudah saya periksa
-Belum diuji
-Chip lain
+Unduh PanVK
+Belum ada pengaturan untuk chip ini.
+Unduh file ZIP, jangan diekstrak
+Buka
+Impor file ZIP, lalu pilih file itu di pengaturan game
+Gunakan versi 1.4.3 atau yang lebih baru.
+Lalu atur ini
 Untuk game DirectX 8 sampai 11.
 Untuk game DirectX 12.
 Pengaturan lainnya
 PanVK membaca sendiri tekstur terkompresi ini, jadi tidak ada yang perlu dikonversi.
 Performance dan Extreme tidak memberi peningkatan yang jelas.
 <b>Jika Anda mengubahnya:</b> Compatibility menurunkan kecepatan dari sekitar 44 menjadi 27 FPS di satu game.
-Diperiksa di Anbernic RG557 (Mali-G615): program uji dengan prarilis GameNative 1.4.3 dan build uji PanVK dari 2026-12-26, serta satu game DirectX 11. Chip Mali lain belum diuji.
+<span>Diukur di satu game</span> ·
 Pernah menyiapkan game dengan GameNative yang lebih lama? Game itu tetap memakai versi lamanya. Buka pengaturannya dan pilih kedua versi di atas.
-Belum ada pengaturan untuk chip ini.
-Game Windows. Untuk versi 11.
-2.7.1 atau yang lebih baru
+<span>Belum diuji di chip ini</span> <span class="lk">Detail</span>
+Belum diuji
+Diperiksa di Anbernic RG557 (Mali-G615): program uji dengan prarilis GameNative 1.4.3 dan build uji PanVK dari 2026-12-26, serta satu game DirectX 11. Chip Mali lain belum diuji.
+Diuji di
+<span class="lk">Detail</span>
+Sudah saya periksa
+Pilih di pengaturan driver aplikasi
+Jalankan game Anda lagi
+Untuk versi 11.
 Winlator bisa memilih versi lama 1.10.3 karena yang dilihatnya adalah driver bawaan ponsel, bukan PanVK.
-3.0 atau yang lebih baru
+<b>2.7.1 atau yang lebih baru</b>
 Hanya untuk game DirectX 12.
-Game Windows. Dibaca di versi 3.5.0.
-Mati
+<b>3.0 atau yang lebih baru</b>
 Mode ini dibuat untuk driver PanVK dari pengembang lain. Dengan driver saya, mode ini bisa menyebabkan kedipan atau gambar terpotong.
+Mati
 Periksa ini segera setelah mode dimatikan, karena aplikasi mungkin mengubahnya kembali. Bannerlator memperingatkan bahwa mengonversi tekstur bisa membuat ponsel macet.
-Game PlayStation 2.
+Pengaturan dibaca di versi 3.5.0.
+Impor file ZIP driver, lalu pilih driver itu
 Jangan biarkan di Auto. Auto bisa memilih OpenGL, dan PanVK jadi tidak dipakai sama sekali.
-Nyala, sebagai percobaan
-Hanya untuk ponsel MediaTek dan Mali-G57. Ini bisa mempercepat game yang lambat. Jika tekstur menjadi hitam atau hilang, matikan lagi.
+Aplikasi menampilkannya jika Graphics API diatur ke Vulkan.
 Auto memilih OpenGL di GameForce Ace (Mali-G610) dengan ARMSX2 2.9.1 pada 2026-11-03.
-Game PlayStation 3.
+Ada yang tidak beres?
+Game terlalu lambat
+Hanya untuk ponsel MediaTek dan Mali-G57. Jika tekstur menjadi hitam atau hilang, matikan lagi.
+Nyala
+Pasang file ZIP driver, lalu pilih driver itu
 High menjaga bagian gambar yang sangat gelap tetap benar. Di satu game, kerja chip grafis naik hingga seperlima, dan game tetap berjalan 30 FPS.
 <b>Jika Anda mengubahnya:</b> Dengan Low, game itu menampilkan bercak biru dan hijau di bagian yang sangat gelap.
-3072 atau 4096
-Hanya jika game tetap hitam setelah dibuka. Ini membantu di God of War Collection pada perangkat dengan grafis Adreno. Belum ada yang mencobanya dengan PanVK.
-Jika game terlalu lambat:
-Pada 0.5x, kerja chip grafis di satu game menjadi sekitar setengahnya. Gambar sedikit kurang tajam.
+Kerja chip grafis, makin sedikit makin baik
 Diperiksa dengan satu game. Game lain bisa berperilaku berbeda.
-Game Xbox 360.
-Nyala
+Layar tetap hitam
+Pada 0.5x, kerja chip grafis di satu game menjadi sekitar setengahnya. Gambar sedikit kurang tajam.
+Ini membantu di God of War Collection pada perangkat dengan grafis Adreno. Belum ada yang mencobanya dengan PanVK.
+<b>3072 atau 4096</b>
 Sejak awal sudah nyala. Biarkan begitu, karena cara lainnya memberi chip Mali lebih banyak kerja.
-Hanya di Xendroid Plus. PanVK tidak punya fitur ini.
+Ketuk Import ZIP dan pilih filenya, lalu pastikan tertulis In use
+PanVK tidak memiliki fitur ini.
+Di Mali-G77, driver bawaan ponsel lebih cepat di satu-satunya game yang saya uji. Gunakan PanVK jika sebuah game bermasalah dengan driver itu.
+Force Vulkan 1.1 dan mematikan Dynamic rendering tidak memberi peningkatan di game ini.
 Seorang pemain berhasil menjalankan Far Cry Classic dengan PanVK 1.1.8 di Mali-G77, sedangkan driver bawaan ponselnya crash: <a href="https://github.com/phforner0/Xendroid-Plus/issues/143" rel="noopener">laporan pemain</a>. Masalah yang diketahui: di chip yang sama, seorang pemain kehilangan menu dan teks dengan PanVK 1.1.9: <a href="https://github.com/phforner0/Xendroid-Plus/issues/168" rel="noopener">laporan pemain</a>.
+Pasang driver dari file ZIP, lalu pilih driver itu
 Tambahkan driver dan biarkan yang lain apa adanya. Saya tidak tahu ada pengaturan yang membantu PanVK di sini.
-Game untuk Xbox pertama.
-Tambahkan driver, lalu pilih file ZIP PanVK
+Tambahkan file ZIP driver, lalu pilih driver itu
 Berlaku saat Anda memulai game berikutnya. Biarkan yang lain apa adanya.
-Game Switch.
-Pasang file ZIP driver, lalu pilih driver itu
+Unduh Turnip
+Fast cukup untuk sebagian besar game.
+Aplikasi menyimpan shader yang sudah jadi, sehingga game lebih jarang tersendat.
+<span>Dipakai pemain, belum saya uji</span> <span class="lk">Detail</span>
 Laporan pemain
 Dua pemain memakainya, di Mali-G615 dan di Immortalis-G925. Keduanya masih punya masalah di beberapa game.
-Jika ada efek yang hilang:
-Menurut aplikasinya, Fast cukup untuk sebagian besar game.
-<b>Jika Anda mengubahnya:</b> Accurate mengurangi kecepatan satu game sekitar seperempat.
-Aplikasi menyimpan shader yang sudah jadi, sehingga game lebih jarang tersendat.
+Ada efek yang hilang
+Gambarnya bermasalah
+Game tersendat
+Accurate mengurangi kecepatan satu game sekitar seperempat.
 Game menggambar lebih sedikit piksel, jadi gambarnya kurang tajam.
-Jika game punya masalah grafis:
 Menurut aplikasinya, Balanced bisa memperbaiki beberapa game.
-Mati. Nyala jika game sering tersendat
 Ini bisa mengurangi sendatan, tetapi aplikasinya memperingatkan soal kesalahan gambar.
-Game Switch. Dibaca di versi 0.2.3.
 Tambahkan file ZIP driver, ketuk Install, lalu pilih driver itu
-Dengan driver bawaan Pixel 7 saya, aplikasi memberi tahu bahwa tidak ada yang digambar.
-Di bawah 1x, beban chip grafis jauh lebih ringan dan gambarnya kurang tajam.
-<b>Jika Anda mengubahnya:</b> Pada 0.5x, gambar satu game menjadi putih dan biru.
+Di bawah 1x, gambar kurang tajam.
 Sejak awal sudah nyala. Biarkan begitu, supaya game lebih jarang tersendat saat dibuka lagi.
+Dengan driver bawaan Pixel 7 saya, aplikasi memberi tahu bahwa tidak ada yang digambar.
 Driver diperiksa di Google Pixel 7 (Mali-G710) dengan Peanuts Native 0.1.8 pada 2026-12-03, resolusi di Retroid Pocket 4 Pro (Mali-G77) dengan PanVK 2.1.0 beta 11 pada 2026-12-21. Versi PanVK yang lebih baru belum diuji di sini.
-Game Switch 2. Dibaca di versi 0.2.7 beta.
-Pasang file ZIP PanVK, lalu pilih file itu
+Pengaturan dibaca di versi 0.2.3.
+Kerja chip grafis jauh lebih sedikit, dan gambar kurang tajam. Pada 0.5x, gambar satu game berubah menjadi putih dan biru.
 Dengan upscaler lain, gambarnya salah bagi pemain ini.
 Pada 720p, gambarnya tetap hitam bagi pemain ini.
-Nyala, jika aplikasi tertutup sendiri
-Ini memerlukan ruang penyimpanan kosong dan banyak menulis ke sana.
-Softer, jika aplikasi tertutup sendiri
-Ini menghemat memori. Tekstur besar terlihat sedikit lebih lembut.
-Pilihan yang lain, jika aplikasi tertutup saat memuat adegan
+Pengaturan dibaca di versi 0.2.7 beta.
 Ketiga laporan berasal dari satu pemain di Discord, dengan satu game, di POCO X7 Pro (Mali-G720) dengan Swap2-Native 0.2.7 dan PanVK 2.1.0 beta 16. Versi PanVK yang lebih baru belum diuji di sini.
-Game 3DS.
-Driver yang dipasang hanya bekerja dengan Vulkan. AzaharPlus dimulai dengan OpenGLES, yang selalu memakai driver bawaan perangkat.
-Pasang file ZIP driver, lalu pilih driver itu. Tutup pesan bahwa chip grafis bukan Adreno.
-AzaharPlus lalu memakai driver itu untuk semua game.
-Jika game tersendat saat sesuatu yang baru muncul:
-Shader baru dibuat di latar belakang. Objek bisa hilang sesaat.
-Jika game berjalan dengan kecepatan penuh dan kamu ingin gambar lebih tajam:
+Aplikasi tertutup sendiri
+Ini memerlukan ruang penyimpanan kosong dan banyak menulis ke sana.
+Ini menghemat memori. Tekstur besar terlihat sedikit lebih lembut.
+<b>Kurang tajam</b>
+Coba ini jika itu terjadi saat sebuah adegan dimuat.
+<b>Pilihan yang lain</b>
+Pasang driver, lalu pilih file ZIP
+Driver yang Anda pasang hanya berfungsi dengan Vulkan. Dolphin awalnya memakai OpenGL, yang selalu menggunakan driver bawaan perangkat.
+Dolphin menampilkan entri ini hanya saat tidak ada game yang berjalan. Setelah itu, driver berlaku untuk semua game.
+Di GameForce Ace, saya hanya memeriksa bahwa driver bisa dipasang dan dipilih. Saya belum menjalankan game dengannya.
+Saya ingin gambar lebih tajam
+Beberapa game membaca kembali gambarnya sendiri dari memori. Ini bisa sangat mengurangi kecepatan.
+Dolphin lalu memeriksa perubahan di seluruh gambar, bukan hanya sebagian. Ini mengurangi kecepatan.
+Dolphin lebih dulu menggambar hal baru dengan shader umum dan menyiapkan shader cepat di latar belakang. Ini menambah kerja chip grafis.
 Setiap tingkat lebih tinggi memberi chip grafis jauh lebih banyak kerja.
-Perhitungannya sama seperti konsol asli di lebih banyak kasus. Kecepatannya berkurang.
+Pasang file ZIP driver, lalu pilih driver itu. Tutup pemberitahuan bahwa chip grafisnya bukan Adreno
+Driver yang dipasang hanya bekerja dengan Vulkan. AzaharPlus dimulai dengan OpenGLES, yang selalu memakai driver bawaan perangkat.
+AzaharPlus lalu memakai driver itu untuk semua game.
 Beberapa game menggambar gambar kedua untuk efek 3D yang tidak ditampilkan layarmu. Di game lain, setelan ini membuat gambar berkedip.
+Perhitungannya sama seperti konsol asli di lebih banyak kasus. Kecepatannya berkurang.
+Shader baru dibuat di latar belakang. Objek bisa hilang sesaat.
 Jika ada yang terlihat salah
 Layar hitam
 Tutup game, buka lagi, dan tunggu satu menit. Masih hitam? Kembali ke driver bawaan perangkat dan coba game itu sekali lagi. Jika di sana juga hitam, penyebabnya bukan driver.
 Kotak hitam atau tekstur hilang
-Lihat pengaturan tekstur emulator Anda di atas. PanVK tidak memerlukan tekstur yang dikonversi.
+Lihat pengaturan emulator Anda di atas. PanVK tidak memerlukan tekstur yang dikonversi.
 Game tertutup sendiri
 Pilih driver bawaan perangkat di emulator. PanVK tidak pernah menggantikannya, jadi Anda selalu bisa kembali.
 Ada pengaturan yang membantu di ponsel Anda? Beri tahu saya di <a href="https://discord.gg/2gEkPPxzh3" rel="noopener">Discord FauxApps</a>, dengan menyebutkan ponsel, emulator, dan versi drivernya.
-Pengaturan dibaca di aplikasi pada 2026-12-28. Aplikasi berubah, jadi namanya bisa berbeda di versi Anda.
+Pengaturan dibaca di aplikasi pada 2026-12-29. Aplikasi bisa berubah, jadi sebuah nama bisa berbeda di versi Anda.
 <a href="/drivers/">Semua driver oleh faux123 (Paul Reioux)</a>

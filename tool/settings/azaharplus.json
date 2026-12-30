@@ -2,6 +2,7 @@
  "id": "azaharplus",
  "order": 130,
  "name": "AzaharPlus",
+ "mark": "Az",
  "intro": "3DS games.",
  "tiers": [
   "mali-v7",
