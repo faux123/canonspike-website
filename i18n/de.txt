@@ -263,6 +263,7 @@ Probiere es, wenn das beim Laden einer Szene passiert.
 <b>Die andere Auswahl</b>
 Installiere den Treiber und wähle dann die ZIP-Datei
 Ein Treiber, den du installierst, funktioniert nur mit Vulkan. Dolphin startet mit OpenGL, und das nutzt immer den eigenen Treiber des Geräts.
+Dolphin lehnt die ZIP-Dateien von PanVK 2.1.0 beta 1 bis beta 17 ab. Nimm PanVK 2.0.0 oder eine neuere Beta als die 17.
 Dolphin zeigt diesen Eintrag nur, wenn kein Spiel läuft. Der Treiber gilt dann für jedes Spiel.
 Auf dem GameForce Ace habe ich nur geprüft, dass sich der Treiber installieren und auswählen lässt. Ein Spiel habe ich damit nicht gestartet.
 Manche Spiele lesen ihr eigenes Bild aus dem Speicher zurück. Das kann viel Tempo kosten.

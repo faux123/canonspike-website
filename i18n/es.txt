@@ -263,6 +263,7 @@ Pruébalo si ocurre cuando se carga una escena.
 <b>La otra opción</b>
 Instala el driver y luego elige el archivo ZIP
 Un driver que instalas solo funciona con Vulkan. Dolphin empieza con OpenGL, que siempre usa el driver propio del dispositivo.
+Dolphin rechaza los archivos ZIP de PanVK 2.1.0 beta 1 a beta 17. Usa PanVK 2.0.0 o una beta posterior a la 17.
 Dolphin muestra esta opción solo cuando no hay ningún juego en marcha. Después, el driver vale para todos los juegos.
 En el GameForce Ace solo comprobé que el driver se instala y se puede elegir. No he iniciado ningún juego con él.
 Algunos juegos vuelven a leer su propia imagen de la memoria. Puede costar mucha velocidad.

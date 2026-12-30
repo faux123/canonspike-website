@@ -263,6 +263,7 @@ Essayez-le si cela arrive au chargement d'une scène.
 <b>L'autre choix</b>
 Installez le pilote, puis choisissez le fichier ZIP
 Un pilote que vous installez ne fonctionne qu'avec Vulkan. Dolphin démarre avec OpenGL, qui utilise toujours le pilote d'origine de l'appareil.
+Dolphin refuse les fichiers ZIP de PanVK 2.1.0 beta 1 à beta 17. Utilisez PanVK 2.0.0 ou une bêta plus récente que la 17.
 Dolphin n'affiche cette entrée que si aucun jeu n'est lancé. Le pilote vaut ensuite pour tous les jeux.
 Sur la GameForce Ace, j'ai seulement vérifié que le pilote s'installe et peut être choisi. Je n'ai pas lancé de jeu avec.
 Certains jeux relisent leur propre image depuis la mémoire. Cela peut coûter beaucoup de vitesse.

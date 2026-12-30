@@ -167,6 +167,15 @@
  ],
  "notes": [
   {
+   "kind": "tip",
+   "tiers": [
+    "mali-v7",
+    "mali-v9",
+    "mali-v10"
+   ],
+   "html": "Dolphin refuses the ZIP files of PanVK 2.1.0 beta 1 to beta 17. Use PanVK 2.0.0 or a beta newer than 17."
+  },
+  {
    "kind": "proof",
    "tiers": [
     "mali-v10"

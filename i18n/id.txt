@@ -263,6 +263,7 @@ Coba ini jika itu terjadi saat sebuah adegan dimuat.
 <b>Pilihan yang lain</b>
 Pasang driver, lalu pilih file ZIP
 Driver yang Anda pasang hanya berfungsi dengan Vulkan. Dolphin awalnya memakai OpenGL, yang selalu menggunakan driver bawaan perangkat.
+Dolphin menolak file ZIP PanVK 2.1.0 beta 1 sampai beta 17. Gunakan PanVK 2.0.0 atau beta yang lebih baru dari 17.
 Dolphin menampilkan entri ini hanya saat tidak ada game yang berjalan. Setelah itu, driver berlaku untuk semua game.
 Di GameForce Ace, saya hanya memeriksa bahwa driver bisa dipasang dan dipilih. Saya belum menjalankan game dengannya.
 Beberapa game membaca kembali gambarnya sendiri dari memori. Ini bisa sangat mengurangi kecepatan.
