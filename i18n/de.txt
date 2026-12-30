@@ -163,7 +163,10 @@ Getestet auf
 <span class="lk">Einzelheiten</span>
 Von mir geprüft
 Stimmt etwas nicht?
+Das Spiel ist zu langsam
 Die App schließt sich von selbst
+Probier sie bei einem Spiel mit DirectX 11. In Giana Sisters: Twisted Dreams brauchte diese ältere Version weniger Prozessorzeit pro Bild als 3.2.1.
+Wenn das Spiel nicht startet oder das Bild falsch ist, geh zu der Version zurück, die du vorher hattest.
 Es ist strenger, aber viel langsamer.
 Compatibility senkte das Tempo in einem Spiel von etwa 44 auf 27 FPS.
 Stell den Vulkan-Treiber auf Vortek. Tippe neben der Liste auf Installieren, wähle die ZIP-Datei und dann den Treiber
@@ -185,7 +188,6 @@ PanVK wird nur mit Vulkan genutzt. Eine neue Installation von ARMSX2 3.1 startet
 Die App zeigt es, wenn Graphics API auf Auto oder Vulkan steht. Starte das Spiel danach neu.
 Einstellungen gelesen in Version 3.1.
 Effekte fehlen
-Das Spiel ist zu langsam
 Ich will ein schärferes Bild
 Höhere Werte können Effekte reparieren und kosten Tempo.
 Es ändert nur etwas auf Handys mit MediaTek-Chip und auf dem Mali-G57. Starte das Spiel danach neu.

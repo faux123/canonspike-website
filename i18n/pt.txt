@@ -163,7 +163,10 @@ Testado em
 <span class="lk">Detalhes</span>
 Verificado por mim
 Algo não está certo?
+O jogo está lento demais
 O app fecha sozinho
+Experimente em um jogo de DirectX 11. Em Giana Sisters: Twisted Dreams, esta versão mais antiga precisou de menos tempo de processador por quadro do que a 3.2.1.
+Se o jogo não abrir ou a imagem ficar errada, volte para a versão que você tinha.
 É mais rigoroso, mas muito mais lento.
 Compatibility reduziu a velocidade de cerca de 44 para 27 FPS em um jogo.
 Defina Vortek como driver Vulkan. Toque no botão de instalar ao lado da lista, escolha o arquivo ZIP e depois o driver
@@ -185,7 +188,6 @@ O PanVK só é usado com Vulkan. Uma instalação nova do ARMSX2 3.1 começa com
 O app mostra isso quando Graphics API está em Auto ou Vulkan. Depois reinicie o jogo.
 Configurações lidas na versão 3.1.
 Faltam efeitos
-O jogo está lento demais
 Quero uma imagem mais nítida
 Valores mais altos podem corrigir efeitos e custam velocidade.
 Só muda algo em celulares com chip MediaTek e no Mali-G57. Depois reinicie o jogo.

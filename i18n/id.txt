@@ -163,7 +163,10 @@ Diuji di
 <span class="lk">Detail</span>
 Sudah saya periksa
 Ada yang tidak beres?
+Game terlalu lambat
 Aplikasi tertutup sendiri
+Coba di game DirectX 11. Di Giana Sisters: Twisted Dreams, versi lama ini butuh waktu prosesor lebih sedikit per frame daripada 3.2.1.
+Jika game tidak mau mulai atau gambarnya salah, kembali ke versi yang Anda pakai sebelumnya.
 Lebih ketat, tetapi jauh lebih lambat.
 Compatibility menurunkan kecepatan dari sekitar 44 menjadi 27 FPS di satu game.
 Atur driver Vulkan ke Vortek. Ketuk tombol pasang di samping daftar, pilih file ZIP, lalu pilih driver
@@ -185,7 +188,6 @@ PanVK hanya dipakai dengan Vulkan. Pemasangan baru ARMSX2 3.1 dimulai dengan Vul
 Aplikasi menampilkannya saat Graphics API diatur ke Auto atau Vulkan. Setelah itu mulai ulang game.
 Pengaturan dibaca di versi 3.1.
 Ada efek yang hilang
-Game terlalu lambat
 Saya ingin gambar lebih tajam
 Nilai yang lebih tinggi bisa memperbaiki efek, tetapi mengurangi kecepatan.
 Ini hanya berpengaruh di ponsel dengan chip MediaTek dan di Mali-G57. Setelah itu mulai ulang game.

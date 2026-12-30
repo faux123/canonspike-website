@@ -98,11 +98,46 @@
             "t1",
             "t2"
           ]
+        },
+        {
+          "value": "1.10.3",
+          "when": "If a game is too slow",
+          "tiers": [
+            "mali-v7",
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": [
+            "t2"
+          ],
+          "why": "Try it in a DirectX 11 game. In Giana Sisters: Twisted Dreams, this older version needed less processor time for each frame than 3.2.1."
         }
       ],
       "why": "For DirectX 8 to 11 games.",
-      "breaks": "",
-      "measured": [],
+      "breaks": "If the game doesn't start or the picture is wrong, go back to the version you had.",
+      "measured": [
+        {
+          "test": "t2",
+          "metric": "fps",
+          "from": "3.2.1",
+          "to": "1.10.3",
+          "note": "before = 3.2.1, after = 1.10.3, FEXCore Intermediate, one median per start, six and three starts",
+          "before": [
+            43.97,
+            44.3,
+            44.87,
+            45.42,
+            45.47,
+            45.67
+          ],
+          "after": [
+            52.97,
+            53.19,
+            59.62
+          ],
+          "value": "1.10.3"
+        }
+      ],
       "reports": []
     },
     {

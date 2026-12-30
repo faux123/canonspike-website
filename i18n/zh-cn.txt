@@ -163,7 +163,10 @@ Performance 和 Extreme 没有带来明显提升。
 <span class="lk">详情</span>
 我已验证
 哪里不对劲？
+游戏太慢
 应用自动关闭
+在 DirectX 11 游戏中试试。在 Giana Sisters: Twisted Dreams 中，这个旧版本每帧所需的处理器时间比 3.2.1 少。
+如果游戏无法启动或画面不正常，请换回原来的版本。
 它更严格，但慢得多。
 在一款游戏中，Compatibility 让速度从约 44 FPS 降到 27 FPS。
 将 Vulkan 驱动设为 Vortek。点按列表旁的安装按钮，选择 ZIP 文件，然后选择驱动
@@ -185,7 +188,6 @@ PanVK 只在 Vulkan 下使用。全新安装的 ARMSX2 3.1 默认使用 Vulkan�
 当 Graphics API 为 Auto 或 Vulkan 时，应用会显示它。之后请重新启动游戏。
 设置取自 3.1 版本。
 缺少特效
-游戏太慢
 我想要更清晰的画面
 较高的值可以修复特效，但会降低速度。
 它只在使用联发科芯片的手机和 Mali-G57 上起作用。之后请重新启动游戏。
