@@ -180,29 +180,36 @@ PanVK membaca sendiri tekstur terkompresi ini. Bannerlator memperingatkan bahwa 
 Anda hanya melihatnya jika Display backend diatur ke Wayland. Mode ini dibuat untuk driver PanVK dari pengembang lain, dan dengan driver saya bisa menimbulkan kedipan atau gambar terpotong. Setelah itu periksa BCn Emulation, karena aplikasi mungkin mengubahnya kembali.
 Mati
 Pengaturan dibaca di versi 3.5.0.
-Impor file ZIP driver, lalu pilih driver itu
-Jangan biarkan di Auto. Auto bisa memilih OpenGL, dan PanVK jadi tidak dipakai sama sekali.
-Aplikasi menampilkannya jika Graphics API diatur ke Vulkan.
-Auto memilih OpenGL di GameForce Ace (Mali-G610) dengan ARMSX2 2.9.1 pada 2026-11-03.
+Ketuk Import, pilih file ZIP driver, lalu pilih driver itu di daftar
+PanVK hanya dipakai dengan Vulkan. Pemasangan baru ARMSX2 3.1 dimulai dengan Vulkan. Jika sebelumnya Anda memasang versi lama, periksa dulu, karena pilihan lama Anda tetap tersimpan.
+Aplikasi menampilkannya saat Graphics API diatur ke Auto atau Vulkan. Setelah itu mulai ulang game.
+Pengaturan dibaca di versi 3.1.
+Ada efek yang hilang
 Game terlalu lambat
-Hanya untuk ponsel MediaTek dan Mali-G57. Jika tekstur menjadi hitam atau hilang, matikan lagi.
+Saya ingin gambar lebih tajam
+Nilai yang lebih tinggi bisa memperbaiki efek, tetapi mengurangi kecepatan.
+Ini hanya berpengaruh di ponsel dengan chip MediaTek dan di Mali-G57. Setelah itu mulai ulang game.
+Jika tekstur menjadi hitam atau hilang, matikan lagi.
 Nyala
-Pasang file ZIP driver, lalu pilih driver itu
+Lebih sedikit piksel berarti lebih sedikit kerja bagi chip grafis, tetapi gambarnya kurang tajam.
+Game tidak lagi menunggu chip grafis mengirim data kembali. Aplikasi menyebut mode ini eksperimental.
+Efek bisa hilang atau terlambat sesaat. Jika begitu, kembali ke Accurate.
+Setiap tingkat lebih tinggi memberi chip grafis jauh lebih banyak kerja. Beberapa game lalu menampilkan cahaya atau garis di tempat yang salah.
+Pilih Vulkan. Dengan Auto, aplikasi tidak menampilkan daftar driver
 High menjaga bagian gambar yang sangat gelap tetap benar. Di satu game, kerja chip grafis naik hingga seperlima, dan game tetap berjalan 30 FPS.
-<b>Jika Anda mengubahnya:</b> Dengan Low, game itu menampilkan bercak biru dan hijau di bagian yang sangat gelap.
 Kerja chip grafis, makin sedikit makin baik
 Diperiksa dengan satu game. Game lain bisa berperilaku berbeda.
 Layar tetap hitam
 Pada 0.5x, kerja chip grafis di satu game menjadi sekitar setengahnya. Gambar sedikit kurang tajam.
+Aplikasi sendiri memilih High untuk satu game yang pertarungannya tetap hitam dengan Low.
+Dengan Low, satu game menampilkan bercak biru dan hijau di bagian yang sangat gelap.
 Ini membantu di God of War Collection pada perangkat dengan grafis Adreno. Belum ada yang mencobanya dengan PanVK.
-<b>3072 atau 4096</b>
+Nilai yang terlalu besar bisa membuat game lambat atau berhenti di ponsel dengan memori kecil.
 Unduh Turnip
 XenDroid hanya bisa memuat driver lain di ponsel dengan chip Adreno. Dengan chip Mali, gunakan <a href="#xendroid-plus">Xendroid Plus</a>.
 Ketuk, lalu pilih file ZIP driver
 Aplikasi ini meminta Adreno 740 atau yang lebih baru.
-Ada efek yang hilang
 Gambarnya bermasalah
-Saya ingin gambar lebih tajam
 Ini menentukan jawaban aplikasi saat game bertanya apa yang terlihat. Fake paling cepat, tetapi beberapa efek bisa tampak salah.
 Pilihan bawaan aplikasi lebih lambat, tetapi menghindari macet pada beberapa chip Adreno. Jika aplikasi macet atau tertutup, kembalikan ke pilihan itu.
 Aplikasi menyebutnya lebih lambat, tetapi tepat untuk setiap piksel.
@@ -222,6 +229,7 @@ hakuX 1.3.0 hanya bisa memuat driver lain di ponsel dengan chip Adreno. Kode sum
 Ketuk Add a driver, lalu pilih file ZIP. Aplikasi memakainya mulai game berikutnya dijalankan
 Jika aktif, beberapa hal bisa hilang selama beberapa frame. Jika nonaktif, game bisa berhenti sebentar saat ada efek baru.
 Setiap tingkat lebih tinggi memberi chip grafis jauh lebih banyak kerja.
+Pasang file ZIP driver, lalu pilih driver itu
 Fast cukup untuk sebagian besar game.
 Aplikasi menyimpan shader yang sudah jadi, sehingga game lebih jarang tersendat.
 <span>Dipakai pemain, belum saya uji</span> <span class="lk">Detail</span>

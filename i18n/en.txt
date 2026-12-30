@@ -180,29 +180,36 @@ PanVK reads these compressed textures by itself. Bannerlator warns that converti
 You only see it when Display backend is set to Wayland. It is made for another developer's PanVK driver, and with mine it can cause flicker or tearing. Check BCn Emulation afterwards, because the app may switch it back.
 Off
 Settings read in version 3.5.0.
-Import the driver ZIP file, then choose it
-Do not leave it on Auto. Auto can choose OpenGL, and then PanVK is not used at all.
-The app shows it when Graphics API is Vulkan.
-Auto chose OpenGL on the GameForce Ace (Mali-G610) with ARMSX2 2.9.1 on 2026-11-03.
+Tap Import, pick the driver ZIP file, then choose it in the list
+PanVK is only used with Vulkan. A new installation of ARMSX2 3.1 starts with Vulkan. If you installed an older version first, check it, because your old choice stays.
+The app shows it when Graphics API is Auto or Vulkan. Restart the game afterwards.
+Settings read in version 3.1.
+Effects are missing
 The game is too slow
-Only for MediaTek phones and the Mali-G57. If textures turn black or go missing, turn it off again.
+I want a sharper picture
+Higher values can repair effects and cost speed.
+It only changes something on phones with a MediaTek chip and on the Mali-G57. Restart the game afterwards.
+If textures turn black or go missing, turn it off again.
 On
-Install the driver ZIP file, then choose it
+Fewer pixels are less work for the graphics chip, but the picture is softer.
+The game no longer waits until the graphics chip has sent data back. The app calls this mode experimental.
+Effects can be missing or come a moment too late. Then go back to Accurate.
+Every step up gives the graphics chip much more work. Some games then show glow or lines in the wrong place.
+Choose Vulkan. With Auto, the app does not show its list of drivers
 High keeps very dark parts of the picture right. In one game it gave the graphics chip up to a fifth more work, and the game still ran at 30 FPS.
-<b>If you change it:</b> With Low, that game showed blue and green patches in very dark parts.
 Work for the graphics chip, less is better
 Checked with one game. Other games can behave differently.
 The screen stays black
 At 0.5x, the graphics chip had about half the work in one game. The picture is softer.
+The app itself chooses High for one game whose fights stayed black with Low.
+With Low, one game showed blue and green patches in very dark parts.
 It helped in God of War Collection on a device with Adreno graphics. Nobody has tried it with PanVK.
-<b>3072 or 4096</b>
+Too much can make a game slow down or stop on phones with little memory.
 Download Turnip
 XenDroid can load another driver only on phones with an Adreno chip. With a Mali chip, use <a href="#xendroid-plus">Xendroid Plus</a>.
 Tap it and choose the driver ZIP file
 The app asks for an Adreno 740 or newer.
-Effects are missing
 The picture has errors
-I want a sharper picture
 It decides how the app answers a game that asks what is visible. Fake is the fastest, but some effects can look wrong.
 The app's own choice is slower, but it avoids hangs on some Adreno chips. If the app hangs or closes, go back to it.
 The app calls it slower, but exact for every pixel.
@@ -222,6 +229,7 @@ hakuX 1.3.0 can load another driver only on phones with an Adreno chip. Its sour
 Tap Add a driver and choose the ZIP file. The app uses it from the next game start
 When it is on, things can be missing for a few frames. When it is off, the game can stop briefly at new effects.
 Every step up gives the graphics chip much more work.
+Install the driver ZIP file, then choose it
 Fast is fine for most games.
 The app saves finished shaders, so games stutter less.
 <span>Players use it, not tested by me yet</span> <span class="lk">Details</span>

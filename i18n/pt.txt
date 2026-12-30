@@ -180,29 +180,36 @@ O PanVK lê essas texturas comprimidas sozinho. O Bannerlator avisa que converte
 Você só vê isso quando Display backend está em Wayland. Foi feito para o driver PanVK de outro desenvolvedor e, com o meu, pode causar cintilação ou cortes na imagem. Depois confira BCn Emulation, porque o app pode mudar de volta.
 Desligado
 Configurações lidas na versão 3.5.0.
-Importe o arquivo ZIP do driver e depois escolha-o
-Não deixe em Auto. O Auto pode escolher OpenGL, e aí o PanVK não é usado.
-O app mostra isso quando Graphics API está em Vulkan.
-O Auto escolheu OpenGL no GameForce Ace (Mali-G610) com o ARMSX2 2.9.1 em 2026-11-03.
+Toque em Import, escolha o arquivo ZIP do driver e depois selecione-o na lista
+O PanVK só é usado com Vulkan. Uma instalação nova do ARMSX2 3.1 começa com Vulkan. Se você instalou antes uma versão mais antiga, confira, porque sua escolha antiga continua.
+O app mostra isso quando Graphics API está em Auto ou Vulkan. Depois reinicie o jogo.
+Configurações lidas na versão 3.1.
+Faltam efeitos
 O jogo está lento demais
-Só para celulares MediaTek e o Mali-G57. Se as texturas ficarem pretas ou sumirem, desligue de novo.
+Quero uma imagem mais nítida
+Valores mais altos podem corrigir efeitos e custam velocidade.
+Só muda algo em celulares com chip MediaTek e no Mali-G57. Depois reinicie o jogo.
+Se as texturas ficarem pretas ou sumirem, desligue de novo.
 Ligado
-Instale o arquivo ZIP do driver e depois escolha-o
+Menos pixels dão menos trabalho ao chip gráfico, mas a imagem fica menos nítida.
+O jogo não espera mais o chip gráfico devolver os dados. O app chama esse modo de experimental.
+Efeitos podem faltar ou chegar um pouco tarde. Nesse caso, volte para Accurate.
+Cada nível acima dá muito mais trabalho ao chip gráfico. Alguns jogos então mostram brilhos ou linhas no lugar errado.
+Escolha Vulkan. Com Auto, o app não mostra a lista de drivers
 High mantém corretas as partes muito escuras da imagem. Em um jogo, deu ao chip gráfico até um quinto a mais de trabalho, e o jogo continuou a 30 FPS.
-<b>Se você mudar:</b> Com Low, esse jogo mostrou manchas azuis e verdes nas partes muito escuras.
 Trabalho do chip gráfico, menos é melhor
 Verificado com um só jogo. Outros jogos podem se comportar de outra forma.
 A tela continua preta
 Em 0.5x, o chip gráfico teve cerca de metade do trabalho em um jogo. A imagem fica menos nítida.
+O próprio app escolhe High para um jogo cujas lutas ficavam pretas com Low.
+Com Low, um jogo mostrava manchas azuis e verdes nas partes muito escuras.
 Ajudou em God of War Collection em um aparelho com gráficos Adreno. Ninguém testou com o PanVK.
-<b>3072 ou 4096</b>
+Um valor alto demais pode deixar um jogo lento ou parado em celulares com pouca memória.
 Baixar Turnip
 O XenDroid só consegue carregar outro driver em celulares com chip Adreno. Com um chip Mali, use o <a href="#xendroid-plus">Xendroid Plus</a>.
 Toque nele e escolha o arquivo ZIP do driver
 O app pede um Adreno 740 ou mais recente.
-Faltam efeitos
 A imagem tem erros
-Quero uma imagem mais nítida
 Define como o app responde a um jogo que pergunta o que está visível. Fake é o mais rápido, mas alguns efeitos podem ficar errados.
 A escolha do próprio app é mais lenta, mas evita travamentos em alguns chips Adreno. Se o app travar ou fechar, volte para ela.
 O app diz que é mais lento, mas exato em cada pixel.
@@ -222,6 +229,7 @@ O hakuX 1.3.0 só consegue carregar outro driver em celulares com chip Adreno. O
 Toque em Add a driver e escolha o arquivo ZIP. O app usa o driver a partir do próximo início de um jogo
 Quando está ativado, algumas coisas podem faltar por alguns quadros. Quando está desativado, o jogo pode parar por um instante em efeitos novos.
 Cada nível a mais dá muito mais trabalho ao chip gráfico.
+Instale o arquivo ZIP do driver e depois escolha-o
 Fast serve para a maioria dos jogos.
 O app guarda os shaders prontos, e assim os jogos engasgam menos.
 <span>Jogadores usam, eu ainda não testei</span> <span class="lk">Detalhes</span>

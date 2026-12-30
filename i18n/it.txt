@@ -180,29 +180,36 @@ PanVK legge da solo queste texture compresse. Bannerlator avverte che convertire
 La vedi solo se Display backend è impostato su Wayland. È fatta per il driver PanVK di un altro sviluppatore e con il mio può causare sfarfallio o immagini spezzate. Dopo controlla BCn Emulation, perché l'app può cambiarla di nuovo.
 Disattivato
 Impostazioni lette nella versione 3.5.0.
-Importa il file ZIP del driver, poi sceglilo
-Non lasciarlo su Auto. Auto può scegliere OpenGL, e allora PanVK non viene usato affatto.
-L'app lo mostra quando Graphics API è su Vulkan.
-Auto ha scelto OpenGL sulla GameForce Ace (Mali-G610) con ARMSX2 2.9.1 il 2026-11-03.
+Tocca Import, scegli il file ZIP del driver, poi selezionalo nell'elenco
+PanVK viene usato solo con Vulkan. Una nuova installazione di ARMSX2 3.1 parte con Vulkan. Se prima avevi installato una versione precedente, controllalo, perché la tua vecchia scelta resta.
+L'app lo mostra quando Graphics API è su Auto o Vulkan. Poi riavvia il gioco.
+Impostazioni lette nella versione 3.1.
+Mancano degli effetti
 Il gioco è troppo lento
-Solo per i telefoni MediaTek e il Mali-G57. Se le texture diventano nere o spariscono, disattivalo di nuovo.
+Voglio un'immagine più nitida
+I valori più alti possono riparare gli effetti e costano velocità.
+Cambia qualcosa solo sui telefoni con chip MediaTek e sul Mali-G57. Poi riavvia il gioco.
+Se le texture diventano nere o spariscono, disattivalo di nuovo.
 Attivo
-Installa il file ZIP del driver, poi sceglilo
+Meno pixel danno meno lavoro al chip grafico, ma l'immagine è meno nitida.
+Il gioco non aspetta più che il chip grafico restituisca i dati. L'app definisce sperimentale questa modalità.
+Gli effetti possono mancare o arrivare un attimo in ritardo. In quel caso torna ad Accurate.
+Ogni livello in più dà molto più lavoro al chip grafico. Alcuni giochi mostrano allora bagliori o linee nel posto sbagliato.
+Scegli Vulkan. Con Auto, l'app non mostra il suo elenco di driver
 High mantiene corrette le parti molto scure dell'immagine. In un gioco ha dato al chip grafico fino a un quinto di lavoro in più, e il gioco è rimasto a 30 FPS.
-<b>Se lo cambi:</b> Con Low, quel gioco mostrava macchie blu e verdi nelle parti molto scure.
 Lavoro del chip grafico, meno è meglio
 Verificato con un solo gioco. Altri giochi possono comportarsi in modo diverso.
 Lo schermo resta nero
 A 0.5x il chip grafico ha avuto circa metà del lavoro in un gioco. L'immagine è meno nitida.
+L'app stessa sceglie High per un gioco i cui combattimenti restavano neri con Low.
+Con Low, un gioco mostrava macchie blu e verdi nelle parti molto scure.
 Ha aiutato in God of War Collection su un dispositivo con grafica Adreno. Nessuno l'ha provato con PanVK.
-<b>3072 o 4096</b>
+Un valore troppo alto può rallentare o fermare un gioco sui telefoni con poca memoria.
 Scarica Turnip
 XenDroid può caricare un altro driver solo sui telefoni con chip Adreno. Con un chip Mali, usa <a href="#xendroid-plus">Xendroid Plus</a>.
 Toccalo e scegli il file ZIP del driver
 L'app richiede un Adreno 740 o più recente.
-Mancano degli effetti
 L'immagine ha errori
-Voglio un'immagine più nitida
 Decide come l'app risponde a un gioco che chiede che cosa è visibile. Fake è il più veloce, ma alcuni effetti possono apparire sbagliati.
 La scelta dell'app è più lenta, ma evita blocchi su alcuni chip Adreno. Se l'app si blocca o si chiude, torna a quella.
 L'app lo definisce più lento, ma esatto per ogni pixel.
@@ -222,6 +229,7 @@ hakuX 1.3.0 può caricare un altro driver solo sui telefoni con chip Adreno. Il 
 Tocca Add a driver e scegli il file ZIP. L'app lo usa dal prossimo avvio di un gioco
 Se è attiva, per qualche fotogramma possono mancare delle cose. Se è disattivata, il gioco può fermarsi un attimo con effetti nuovi.
 Ogni livello in più dà molto più lavoro al chip grafico.
+Installa il file ZIP del driver, poi sceglilo
 Fast va bene per la maggior parte dei giochi.
 L'app salva gli shader già pronti, così i giochi scattano meno.
 <span>Alcuni giocatori lo usano, io non l'ho ancora testato</span> <span class="lk">Dettagli</span>

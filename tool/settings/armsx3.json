@@ -1,162 +1,194 @@
 {
- "id": "armsx3",
- "order": 50,
- "name": "ARMSX3",
- "mark": "A3",
- "intro": "PlayStation 3 games.",
- "tiers": [
-  "mali-v7",
-  "mali-v9",
-  "mali-v10"
- ],
- "tests": [
-  {
-   "id": "p7a",
-   "tier": "mali-v10",
-   "device": "Google Pixel 7",
-   "gpu": "Mali-G710",
-   "app": "1.8.2",
-   "driver": "PanVK test build",
-   "driver_sha256": "045dd49c3176",
-   "date": "2026-12-29",
-   "what": "a rhythm game, main menu and one song, 3 starts per value"
-  }
- ],
- "settings": [
-  {
-   "group": "driver",
-   "name": "Custom GPU Driver",
-   "path": "Settings",
-   "default": "System driver",
-   "main": true,
-   "values": [
-    {
-     "do": "Install the driver ZIP file, then choose it",
-     "tiers": [
-      "mali-v7",
-      "mali-v9",
-      "mali-v10"
-     ],
-     "tests": []
-    }
-   ],
-   "why": "",
-   "breaks": "",
-   "measured": [],
-   "reports": []
-  },
-  {
-   "group": "renderer",
-   "name": "Shader Precision",
-   "path": "Menu, All Core Settings, Video",
-   "default": "Low",
-   "main": true,
-   "values": [
-    {
-     "value": "High",
-     "tiers": [
-      "mali-v10"
-     ],
-     "tests": [
-      "p7a"
-     ]
-    }
-   ],
-   "why": "High keeps very dark parts of the picture right. In one game it gave the graphics chip up to a fifth more work, and the game still ran at 30 FPS.",
-   "breaks": "With Low, that game showed blue and green patches in very dark parts.",
-   "measured": [
-    {
-     "test": "p7a",
-     "metric": "gpu_mcycles_per_frame",
-     "from": "Low",
-     "to": "High",
-     "before": [
-      17.3,
-      17.19,
-      17.82
-     ],
-     "after": [
-      19.47,
-      19.55,
-      19.85
-     ],
-     "value": "High"
-    }
-   ],
-   "reports": []
-  },
-  {
-   "group": "",
-   "name": "VRAM Allocation Limit",
-   "path": "App Settings, Renderer",
-   "default": "",
-   "main": false,
-   "values": [
-    {
-     "do": "3072 or 4096",
-     "tiers": [
-      "mali-v7",
-      "mali-v9",
-      "mali-v10"
-     ],
-     "tests": [],
-     "when": "If a game stays black"
-    }
-   ],
-   "why": "It helped in God of War Collection on a device with Adreno graphics. Nobody has tried it with PanVK.",
-   "breaks": "",
-   "measured": [],
-   "reports": []
-  },
-  {
-   "group": "renderer",
-   "name": "Internal Resolution",
-   "path": "App Settings, Renderer",
-   "default": "Native",
-   "main": false,
-   "values": [
-    {
-     "value": "0.5x",
-     "when": "If a game is too slow",
-     "tiers": [
-      "mali-v10"
-     ],
-     "tests": [
-      "p7a"
-     ]
-    }
-   ],
-   "why": "At 0.5x, the graphics chip had about half the work in one game. The picture is softer.",
-   "breaks": "",
-   "measured": [
-    {
-     "test": "p7a",
-     "metric": "gpu_mcycles_per_frame",
-     "from": "Native",
-     "to": "0.5x",
-     "before": [
-      19.47,
-      19.55,
-      19.85
-     ],
-     "after": [
-      9.16,
-      9.63,
-      9.4
-     ],
-     "value": "0.5x"
-    }
-   ],
-   "reports": []
-  }
- ],
- "notes": [
-  {
-   "kind": "proof",
-   "html": "Checked with one game. Other games can behave differently.",
-   "tiers": [
+  "id": "armsx3",
+  "order": 50,
+  "name": "ARMSX3",
+  "mark": "A3",
+  "intro": "PlayStation 3 games.",
+  "tiers": [
+    "mali-v7",
+    "mali-v9",
     "mali-v10"
-   ]
-  }
- ]
+  ],
+  "tests": [
+    {
+      "id": "p7a",
+      "tier": "mali-v10",
+      "device": "Google Pixel 7",
+      "gpu": "Mali-G710",
+      "app": "1.8.2",
+      "driver": "PanVK test build",
+      "driver_sha256": "045dd49c3176",
+      "date": "2026-12-29",
+      "what": "a rhythm game, main menu and one song, 3 starts per value"
+    }
+  ],
+  "settings": [
+    {
+      "group": "driver",
+      "name": "Graphics API",
+      "path": "App Settings, Renderer, Display & Resolution",
+      "default": "Auto",
+      "main": true,
+      "values": [
+        {
+          "do": "Choose Vulkan. With Auto, the app does not show its list of drivers",
+          "tiers": [
+            "mali-v7",
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
+    {
+      "group": "driver",
+      "name": "GPU Driver",
+      "path": "App Settings, Renderer, Display & Resolution",
+      "default": "System Vulkan driver",
+      "main": true,
+      "values": [
+        {
+          "do": "Tap Import, pick the driver ZIP file, then choose it in the list",
+          "tiers": [
+            "mali-v7",
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
+    {
+      "group": "renderer",
+      "name": "Shader Precision",
+      "path": "Menu, All Core Settings, Video",
+      "default": "Low",
+      "main": true,
+      "values": [
+        {
+          "value": "High",
+          "tiers": [
+            "mali-v10"
+          ],
+          "tests": [
+            "p7a"
+          ]
+        },
+        {
+          "value": "High",
+          "when": "If a game stays black",
+          "why": "The app itself chooses High for one game whose fights stayed black with Low.",
+          "tiers": [
+            "mali-v7",
+            "mali-v9"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "High keeps very dark parts of the picture right. In one game it gave the graphics chip up to a fifth more work, and the game still ran at 30 FPS.",
+      "breaks": "With Low, one game showed blue and green patches in very dark parts.",
+      "measured": [
+        {
+          "test": "p7a",
+          "metric": "gpu_mcycles_per_frame",
+          "from": "Low",
+          "to": "High",
+          "before": [
+            17.3,
+            17.19,
+            17.82
+          ],
+          "after": [
+            19.47,
+            19.55,
+            19.85
+          ],
+          "value": "High"
+        }
+      ],
+      "reports": []
+    },
+    {
+      "group": "",
+      "name": "VRAM allocation limit (MB)",
+      "path": "Menu, All Core Settings, Video",
+      "default": "2048",
+      "main": false,
+      "values": [
+        {
+          "tiers": [
+            "mali-v7",
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": [],
+          "when": "If a game stays black",
+          "value": "4096"
+        }
+      ],
+      "why": "It helped in God of War Collection on a device with Adreno graphics. Nobody has tried it with PanVK.",
+      "breaks": "Too much can make a game slow down or stop on phones with little memory.",
+      "measured": [],
+      "reports": []
+    },
+    {
+      "group": "renderer",
+      "name": "Internal Resolution",
+      "path": "App Settings, Renderer, Display & Resolution",
+      "default": "Native",
+      "main": false,
+      "values": [
+        {
+          "value": "0.5x",
+          "when": "If a game is too slow",
+          "tiers": [
+            "mali-v10"
+          ],
+          "tests": [
+            "p7a"
+          ]
+        }
+      ],
+      "why": "At 0.5x, the graphics chip had about half the work in one game. The picture is softer.",
+      "breaks": "",
+      "measured": [
+        {
+          "test": "p7a",
+          "metric": "gpu_mcycles_per_frame",
+          "from": "Native",
+          "to": "0.5x",
+          "before": [
+            19.47,
+            19.55,
+            19.85
+          ],
+          "after": [
+            9.16,
+            9.63,
+            9.4
+          ],
+          "value": "0.5x"
+        }
+      ],
+      "reports": []
+    }
+  ],
+  "notes": [
+    {
+      "kind": "proof",
+      "html": "Checked with one game. Other games can behave differently.",
+      "tiers": [
+        "mali-v10"
+      ]
+    }
+  ]
 }

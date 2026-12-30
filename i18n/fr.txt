@@ -180,29 +180,36 @@ PanVK lit lui-même ces textures compressées. Bannerlator avertit que la conver
 Vous ne le voyez que si Display backend est réglé sur Wayland. Il est fait pour le pilote PanVK d'un autre développeur, et avec le mien il peut causer des scintillements ou des déchirures. Vérifiez ensuite BCn Emulation, car l'application peut le changer de nouveau.
 Désactivé
 Réglages lus dans la version 3.5.0.
-Importez le fichier ZIP du pilote, puis choisissez-le
-Ne laissez pas Auto. Auto peut choisir OpenGL, et PanVK n'est alors pas utilisé du tout.
-L'application l'affiche quand Graphics API est sur Vulkan.
-Auto a choisi OpenGL sur la GameForce Ace (Mali-G610) avec ARMSX2 2.9.1 le 2026-11-03.
+Touchez Import, choisissez le fichier ZIP du pilote, puis sélectionnez-le dans la liste
+PanVK n'est utilisé qu'avec Vulkan. Une nouvelle installation d'ARMSX2 3.1 démarre avec Vulkan. Si vous aviez d'abord installé une version plus ancienne, vérifiez-le, car votre ancien choix est conservé.
+L'application l'affiche quand Graphics API est sur Auto ou Vulkan. Redémarrez ensuite le jeu.
+Réglages lus dans la version 3.1.
+Il manque des effets
 Le jeu est trop lent
-Seulement pour les téléphones MediaTek et le Mali-G57. Si des textures deviennent noires ou disparaissent, désactivez-le.
+Je veux une image plus nette
+Des valeurs plus élevées peuvent réparer des effets et coûtent de la vitesse.
+Cela ne change quelque chose que sur les téléphones avec une puce MediaTek et sur le Mali-G57. Redémarrez ensuite le jeu.
+Si des textures deviennent noires ou disparaissent, désactivez-le.
 Activé
-Installez le fichier ZIP du pilote, puis choisissez-le
+Moins de pixels, c'est moins de travail pour la puce graphique, mais l'image est moins nette.
+Le jeu n'attend plus que la puce graphique ait renvoyé ses données. L'application qualifie ce mode d'expérimental.
+Des effets peuvent manquer ou arriver un instant trop tard. Dans ce cas, revenez à Accurate.
+Chaque niveau supplémentaire donne beaucoup plus de travail à la puce graphique. Certains jeux affichent alors des lueurs ou des lignes au mauvais endroit.
+Choisissez Vulkan. Avec Auto, l'application n'affiche pas sa liste de pilotes
 High garde un rendu correct dans les parties très sombres de l'image. Dans un jeu, la puce graphique a eu jusqu'à un cinquième de travail en plus, et le jeu est resté à 30 FPS.
-<b>Si vous le changez :</b> Avec Low, ce jeu affichait des taches bleues et vertes dans les parties très sombres.
 Travail de la puce graphique, moins c'est mieux
 Vérifié avec un seul jeu. D'autres jeux peuvent se comporter différemment.
 L'écran reste noir
 À 0.5x, la puce graphique a eu environ moitié moins de travail dans un jeu. L'image est moins nette.
+L'application choisit elle-même High pour un jeu dont les combats restaient noirs avec Low.
+Avec Low, un jeu montrait des taches bleues et vertes dans les parties très sombres.
 Cela a aidé dans God of War Collection sur un appareil avec une puce Adreno. Personne ne l'a essayé avec PanVK.
-<b>3072 ou 4096</b>
+Une valeur trop élevée peut ralentir ou arrêter un jeu sur les téléphones avec peu de mémoire.
 Télécharger Turnip
 XenDroid ne peut charger un autre pilote que sur les téléphones avec une puce Adreno. Avec une puce Mali, utilisez <a href="#xendroid-plus">Xendroid Plus</a>.
 Touchez-le et choisissez le fichier ZIP du pilote
 L'application demande un Adreno 740 ou plus récent.
-Il manque des effets
 L'image a des défauts
-Je veux une image plus nette
 Il décide comment l'application répond à un jeu qui demande ce qui est visible. Fake est le plus rapide, mais certains effets peuvent être faux.
 Le choix de l'application est plus lent, mais il évite des blocages sur certaines puces Adreno. Si l'application se bloque ou se ferme, revenez-y.
 L'application le dit plus lent, mais exact pour chaque pixel.
@@ -222,6 +229,7 @@ hakuX 1.3.0 ne peut charger un autre pilote que sur les téléphones avec une pu
 Touchez Add a driver et choisissez le fichier ZIP. L'application l'utilise dès le prochain lancement d'un jeu
 S'il est activé, des éléments peuvent manquer pendant quelques images. S'il est désactivé, le jeu peut s'arrêter un instant lors de nouveaux effets.
 Chaque niveau en plus donne beaucoup plus de travail à la puce graphique.
+Installez le fichier ZIP du pilote, puis choisissez-le
 Fast convient à la plupart des jeux.
 L'application garde les shaders déjà préparés, les jeux saccadent donc moins.
 <span>Des joueurs l'utilisent, je ne l'ai pas encore testé</span> <span class="lk">Détails</span>

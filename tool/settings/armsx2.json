@@ -23,12 +23,12 @@
     {
       "group": "driver",
       "name": "GPU Driver",
-      "path": "Settings, Renderer",
-      "default": "",
+      "path": "Settings, Renderer, Display & Resolution",
+      "default": "System Vulkan driver",
       "main": true,
       "values": [
         {
-          "do": "Import the driver ZIP file, then choose it",
+          "do": "Tap Import, pick the driver ZIP file, then choose it in the list",
           "tiers": [
             "mali-v7",
             "mali-v9",
@@ -37,7 +37,7 @@
           "tests": []
         }
       ],
-      "why": "The app shows it when Graphics API is Vulkan.",
+      "why": "The app shows it when Graphics API is Auto or Vulkan. Restart the game afterwards.",
       "breaks": "",
       "measured": [],
       "reports": []
@@ -45,8 +45,8 @@
     {
       "group": "",
       "name": "Graphics API",
-      "path": "Settings, Renderer",
-      "default": "Auto",
+      "path": "Settings, Renderer, Display & Resolution",
+      "default": "Vulkan",
       "main": true,
       "values": [
         {
@@ -61,7 +61,7 @@
           ]
         }
       ],
-      "why": "Do not leave it on Auto. Auto can choose OpenGL, and then PanVK is not used at all.",
+      "why": "PanVK is only used with Vulkan. A new installation of ARMSX2 3.1 starts with Vulkan. If you installed an older version first, check it, because your old choice stays.",
       "breaks": "",
       "measured": [],
       "reports": [],
@@ -75,7 +75,7 @@
     {
       "group": "",
       "name": "Force Framebuffer Fetch (MediaTek Mali)",
-      "path": "Settings, Renderer",
+      "path": "Settings, Renderer, Blending & Advanced",
       "default": "Off",
       "main": false,
       "values": [
@@ -90,16 +90,133 @@
           "tests": []
         }
       ],
-      "why": "Only for MediaTek phones and the Mali-G57. If textures turn black or go missing, turn it off again.",
-      "breaks": "",
+      "why": "It only changes something on phones with a MediaTek chip and on the Mali-G57. Restart the game afterwards.",
+      "breaks": "If textures turn black or go missing, turn it off again.",
       "measured": [],
       "reports": []
+    },
+    {
+      "group": "renderer",
+      "name": "Upscale",
+      "path": "Settings, Renderer, Display & Resolution",
+      "default": "Native",
+      "main": false,
+      "values": [
+        {
+          "value": "0.75x",
+          "when": "If a game is too slow",
+          "tiers": [
+            "mali-v7",
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": [],
+          "why": "Fewer pixels are less work for the graphics chip, but the picture is softer."
+        },
+        {
+          "value": "2x",
+          "when": "If a game runs at full speed and you want a sharper picture",
+          "tiers": [
+            "mali-v7",
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": [],
+          "why": "Every step up gives the graphics chip much more work. Some games then show glow or lines in the wrong place."
+        }
+      ],
+      "why": "",
+      "breaks": "",
+      "measured": [],
+      "reports": [],
+      "options": [
+        "0.25x",
+        "0.5x",
+        "0.75x",
+        "Native",
+        "1.25x",
+        "1.5x",
+        "1.75x",
+        "2x",
+        "2.25x",
+        "2.5x",
+        "2.75x",
+        "3x",
+        "3.5x",
+        "4x",
+        "5x",
+        "6x",
+        "7x",
+        "8x"
+      ]
+    },
+    {
+      "group": "renderer",
+      "name": "Blending Accuracy",
+      "path": "Settings, Renderer, Blending & Advanced",
+      "default": "Basic",
+      "main": false,
+      "values": [
+        {
+          "value": "High",
+          "when": "If effects are missing",
+          "tiers": [
+            "mali-v7",
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "Higher values can repair effects and cost speed.",
+      "breaks": "",
+      "measured": [],
+      "reports": [],
+      "options": [
+        "Min",
+        "Basic",
+        "Med",
+        "High",
+        "Full",
+        "Max"
+      ]
+    },
+    {
+      "group": "renderer",
+      "name": "Hardware Download Mode",
+      "path": "Settings, Renderer, Textures & Filtering",
+      "default": "Accurate",
+      "main": false,
+      "values": [
+        {
+          "value": "Async",
+          "when": "If a game is too slow",
+          "tiers": [
+            "mali-v7",
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "The game no longer waits until the graphics chip has sent data back. The app calls this mode experimental.",
+      "breaks": "Effects can be missing or come a moment too late. Then go back to Accurate.",
+      "measured": [],
+      "reports": [],
+      "options": [
+        "Accurate",
+        "Force Full",
+        "No Readbacks",
+        "Unsync",
+        "Disabled",
+        "Async"
+      ]
     }
   ],
   "notes": [
     {
       "kind": "proof",
-      "html": "Auto chose OpenGL on the GameForce Ace (Mali-G610) with ARMSX2 2.9.1 on 2026-11-03."
+      "html": "Settings read in version 3.1."
     }
   ]
 }

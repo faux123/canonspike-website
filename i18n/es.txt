@@ -180,29 +180,36 @@ PanVK lee estas texturas comprimidas por sí mismo. Bannerlator avisa de que con
 Solo lo ves si Display backend está en Wayland. Está hecho para el driver PanVK de otro desarrollador, y con el mío puede causar parpadeos o cortes en la imagen. Comprueba después BCn Emulation, porque la app puede volver a cambiarlo.
 Desactivado
 Ajustes leídos en la versión 3.5.0.
-Importa el archivo ZIP del driver y luego elígelo
-No lo dejes en Auto. Auto puede elegir OpenGL, y entonces PanVK no se usa en absoluto.
-La app lo muestra cuando Graphics API está en Vulkan.
-Auto eligió OpenGL en la GameForce Ace (Mali-G610) con ARMSX2 2.9.1 el 2026-11-03.
+Toca Import, elige el archivo ZIP del driver y luego elígelo en la lista
+PanVK solo se usa con Vulkan. Una instalación nueva de ARMSX2 3.1 empieza con Vulkan. Si antes instalaste una versión anterior, compruébalo, porque tu elección antigua se conserva.
+La app lo muestra cuando Graphics API está en Auto o Vulkan. Reinicia el juego después.
+Ajustes leídos en la versión 3.1.
+Faltan efectos
 El juego va demasiado lento
-Solo para móviles MediaTek y el Mali-G57. Si las texturas se ven negras o desaparecen, vuelve a desactivarlo.
+Quiero una imagen más nítida
+Los valores más altos pueden reparar efectos y cuestan velocidad.
+Solo cambia algo en teléfonos con chip MediaTek y en el Mali-G57. Reinicia el juego después.
+Si las texturas se ven negras o desaparecen, vuelve a desactivarlo.
 Activado
-Instala el archivo ZIP del driver y luego elígelo
+Menos píxeles son menos trabajo para el chip gráfico, pero la imagen es menos nítida.
+El juego ya no espera a que el chip gráfico devuelva los datos. La app llama experimental a este modo.
+Pueden faltar efectos o llegar un momento tarde. En ese caso vuelve a Accurate.
+Cada nivel más alto da mucho más trabajo al chip gráfico. Algunos juegos muestran entonces brillos o líneas en el lugar equivocado.
+Elige Vulkan. Con Auto, la app no muestra su lista de drivers
 High mantiene correctas las partes muy oscuras de la imagen. En un juego dio al chip gráfico hasta una quinta parte más de trabajo, y el juego siguió a 30 FPS.
-<b>Si lo cambias:</b> Con Low, ese juego mostró manchas azules y verdes en las partes muy oscuras.
 Trabajo del chip gráfico, menos es mejor
 Comprobado con un solo juego. Otros juegos pueden comportarse de otra forma.
 La pantalla se queda en negro
 Con 0.5x, el chip gráfico tuvo más o menos la mitad de trabajo en un juego. La imagen es menos nítida.
+La propia app elige High para un juego cuyos combates se quedaban en negro con Low.
+Con Low, un juego mostraba manchas azules y verdes en las partes muy oscuras.
 Ayudó en God of War Collection en un dispositivo con gráficos Adreno. Nadie lo ha probado con PanVK.
-<b>3072 o 4096</b>
+Demasiado puede hacer que un juego vaya lento o se pare en teléfonos con poca memoria.
 Descargar Turnip
 XenDroid solo puede cargar otro driver en teléfonos con chip Adreno. Con un chip Mali, usa <a href="#xendroid-plus">Xendroid Plus</a>.
 Tócalo y elige el archivo ZIP del driver
 La app pide un Adreno 740 o posterior.
-Faltan efectos
 La imagen tiene errores
-Quiero una imagen más nítida
 Decide cómo responde la app cuando un juego pregunta qué se ve. Fake es lo más rápido, pero algunos efectos pueden verse mal.
 La opción propia de la app es más lenta, pero evita bloqueos en algunos chips Adreno. Si la app se bloquea o se cierra, vuelve a ella.
 La app dice que es más lento, pero exacto en cada píxel.
@@ -222,6 +229,7 @@ hakuX 1.3.0 solo puede cargar otro driver en teléfonos con chip Adreno. Su cód
 Toca Add a driver y elige el archivo ZIP. La app lo usa desde el siguiente inicio de un juego
 Si está activado, pueden faltar cosas durante unos fotogramas. Si está desactivado, el juego puede pararse un momento con efectos nuevos.
 Cada paso hacia arriba da mucho más trabajo al chip gráfico.
+Instala el archivo ZIP del driver y luego elígelo
 Fast va bien en la mayoría de los juegos.
 La app guarda los shaders ya preparados, así los juegos dan menos tirones.
 <span>Hay jugadores que lo usan, yo aún no lo he probado</span> <span class="lk">Detalles</span>
