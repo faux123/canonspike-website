@@ -247,13 +247,16 @@ Dengan driver bawaan Pixel 7 saya, aplikasi memberi tahu bahwa tidak ada yang di
 Driver diperiksa di Google Pixel 7 (Mali-G710) dengan Peanuts Native 0.1.8 pada 2026-12-03, resolusi di Retroid Pocket 4 Pro (Mali-G77) dengan PanVK 2.1.0 beta 11 pada 2026-12-21. Versi PanVK yang lebih baru belum diuji di sini.
 Pengaturan dibaca di versi 0.2.3.
 Kerja chip grafis jauh lebih sedikit, dan gambar kurang tajam. Pada 0.5x, gambar satu game berubah menjadi putih dan biru.
+Ketuk Install… lalu pilih file ZIP. Aplikasi memilih driver baru dengan sendirinya
+Aplikasi menyebut ponsel Mali eksperimental.
 Dengan upscaler lain, gambarnya salah bagi pemain ini.
 Pada 720p, gambarnya tetap hitam bagi pemain ini.
-Pengaturan dibaca di versi 0.2.7 beta.
+Pengaturan dibaca di versi 0.2.8.1 beta.
 Ketiga laporan berasal dari satu pemain di Discord, dengan satu game, di POCO X7 Pro (Mali-G720) dengan Swap2-Native 0.2.7 dan PanVK 2.1.0 beta 16. Versi PanVK yang lebih baru belum diuji di sini.
+Sebagian besar dedaunan dan beberapa objek lalu tidak digambar. Aplikasi menyebut adegan berat berjalan lebih cepat.
+Aplikasi menyebut ini lebih cepat, tetapi kabut, cahaya, dan efek bisa muncul di tempat yang salah.
 Ini memerlukan ruang penyimpanan kosong dan banyak menulis ke sana.
 Ini menghemat memori. Tekstur besar terlihat sedikit lebih lembut.
-<b>Kurang tajam</b>
 Coba ini jika itu terjadi saat sebuah adegan dimuat.
 <b>Pilihan yang lain</b>
 Pasang driver, lalu pilih file ZIP

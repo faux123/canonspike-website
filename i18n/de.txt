@@ -247,13 +247,16 @@ Mit dem eigenen Treiber meines Pixel 7 meldete die App, dass nichts gezeichnet w
 Der Treiber wurde am 2026-12-03 auf dem Google Pixel 7 (Mali-G710) mit Peanuts Native 0.1.8 geprüft, die Auflösung am 2026-12-21 auf dem Retroid Pocket 4 Pro (Mali-G77) mit PanVK 2.1.0 Beta 11. Neuere Versionen von PanVK sind hier noch nicht getestet.
 Einstellungen gelesen in Version 0.2.3.
 Der Grafikchip hat viel weniger Arbeit, und das Bild ist weicher. Bei 0.5x wurde das Bild eines Spiels weiß und blau.
+Tippe auf Install… und wähle die ZIP-Datei. Die App wählt den neuen Treiber selbst aus
+Die App nennt Mali-Handys experimentell.
 Andere Upscaler zeigten bei diesem Spieler ein falsches Bild.
 Bei 720p blieb das Bild bei diesem Spieler schwarz.
-Einstellungen gelesen in Version 0.2.7 Beta.
+Einstellungen gelesen in Version 0.2.8.1 beta.
 Alle drei Meldungen stammen von einem Spieler auf Discord, mit einem Spiel, auf einem POCO X7 Pro (Mali-G720) mit Swap2-Native 0.2.7 und PanVK 2.1.0 Beta 16. Neuere Versionen von PanVK sind hier noch nicht getestet.
+Ein großer Teil der Pflanzen und manche Objekte werden dann nicht gezeichnet. Die App sagt, dass aufwendige Szenen schneller laufen.
+Die App sagt, dass es schneller ist, aber Nebel, Lichter und Effekte können an falschen Stellen erscheinen.
 Es braucht freien Speicherplatz und schreibt viel darauf.
 Es spart Arbeitsspeicher. Große Texturen sehen etwas weicher aus.
-<b>Weicher</b>
 Probiere es, wenn das beim Laden einer Szene passiert.
 <b>Die andere Auswahl</b>
 Installiere den Treiber und wähle dann die ZIP-Datei

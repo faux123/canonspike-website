@@ -247,13 +247,16 @@ Avec le pilote d'origine de mon Pixel 7, l'application indiquait que rien n'est 
 Le pilote a été vérifié sur le Google Pixel 7 (Mali-G710) avec Peanuts Native 0.1.8 le 2026-12-03, la résolution sur la Retroid Pocket 4 Pro (Mali-G77) avec PanVK 2.1.0 bêta 11 le 2026-12-21. Les versions plus récentes de PanVK ne sont pas encore testées ici.
 Réglages lus dans la version 0.2.3.
 La puce graphique a beaucoup moins de travail et l'image est moins nette. À 0.5x, l'image d'un jeu est devenue blanche et bleue.
+Touchez Install… et choisissez le fichier ZIP. L'application sélectionne elle-même le nouveau pilote
+L'application qualifie les téléphones Mali d'expérimentaux.
 Avec d'autres modes de mise à l'échelle, ce joueur avait une image fausse.
 En 720p, l'image restait noire chez ce joueur.
-Réglages lus dans la version 0.2.7 bêta.
+Réglages lus dans la version 0.2.8.1 beta.
 Les trois retours viennent d'un seul joueur sur Discord, avec un seul jeu, sur un POCO X7 Pro (Mali-G720) avec Swap2-Native 0.2.7 et PanVK 2.1.0 bêta 16. Les versions plus récentes de PanVK ne sont pas encore testées ici.
+Une grande partie du feuillage et certains objets ne sont alors plus dessinés. L'application dit que les scènes lourdes vont plus vite.
+L'application dit que c'est plus rapide, mais le brouillard, les lumières et les effets peuvent apparaître là où il ne faut pas.
 Il faut de l'espace libre, et beaucoup de données y sont écrites.
 Cela économise de la mémoire. Les grandes textures sont un peu plus douces.
-<b>Moins net</b>
 Essayez-le si cela arrive au chargement d'une scène.
 <b>L'autre choix</b>
 Installez le pilote, puis choisissez le fichier ZIP

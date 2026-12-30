@@ -3,7 +3,7 @@
   "order": 110,
   "name": "Swap2-Native",
   "mark": "S2",
-  "intro": "Switch 2 games.",
+  "intro": "Switch 2 games. The app calls Mali phones experimental.",
   "tiers": [
     "mali-v9",
     "mali-v10"
@@ -13,12 +13,12 @@
     {
       "group": "driver",
       "name": "GPU driver",
-      "path": "",
-      "default": "",
+      "path": "Settings, GPU Drivers",
+      "default": "System driver",
       "main": true,
       "values": [
         {
-          "do": "Install the driver ZIP file, then choose it",
+          "do": "Tap Install… and pick the ZIP file. The app chooses the new driver by itself",
           "tiers": [
             "mali-v9",
             "mali-v10"
@@ -41,8 +41,8 @@
     {
       "group": "",
       "name": "Upscaler",
-      "path": "",
-      "default": "",
+      "path": "Settings, Performance",
+      "default": "Original (the game's own)",
       "main": true,
       "values": [
         {
@@ -64,17 +64,24 @@
           "says": "",
           "legacy": true
         }
+      ],
+      "options": [
+        "Original (the game's own)",
+        "FSR 1",
+        "SGSR 2",
+        "FSR 3.1",
+        "S2NSR (NPU)"
       ]
     },
     {
       "group": "",
-      "name": "Game resolution",
-      "path": "",
-      "default": "",
+      "name": "Upscaler level",
+      "path": "Settings, Performance",
+      "default": "Performance (540p)",
       "main": true,
       "values": [
         {
-          "value": "540p",
+          "value": "Performance (540p)",
           "tiers": [
             "mali-v9",
             "mali-v10"
@@ -92,13 +99,62 @@
           "says": "",
           "legacy": true
         }
+      ],
+      "options": [
+        "Quality (1080p)",
+        "Balanced (720p)",
+        "Performance (540p)"
       ]
     },
     {
       "group": "",
+      "name": "Mesh geometry",
+      "path": "Settings, Performance",
+      "default": "On",
+      "main": false,
+      "values": [
+        {
+          "value": "Off",
+          "when": "If a game is too slow",
+          "tiers": [
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "Much of the foliage and some objects are then not drawn. The app says that heavy scenes run faster.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
+    {
+      "group": "",
+      "name": "Occlusion culling",
+      "path": "Settings, Performance",
+      "default": "On",
+      "main": false,
+      "values": [
+        {
+          "value": "Off",
+          "when": "If a game is too slow",
+          "tiers": [
+            "mali-v9",
+            "mali-v10"
+          ],
+          "tests": []
+        }
+      ],
+      "why": "The app says that this is faster, but fog, lights, and effects can show where they should not.",
+      "breaks": "",
+      "measured": [],
+      "reports": []
+    },
+    {
+      "group": "",
       "name": "RAM saver (uses storage)",
-      "path": "",
-      "default": "",
+      "path": "Options, Game settings, Graphics",
+      "default": "Off",
       "main": false,
       "values": [
         {
@@ -119,12 +175,12 @@
     {
       "group": "",
       "name": "Texture detail",
-      "path": "",
-      "default": "",
+      "path": "Settings, Performance",
+      "default": "Game profile default",
       "main": false,
       "values": [
         {
-          "do": "Softer",
+          "value": "Softer",
           "when": "If the app closes by itself",
           "tiers": [
             "mali-v9",
@@ -136,12 +192,18 @@
       "why": "It saves memory. Large textures look a little softer.",
       "breaks": "",
       "measured": [],
-      "reports": []
+      "reports": [],
+      "options": [
+        "Game profile default",
+        "Full",
+        "Softer",
+        "Softest"
+      ]
     },
     {
       "group": "",
       "name": "GPU memory sharing",
-      "path": "",
+      "path": "Settings, Performance",
       "default": "",
       "main": false,
       "values": [
@@ -169,7 +231,7 @@
     },
     {
       "kind": "proof",
-      "html": "Settings read in version 0.2.7 beta."
+      "html": "Settings read in version 0.2.8.1 beta."
     }
   ]
 }

@@ -247,13 +247,16 @@ Con el driver propio de mi Pixel 7, la app avisó de que no se dibuja nada.
 El driver se comprobó en el Google Pixel 7 (Mali-G710) con Peanuts Native 0.1.8 el 2026-12-03; la resolución, en la Retroid Pocket 4 Pro (Mali-G77) con PanVK 2.1.0 beta 11 el 2026-12-21. Las versiones más nuevas de PanVK aún no se han probado aquí.
 Ajustes leídos en la versión 0.2.3.
 El chip gráfico tiene mucho menos trabajo y la imagen es menos nítida. Con 0.5x, la imagen de un juego se volvió blanca y azul.
+Toca Install… y elige el archivo ZIP. La app selecciona el nuevo driver por sí misma
+La app llama experimentales a los teléfonos Mali.
 Con otros escaladores, este jugador veía mal la imagen.
 A 720p, a este jugador la imagen se le quedaba en negro.
-Ajustes leídos en la versión 0.2.7 beta.
+Ajustes leídos en la versión 0.2.8.1 beta.
 Los tres avisos son de un solo jugador en Discord, con un solo juego, en un POCO X7 Pro (Mali-G720) con Swap2-Native 0.2.7 y PanVK 2.1.0 beta 16. Las versiones más nuevas de PanVK aún no se han probado aquí.
+Entonces no se dibujan gran parte del follaje ni algunos objetos. La app dice que las escenas pesadas van más rápido.
+La app dice que es más rápido, pero la niebla, las luces y los efectos pueden aparecer donde no deben.
 Necesita espacio libre y escribe mucho en el almacenamiento.
 Ahorra memoria. Las texturas grandes se ven un poco más suaves.
-<b>Menos nítido</b>
 Pruébalo si ocurre cuando se carga una escena.
 <b>La otra opción</b>
 Instala el driver y luego elige el archivo ZIP
